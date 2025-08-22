@@ -8,6 +8,38 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700&display=swap" rel="stylesheet">
   <style>
+    /* …tus estilos existentes… */
+    body {
+      background: #000 url('fondo.JPEG') no-repeat center center fixed;
+      background-size: cover;
+      color: #fff;
+      font-family: 'Montserrat', Arial, sans-serif;
+      margin: 0;
+      min-height: 100vh;
+      position: relative;
+    }
+
+    /* ---------- Responsive optimizado ---------- */
+    @media (max-width: 900px) {
+      .logo img { height: 70px; }
+      .container { max-width: 100%; padding: 0 10px; }
+    }
+
+    @media (max-width: 600px) {
+      header { flex-direction: column; gap: 1rem; padding: 1rem; }
+      .logo img { height: 58px; }
+      h2.titulo-contacto { font-size: 1.4rem; }
+
+      /* Cambiar fondo a scroll solo en móvil */
+      body { background-attachment: scroll; }
+
+      /* Footer ya no fijo en móvil */
+      .footer-fijo { position: static; padding: 15px 0; }
+
+      /* Productos más anchos en una sola columna */
+      :root { --card-w: 300px; }
+    }
+  </style>
     body {
   background: #000 url('fondo.JPEG') no-repeat center center fixed;
   background-size: cover;
