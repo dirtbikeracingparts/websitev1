@@ -1,44 +1,780 @@
-<html>
-  <head>
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-      <title>Dirtbike Racing Parts</title>
-  </head>
-<body>
-  <style type="text/css">
-    * {
-      padding: 0;
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Dirtbike RacingParts</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Font Awesome para iconos -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      background: #000 url('fondo.jpeg') no-repeat center center fixed;
+      background-size: cover;
+      color: #fff;
+      font-family: 'Montserrat', Arial, sans-serif;
       margin: 0;
-      font-family: Tahoma, Verana, Arial, sans-serif;
+      min-height: 100vh;
+      position: relative;
     }
-    html, body {
-      background: #000;
+    .filtro-oscuro {
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,0.57);
+      z-index: 0;
+      pointer-events: none;
     }
-    .logo {
-      max-width: 400px;
-      width: 100%;
+    header, .container, section, #modalForm {
+      position: relative;
+      z-index: 1;
     }
-    .logo-container {
+    header {
+      background: transparent !important;
+      padding: 1.2rem 1.2rem 0.8rem 1.2rem;
       display: flex;
-      justify-content: center;
       align-items: center;
-      width: 100vw;
-      height: 100vh;
-      flex-direction: column;
-      gap: 10px;
+      justify-content: space-between;
+      border-bottom: none;
+      position: sticky;
+      top: 0;
+      z-index: 10;
     }
-    a {
+    .logo-link {
+      display: block;
+      outline: none;
+      cursor: pointer;
+    }
+    .logo img {
+      height: 100px;
+      max-width: 100vw;
+      display: block;
+      background: transparent !important;
+      border: none !important;
+      border-radius: 0 !important;
+      box-shadow: none !important;
+      margin: 0;
+      padding: 0;
+      transition: none;
+    }
+    header nav {
+      display: flex; gap: 1.3rem;
+    }
+    header nav a {
+      color: #fff;
       text-decoration: none;
+      font-weight: 700;
+      font-size: 1em;
+      letter-spacing: 0.2px;
+      border-bottom: 2px solid transparent;
+      padding-bottom: 2px;
+      cursor: pointer;
+      background: transparent;
+    }
+    header nav a:hover, header nav a:focus {
+      color: #000;
+      background: #fff;
+      border-bottom: 2px solid #fff;
+      border-radius: 2px;
+      transition: none;
+    }
+    /* Línea pegada al header */
+header::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -8px;             /* Ajusta este valor para bajar la línea */
+  height: 1.5px;
+  background: rgba(255,255,255,.44);
+  pointer-events: none;
+}
+    .container {
+      max-width: 650px;
+      margin: 2.5rem auto 0 auto;
+      padding: 0 1rem;
+    }
+    .categorias-lista {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+      justify-content: center;
+      margin: 2.4em 0 2em 0;
+    }
+    .cat-btn {
+      background: #111b;
+      color: #fff;
+      border: 1.5px solid #222d;
+      border-radius: 10px;
+      font-size: 1.07em;
+      font-weight: 700;
+      padding: 0.9em 2.1em;
+      cursor: pointer;
+      box-shadow: 0 2px 10px #0008;
+      transition: background .18s, color .17s, box-shadow .15s;
+    }
+    .cat-btn:hover, .cat-btn.active {
+      background: #fff;
+      color: #000;
+      box-shadow: 0 5px 20px #fff4;
+    }
+    .productos-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 22px;
+  justify-content: center;
+}
+
+.producto-card {
+  background: #111d;
+  border-radius: 13px;
+  box-shadow: 0 4px 18px #0004;
+  padding: 1em;
+  width: 220px;
+  flex: 1 1 220px; 
+  text-align: center;
+  border: 1.5px solid #232323aa;
+  color: #fff;
+  transition: box-shadow 0.2s, border 0.18s;
+  position: relative;
+}
+    .producto-card h3 {
+      font-size: 1.17em;
+      margin: 0.4em 0 0.1em 0;
+      font-weight: bold;
+    }
+    .producto-card p {
+      font-size: 1em;
+      color: #ccc;
+      margin: 0 0 0.5em 0;
+    }
+    /* Icono WhatsApp central abajo */
+    .producto-card .whatsapp-link {
+      display: inline-block;
+      color: #25d366;
+      font-size: 2.3em;
+      margin-top: 6px;
+      transition: color .15s, transform .14s;
+    }
+    .producto-card .whatsapp-link:hover { color: #fff; transform: scale(1.12);}
+    /* GALLERY STYLE */
+    .gallery-main-img {
+      width: 130px;
+      height: 130px;
+      object-fit: contain;
+      border-radius: 8px;
+      background: #222c;
+      margin-bottom: 8px;
+      margin-top: 8px;
+      box-shadow: 0 3px 8px #0008;
+      cursor: pointer;
+      transition: box-shadow .18s;
+    }
+    .gallery-thumbs {
+      display: flex;
+      gap: 6px;
+      justify-content: center;
+      margin-bottom: 5px;
+    }
+    .gallery-thumbs img {
+      width: 34px;
+      height: 34px;
+      object-fit: contain;
+      border-radius: 6px;
+      cursor: pointer;
+      opacity: 0.68;
+      border: 1.5px solid #222b;
+      background: #222c;
+      transition: opacity .18s, border .18s;
+    }
+    .gallery-thumbs img.selected, .gallery-thumbs img:hover {
+      opacity: 1;
+      border: 2.3px solid #25d366;
+      background: #444;
+    }
+    /* SLIDER/OVERLAY LIGHTBOX */
+    .img-lightbox {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: #000;
+  justify-content: center;
+  align-items: center;
+  animation: fadeIn .22s;
+  z-index: 9999;
+}
+    .img-lightbox.active { display: flex;}
+    .lightbox-content {
+      position: relative;
+      text-align: center;
+      max-width: 98vw;
+      max-height: 98vh;
+    }
+    .lightbox-img {
+      max-width: 500px;
+      max-height: 82vh;
+      border-radius: 15px;
+      background: #181818;
+      box-shadow: 0 6px 70px #000d;
+      margin: 0 auto;
+      display: block;
+      transition: box-shadow .16s;
+    }
+    .lightbox-arrow {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 48px;
+      height: 48px;
+      background: rgba(40, 55, 50, 0.18);
+      border-radius: 50%;
+      border: none;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2.2em;
+      color: #fff;
+      cursor: pointer;
+      box-shadow: 0 3px 12px #0008;
+      transition: background .15s, color .13s, transform .1s;
+      z-index: 1;
+      opacity: 0.88;
+    }
+    .lightbox-arrow:hover { background: rgba(37, 211, 102, 0.28); color: #25d366; transform: scale(1.09);}
+    .lightbox-arrow.left  { left: -68px;}
+    .lightbox-arrow.right { right: -68px;}
+    .lightbox-close {
+      position: absolute;
+      top: -45px;
+      right: 2px;
+      font-size: 2.5em;
+      background: none;
+      border: none;
+      color: #fff;
+      cursor: pointer;
+      opacity: 0.65;
+      transition: opacity .17s, color .14s;
+    }
+    .lightbox-close:hover { opacity: 1; color: #25d366; }
+    /* CONTACTO */
+    h2.titulo-contacto {
+      text-align: center;
+      position: relative;
+      margin-bottom: 2.3rem;
+      font-size: 2rem;
+      font-weight: 900;
+      letter-spacing: 2px;
       color: #fff;
     }
-
-    a:hover {
-      text-decoration: underline;
+    h2.titulo-contacto:after {
+      content: "";
+      display: block;
+      width: 50px;
+      height: 3px;
+      background: #fff;
+      margin: 14px auto 0 auto;
+      border-radius: 2px;
     }
-  </style>
-  <div class="logo-container">
-    <img src="logo.png" class="logo" alt="Dirtbike Racing Parts" />
-    <a href="https://wa.me/+50672287626"/>Escr&iacute;benos por WhatsApp</a>
+    #contacto {
+      margin-top: 2rem;
+      background: transparent !important;
+      border-radius: 0;
+      padding: 2rem 1rem;
+      border: none;
+      display: none;
+      animation: fadeIn .5s;
+      text-align: center;
+    }
+    .iconos-contacto {
+      display: flex;
+      justify-content: center;
+      gap: 40px;
+      margin-top: 18px;
+      margin-bottom: 14px;
+    }
+    .iconos-contacto a {
+      color: #fff;
+      font-size: 2.1rem;
+      transition: color 0.2s, transform 0.2s;
+      text-decoration: none;
+      display: inline-block;
+    }
+    .iconos-contacto a:hover,
+    .iconos-contacto a:focus {
+      color: #25d366;
+      transform: scale(1.18);
+    }
+    .iconos-contacto a.mail:hover,
+    .iconos-contacto a.mail:focus {
+      color: #3498db;
+    }
+    /* Modal Formulario */
+    #modalForm {
+      display: none;
+      position: fixed;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: rgba(0,0,0,0.82);
+      z-index: 9999;
+      justify-content: center;
+      align-items: center;
+      animation: fadeIn .3s;
+    }
+    #modalForm .form-content {
+      background: #111e;
+      color: #fff;
+      padding: 2.1rem 1.5rem 1.5rem 1.5rem;
+      border-radius: 14px;
+      max-width: 380px;
+      width: 95vw;
+      position: relative;
+      box-shadow: 0 8px 48px #000c;
+      text-align: left;
+      margin: 0 auto;
+    }
+    #modalForm .close {
+      position: absolute;
+      right: 18px;
+      top: 14px;
+      font-size: 1.3em;
+      color: #fff;
+      cursor: pointer;
+      background: none;
+      border: none;
+    }
+    #modalForm label {
+      display: block;
+      margin-bottom: 7px;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+    }
+    #modalForm input, #modalForm textarea {
+      width: 100%;
+      padding: 10px 12px;
+      border: none;
+      background: #222c;
+      color: #fff;
+      border-radius: 8px;
+      margin-bottom: 15px;
+      font-size: 1em;
+      font-family: 'Montserrat', Arial, sans-serif;
+      resize: none;
+    }
+    #modalForm textarea { min-height: 80px;}
+    #modalForm button[type="submit"] {
+      width: 100%;
+      padding: 12px 0;
+      background: #3498db;
+      color: #fff;
+      border: none;
+      border-radius: 7px;
+      font-size: 1.08em;
+      font-weight: bold;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+    #modalForm button[type="submit"]:hover {
+      background: #217dbb;
+    }
+    #formEnviado {
+      color: #25d366;
+      text-align: center;
+      font-weight: bold;
+      font-size: 1.2em;
+      margin-top: 20px;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0;}
+      to   { opacity: 1;}
+    }
+    @media (max-width: 900px) {
+      .logo img { height: 70px;}
+      #modalForm .form-content { padding: 1.3rem .8rem;}
+      .container { max-width: 99vw; }
+      .lightbox-arrow.left  { left: -28px;}
+      .lightbox-arrow.right { right: -28px;}
+    }
+    @media (max-width: 600px) {
+      .container { padding: 0; }
+      header { flex-direction: column; gap: 1.2rem; padding: 1rem; }
+      .logo img { height: 48px;}
+      h2.titulo-contacto { font-size: 1.3rem;}
+      .iconos-contacto { gap: 22px; }
+      .productos-grid { gap: 10px; }
+      .lightbox-arrow.left  { left: -8px;}
+      .lightbox-arrow.right { right: -8px;}
+      .lightbox-img { max-width: 94vw;}
+    }
+ .footer-fijo {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: transparent; /* fondo completamente transparente */
+    color: #fff;
+    text-align: center;
+    padding: 10px 0;
+    font-size: 0.9em;
+    z-index: 100;
+  }
+
+  .galeria-ecommerce {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .imagen-principal img {
+    max-width: 350px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px #0008;
+  }
+
+  .miniaturas {
+    display: flex;
+    gap: 8px;
+  }
+
+  .miniaturas img {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+    border: 2px solid transparent;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: border 0.2s, transform 0.2s;
+  }
+
+  .miniaturas img:hover {
+    border: 2px solid #25d366;
+    transform: scale(1.1);
+  }
+</style>
+</head>
+<body>
+  <div class="filtro-oscuro"></div>
+</div>
+  <header>
+    <div class="logo">
+      <a href="#" class="logo-link" id="logoBtn" title="Ir al inicio">
+        <img src="LOGO.png" alt="Dirtbike RacingParts Logo">
+      </a>
+    </div>
+    <nav>
+      <a href="#Productos" id="productosBtn">Productos</a>
+      <a href="#contacto" id="contactoBtn">Contacto</a>
+    </nav>
+  </header>
+  <div class="container">
+
+    <section id="Productos" style="display:none;">
+      <h2 class="titulo-contacto" style="margin-top:0;">Productos</h2>
+      <div id="categoriasProductos" class="categorias-lista"></div>
+      <div id="productosCategoria"></div>
+    </section>
+
+    <section id="contacto" style="display:none;">
+      <h2 class="titulo-contacto">Contacto</h2>
+      <div class="iconos-contacto">
+        <a href="https://www.instagram.com/dirtbikeracingparts?igsh=NDVramV3OHFpYWd5" target="_blank" title="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="https://maps.app.goo.gl/4g5iovvRzxo4D2Lo9?g_st=com.google.maps.preview.copy" target="_blank" title="Ubicación"><i class="fas fa-map-marker-alt"></i></a>
+        <a href="tel:+50672287626" title="Llamar"><i class="fas fa-phone-alt"></i></a>
+        <a href="https://wa.me/50672287626" target="_blank" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+        <a href="#" class="mail" id="mailBtn" title="Formulario de contacto"><i class="fas fa-envelope"></i></a>
+      </div>
+    </section>
+  </div>
+  <!-- Modal Formulario de Contacto -->
+  <div id="modalForm">
+    <div class="form-content">
+      <button class="close" id="cerrarModal" title="Cerrar">&times;</button>
+      <h2 style="text-align:center; margin-bottom:18px; font-size:1.4em;">Enviar mensaje</h2>
+      <form id="formContacto">
+        <label for="nombre">Nombre</label>
+        <input type="text" id="nombre" name="nombre" required>
+        <label for="telefono">Teléfono</label>
+        <input type="tel" id="telefono" name="telefono" pattern="[0-9+ ]{7,20}" required>
+        <label for="email">Correo electrónico</label>
+        <input type="email" id="email" name="email" required>
+        <label for="mensaje">Mensaje</label>
+        <textarea id="mensaje" name="mensaje" required></textarea>
+        <button type="submit">Enviar</button>
+        <div id="formEnviado" style="display:none;">¡Mensaje enviado!</div>
+      </form>
+    </div>
   </div>
 
+  <!-- Lightbox Overlay for Gallery -->
+  <div class="img-lightbox" id="imgLightbox">
+    <div class="lightbox-content">
+      <button class="lightbox-arrow left" id="lightboxPrev"><i class="fas fa-chevron-left"></i></button>
+      <img class="lightbox-img" id="lightboxImg" src="" alt="Producto">
+      <button class="lightbox-arrow right" id="lightboxNext"><i class="fas fa-chevron-right"></i></button>
+      <button class="lightbox-close" id="lightboxClose">&times;</button>
+    </div>
+  </div>
+  
+ <script>
+const seccionProductos = document.getElementById('Productos');
+const seccionContacto = document.getElementById('contacto');
+const tituloProductos = document.querySelector('#Productos .titulo-contacto');
+
+function setFondoNegro() {
+  document.body.style.background = '#000';
+}
+
+function setFondoOriginal() {
+  document.body.style.background = "#000 url('fondo.jpeg') no-repeat center center fixed";
+  document.body.style.backgroundSize = "cover";
+}
+
+function ocultarTodo() {
+  seccionProductos.style.display = 'none';
+  seccionContacto.style.display = 'none';
+  setFondoOriginal();
+}
+
+function mostrarProductos() {
+  ocultarTodo();
+  seccionProductos.style.display = 'block';
+  tituloProductos.style.display = 'block';
+  setFondoNegro();
+  renderCategorias();
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+function mostrarContacto() {
+  ocultarTodo();
+  seccionContacto.style.display = 'block';
+  setFondoNegro();
+  seccionContacto.scrollIntoView({ behavior: 'smooth' });
+}
+
+ocultarTodo();
+
+document.getElementById('productosBtn').addEventListener('click', function(e) {
+  e.preventDefault();
+  mostrarProductos();
+});
+
+document.getElementById('contactoBtn').addEventListener('click', function(e) {
+  e.preventDefault();
+  mostrarContacto();
+});
+
+document.getElementById('logoBtn').addEventListener('click', function(e) {
+  e.preventDefault();
+  ocultarTodo();
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+});
+
+// Modal Mail
+document.getElementById('mailBtn').addEventListener('click', function(e){
+  e.preventDefault();
+  document.getElementById('modalForm').style.display = 'flex';
+  document.body.style.overflow = 'hidden';
+});
+
+document.getElementById('cerrarModal').addEventListener('click', function(){
+  document.getElementById('modalForm').style.display = 'none';
+  document.body.style.overflow = 'auto';
+  document.getElementById('formEnviado').style.display = 'none';
+  document.getElementById('formContacto').reset();
+});
+
+document.getElementById('modalForm').addEventListener('click', function(e){
+  if (e.target === this) {
+    document.getElementById('modalForm').style.display = 'none';
+    document.body.style.overflow = 'auto';
+    document.getElementById('formEnviado').style.display = 'none';
+    document.getElementById('formContacto').reset();
+  }
+});
+
+document.getElementById('formContacto').addEventListener('submit', function(e){
+  e.preventDefault();
+  document.getElementById('formEnviado').style.display = 'block';
+  setTimeout(function(){
+    document.getElementById('modalForm').style.display = 'none';
+    document.body.style.overflow = 'auto';
+    document.getElementById('formEnviado').style.display = 'none';
+    document.getElementById('formContacto').reset();
+  }, 1800);
+});
+
+const categorias = [
+  {
+    nombre: "Cascos",
+    productos: [
+      {
+        nombre: "V Core Helmet",
+        galeria: [
+          "Vcore/Vcore azul.png",
+          "Vcore/Vcore blanco.png",
+          "Vcore/Vcore negro.png",
+          "Vcore/Vcore rojo.png"
+        ],
+        descripcion: ""
+      },
+      {
+        nombre: "V1 Lean Helmet",
+        galeria: [
+          "V1 Lean Helmet/V1 Lean Helmet azul .jpg",
+          "V1 Lean Helmet/V1 Lean Helmet green.png",
+          "V1 Lean Helmet/V1 Lean Helmet naranja.png",
+          "V1 Lean Helmet/V1 Lean Helmet-PINK.png",
+          "V1 Lean Helmet/V1 Lean negro.png",
+          "V1 Lean Helmet/V1 Lean rojo.png"
+        ],
+        descripcion: ""
+      },
+      {
+        nombre: "Super Moto Helmet",
+        galeria: [
+          "SuperMotoHelmet/supermoto-azul.png",
+          "SuperMotoHelmet/supermoto-rojo.png",
+          "SuperMotoHelmet/supermoto-negro.png"
+        ],
+        descripcion: ""
+      }
+    ]
+  },
+  {
+    nombre: "Goggles",
+    productos: [
+      { nombre: "Fox Main Goggles", galeria: ["goggle1.jpg"], descripcion: "Protección y visibilidad." }
+    ]
+  },
+  {
+    nombre: "Jerseys",
+    productos: [
+      { nombre: "Jersey Fox 180", galeria: ["jersey1.jpg"], descripcion: "Ligero y transpirable." }
+    ]
+  },
+  {
+    nombre: "Pantalones",
+    productos: [
+      { nombre: "Pantalón Fox 180", galeria: ["pantalon1.jpg"], descripcion: "Resistente a impactos." }
+    ]
+  },
+  {
+    nombre: "Botas",
+    productos: [
+      { nombre: "Botas Fox Comp", galeria: ["botas1.jpg"], descripcion: "Botas resistentes y cómodas." }
+    ]
+  }
+];
+
+const categoriasDiv = document.getElementById("categoriasProductos");
+const productosDiv = document.getElementById("productosCategoria");
+
+function renderCategorias() {
+  productosDiv.innerHTML = "";
+  categoriasDiv.innerHTML = "";
+  tituloProductos.style.display = 'block';
+  categorias.forEach((cat, idx) => {
+    const btn = document.createElement('button');
+    btn.className = "cat-btn";
+    btn.textContent = cat.nombre;
+    btn.onclick = () => mostrarProductosCategoria(idx);
+    categoriasDiv.appendChild(btn);
+  });
+}
+
+function mostrarProductosCategoria(idx) {
+  tituloProductos.style.display = 'none';
+  categoriasDiv.innerHTML = "";
+  productosDiv.innerHTML = `
+    <button class="volver-categorias" onclick="renderCategorias()">← Volver a categorías</button>
+    <div class="productos-grid">
+      ${categorias[idx].productos.map((prod, i) => `
+        <div class="producto-card">
+          ${renderGaleria(prod, idx, i)}
+          <h3>${prod.nombre}</h3>
+          <p>${prod.descripcion || ''}</p>
+        </div>
+      `).join('')}
+    </div>
+  `;
+  setGaleriaEventListeners();
+}
+
+function renderGaleria(prod, catIdx, prodIdx) {
+  if (!prod.galeria || prod.galeria.length === 0) return "";
+  let mainImg = prod.galeria[0];
+  let thumbs = prod.galeria.map((img, i) =>
+    `<img src="${img}" alt="" data-idx="${i}" data-cat="${catIdx}" data-prod="${prodIdx}" class="${i === 0 ? 'selected' : ''}">`
+  ).join('');
+  return `
+    <div class="gallery-main">
+      <img src="${mainImg}" class="gallery-main-img" data-cat="${catIdx}" data-prod="${prodIdx}" data-img="0" alt="${prod.nombre}">
+      <div class="gallery-thumbs">${thumbs}</div>
+    </div>
+  `;
+}
+
+function setGaleriaEventListeners() {
+  document.querySelectorAll('.gallery-thumbs img').forEach(img => {
+    img.onclick = function() {
+      const cat = +this.dataset.cat, prod = +this.dataset.prod, idx = +this.dataset.idx;
+      let prodCard = this.closest('.producto-card');
+      let mainImg = prodCard.querySelector('.gallery-main-img');
+      prodCard.querySelectorAll('.gallery-thumbs img').forEach(i => i.classList.remove('selected'));
+      this.classList.add('selected');
+      mainImg.src = categorias[cat].productos[prod].galeria[idx];
+      mainImg.dataset.img = idx;
+    }
+  });
+
+  document.querySelectorAll('.gallery-main-img').forEach(img => {
+    img.onclick = function() {
+      currentCat = +this.dataset.cat;
+      currentProd = +this.dataset.prod;
+      currentImg = +this.dataset.img;
+      showLightbox();
+    }
+  });
+}
+
+// Lightbox
+let currentCat = 0, currentProd = 0, currentImg = 0;
+const imgLightbox = document.getElementById('imgLightbox');
+const lightboxImg = document.getElementById('lightboxImg');
+
+document.getElementById('lightboxPrev').onclick = () => changeLightboxImg(-1);
+document.getElementById('lightboxNext').onclick = () => changeLightboxImg(1);
+document.getElementById('lightboxClose').onclick = () => hideLightbox();
+
+function showLightbox() {
+  const gal = categorias[currentCat].productos[currentProd].galeria;
+  lightboxImg.src = gal[currentImg];
+  imgLightbox.classList.add('active');
+}
+
+function hideLightbox() {
+  imgLightbox.classList.remove('active');
+}
+
+function changeLightboxImg(dir) {
+  const gal = categorias[currentCat].productos[currentProd].galeria;
+  currentImg = (currentImg + dir + gal.length) % gal.length;
+  showLightbox();
+}
+
+imgLightbox.onclick = e => {
+  if (e.target === imgLightbox) hideLightbox();
+};
+
+document.addEventListener('keydown', e => {
+  if (!imgLightbox.classList.contains('active')) return;
+  if (e.key === "Escape") hideLightbox();
+  if (e.key === "ArrowLeft") changeLightboxImg(-1);
+  if (e.key === "ArrowRight") changeLightboxImg(1);
+});
+</script>
+
+<footer class="footer-fijo">
+  <div>©2025 Dirtbike RacingParts - Todos los derechos reservados</div>
+  <div class="mensaje-construccion">🚧 Sitio en construcción 🚧</div>
+</footer>
 </body>
 </html>
