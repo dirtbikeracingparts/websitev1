@@ -1,0 +1,23 @@
+import { NgModule } from '@angular/core';
+import { CommonModule } from '@angular/common';
+
+import { HomeRoutingModule } from './home-routing-module';
+import { Inicio } from './inicio/inicio';
+import { AcercaDe } from './acerca-de/acerca-de';
+import {MatCardModule} from '@angular/material/card'; 
+import {MatGridListModule} from '@angular/material/grid-list'; 
+import { MatButtonModule } from '@angular/material/button'; 
+@NgModule({
+  declarations: [
+    Inicio,
+    AcercaDe
+  ],
+  imports: [
+    CommonModule,
+    HomeRoutingModule,
+    MatCardModule,
+    MatGridListModule,
+    MatButtonModule
+  ]
+})
+export class HomeModule { }
