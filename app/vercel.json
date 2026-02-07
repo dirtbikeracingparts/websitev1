@@ -1,0 +1,8 @@
+{
+  "builds": [
+    { "src": "app/angular.json", "use": "@vercel/angular" }
+  ],
+  "routes": [
+    { "src": "/(.*)", "dest": "/app/dist/mi-app-angular/app.html" }
+  ]
+}
