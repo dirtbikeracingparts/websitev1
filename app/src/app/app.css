@@ -7,7 +7,7 @@
     box-sizing: border-box;
     min-height: calc(100vh - 64px);
     /* garantiza al menos toda la ventana */
-    background: #000 url('../../../fondo.jpeg') no-repeat center center fixed;
+    background: #000 url("/images/fondo.jpeg") no-repeat center center fixed;
     background-size: cover;
     color: #fff;
     font-family: 'Montserrat', Arial, sans-serif;
