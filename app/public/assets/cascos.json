@@ -1,0 +1,24 @@
+[
+  {
+    "id": 1,
+    "nombre": "Casco Motocross Pro",
+    "descripcion": "Casco ligero con ventilación avanzada y certificación DOT.",
+    "precio": 25000,
+    "imagen": "/images/casco1.jpeg"
+  },
+  {
+    "id": 2,
+    "nombre": "Casco Enduro X",
+    "descripcion": "Diseño resistente para terrenos extremos, incluye visor desmontable.",
+    "precio": 45000,
+    "imagen": "/images/casco2.jpeg"
+  },
+  {
+    "id": 3,
+    "nombre": "Casco Racing Carbon",
+    "descripcion": "Fabricado en fibra de carbono, máxima protección y estilo.",
+    "precio": 63000,
+    "imagen": "/images/casco3.jpeg"
+  }
+  
+]

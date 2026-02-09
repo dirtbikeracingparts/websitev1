@@ -1,10 +1,16 @@
 <mat-toolbar class="header">
   <!-- Logo -->
-  <button mat-icon-button class="logo-btn" matTooltip="DirtBikeCR"></button>
+  <button mat-icon-button class="logo-btn" matTooltip="DirtBikeCR" [routerLink]="['/']" routerLinkActive="router-link-active" mat-menu item></button>
 
-  <!-- Texto Productos (visible en desktop) -->
-  <button mat-button class="nav-item desktop-only">Productos</button>
-
+  <!-- Texto centrado (visible en desktop) -->
+  <!-- Contenedor de navegación -->
+  <div class="nav-center desktop-only">
+    <button mat-button class="nav-item" [routerLink]="['']" routerLinkActive="router-link-active" mat-menu item>Cascos</button>
+    <button mat-button class="nav-item">Goggles</button>
+    <button mat-button class="nav-item">Jerseys</button>
+    <button mat-button class="nav-item">Pantalones</button>
+    <button mat-button class="nav-item">Botas</button>
+  </div>
   <!-- Menú hamburguesa (visible en móvil) -->
   <button [matMenuTriggerFor]="menu1" mat-icon-button class="mobile-only" matTooltip="Menu">
     <mat-icon>menu</mat-icon>
@@ -12,9 +18,11 @@
 
   <!-- Menú desplegable -->
   <mat-menu #menu1="matMenu">
-    <button mat-menu-item>Inicio</button>
-    <button mat-menu-item>Acerca de</button>
-    <button mat-menu-item>Productos</button>
+    <button mat-menu-item>Cascos</button>
+    <button mat-menu-item>Goggles</button>
+    <button mat-menu-item>Jerseys</button>
+    <button mat-menu-item>Pantalones</button>
+    <button mat-menu-item>Botas</button>
   </mat-menu>
 
   <!-- Spacer -->

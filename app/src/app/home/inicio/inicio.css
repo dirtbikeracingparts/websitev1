@@ -1,0 +1,54 @@
+.presentacion {
+  background: url("/images/proximamenteendesarrollo.png") no-repeat center center;
+  background-size: cover;
+  min-height: 300px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #fff;
+  position: relative;
+  border-radius: 8px;
+  margin-bottom: 2rem;
+}
+
+.presentacion::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: rgba(0,0,0,0.5); /* capa oscura transparente */
+  border-radius: 8px;
+}
+
+.presentacion-contenido {
+  position: relative;
+  z-index: 1; /* asegura que el texto quede encima del overlay */
+  max-width: 800px;
+  padding: 1rem;
+}
+
+.presentacion h1 {
+  font-size: 2.2rem;
+  margin-bottom: 1rem;
+  font-family: 'Montserrat', Arial, sans-serif;
+}
+
+.presentacion p {
+  font-size: 1.2rem;
+  margin-bottom: 1.5rem;
+}
+
+.btn-ver-catalogo {
+  background-color: #ff9800;
+  color: #fff;
+  border: none;
+  padding: 0.8rem 1.5rem;
+  font-size: 1rem;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.btn-ver-catalogo:hover {
+  background-color: #e68900;
+}
