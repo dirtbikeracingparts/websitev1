@@ -7,6 +7,7 @@ import { CoreModule } from './core/core-module';
 import { ShareModule } from './share/share-module';
 import { HomeModule } from './home/home-module';
 import { UserModule } from './user/user-module';
+import {  NgxSonnerToaster } from 'ngx-sonner' 
 
 @NgModule({
   declarations: [
@@ -14,6 +15,7 @@ import { UserModule } from './user/user-module';
   ],
   imports: [
     BrowserModule,
+    NgxSonnerToaster,
     AppRoutingModule,
     CoreModule,
     ShareModule,

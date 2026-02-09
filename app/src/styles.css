@@ -1,1 +1,8 @@
 /* You can add global styles to this file, and also import other style files */
+
+body.background-image {
+  background-color: #000000; /* negro sólido */
+  color: #ffffff;            /* texto blanco para contraste */
+  margin: 0;
+  height: 100%;
+}
