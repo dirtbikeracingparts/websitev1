@@ -9,11 +9,9 @@ import { HomeModule } from './home/home-module';
 import { UserModule } from './user/user-module';
 import { NgxSonnerToaster } from 'ngx-sonner';
 import { ProductosModule } from './productos/productos-module';
-import { ProductosRoutingModule } from './productos/productos-routing-module';
 import { HTTP_INTERCEPTORS, provideHttpClient, withInterceptorsFromDi } from '@angular/common/http';
 import { HttpErrorInterceptorService } from './share/interceptor/http-error-interceptor.service';
 import { HttpAuthInterceptorService } from './share/interceptor/http-auth-interceptor.service';
-
 
 @NgModule({
   declarations: [

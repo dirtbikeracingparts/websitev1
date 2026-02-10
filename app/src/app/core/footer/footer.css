@@ -74,12 +74,69 @@
 
 .footer-bottom {
   border-top: 1px solid #444;
-  margin-top: 30px;
-  padding-top: 15px;
-  text-align: center;
+  text-align: left;
   font-size: 0.85rem;
   color: #aaa;
 }
+
+.iconos-contacto {
+  display: flex;
+  justify-content: left;
+  gap: 10px;
+  flex-wrap: wrap; /* permite que se acomoden en móviles */
+  padding-bottom: 20px;
+}
+
+.iconos-contacto a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px; /* espacio entre ícono y texto */
+  font-size: 1.2rem;
+  color: #fff;
+  text-decoration: none;
+}
+
+.iconos-contacto a i {
+  font-size: 2rem; /* tamaño del ícono */
+  line-height: 1;  /* evita que se corte */
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.iconos-contacto a:hover i {
+  transform: scale(1.2); /* efecto zoom */
+  color: #ff9800;        /* color destacado al hover */
+}
+
+.footer-section.contacto {
+  color: #fff;
+  font-family: 'Segoe UI', sans-serif;
+  line-height: 1.6;
+}
+
+.footer-section.contacto h5 {
+  font-size: 1.4rem;
+  margin-bottom: 10px;
+  color: #ff9800; /* color destacado para el título */
+}
+
+.footer-section.contacto p {
+  margin: 6px 0;
+}
+
+.footer-section.contacto a {
+  color: #fff;              /* color base del enlace */
+  text-decoration: none;    /* sin subrayado */
+  font-weight: 500;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.footer-section.contacto a:hover {
+  color: #ff9800;           /* color destacado al hover */
+  transform: scale(1.05);   /* ligero zoom */
+}
+
+
+
 
 /* Responsive */
 @media (max-width: 768px) {

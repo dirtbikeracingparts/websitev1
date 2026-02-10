@@ -1,4 +1,5 @@
 import { Component, signal } from '@angular/core';
+import { FondoService } from './share/api/fondo.service';
 
 @Component({
   selector: 'app-root',
@@ -7,5 +8,11 @@ import { Component, signal } from '@angular/core';
   styleUrl: './app.css'
 })
 export class App {
-  protected readonly title = signal('app');
+  protected readonly title = 'app';
+  fondoAlternativo: any;
+
+  constructor(private fondoService: FondoService) {
+    this.fondoAlternativo = this.fondoService.fondoAlternativo$;
+  }
 }
+

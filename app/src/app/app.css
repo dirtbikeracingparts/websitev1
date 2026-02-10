@@ -1,4 +1,5 @@
-html, body {
+html,
+body {
   margin: 0;
   padding: 0;
   min-height: 100vh;
@@ -6,37 +7,65 @@ html, body {
 
 .body-container {
   display: flex;
-  flex-direction: column;   /* apila header, contenido y footer */
+  flex-direction: column;
+  /* apila header, contenido y footer */
   min-height: 100%;
   position: relative;
-  background: url("/images/fondo.webp") no-repeat center center fixed;
-  background-size: cover;   /* mantiene la imagen de fondo */
+  background: url("/images/fondo.webp") center center fixed;
+  background-size: cover;
+  /* mantiene la imagen de fondo */
+}
+
+.body-container.fondo-alternativo {
+  background: #00000000;
+  background-size: cover;
 }
 
 /* Overlay oscuro */
 .filtro-oscuro {
   position: absolute;
   inset: 0;
-  background: rgba(0,0,0,0.57);
+  background: rgba(0, 0, 0, 0.57);
   z-index: 0;
   pointer-events: none;
 }
 
 /* Contenido principal */
 .main-content {
-  flex: 1;                  /* ocupa todo el espacio disponible */
+  flex: 1;
+  /* ocupa todo el espacio disponible */
   position: relative;
-  z-index: 1;               /* encima del overlay */
+  z-index: 1;
+  /* encima del overlay */
   padding: 20px;
 }
 
 /* Header y Footer encima del overlay */
-app-header, app-footer, ngx-sonner-toaster {
+app-header,
+app-footer,
+ngx-sonner-toaster {
   position: relative;
   z-index: 1;
 }
 
 /* Footer */
 app-footer {
-  margin-top: auto;         /* empuja el footer al final */
+  margin-top: auto;
+  /* empuja el footer al final */
+}
+
+/* Responsive: en pantallas más pequeñas */
+@media (max-width: 768px) {
+  .body-container {
+    background-size: contain;
+    /* se ajusta sin recortar */
+    background-position: top center;
+  }
+}
+
+@media (max-width: 480px) {
+  .body-container {
+    background-size: contain;
+    background-position: center;
+  }
 }

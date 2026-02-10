@@ -1,15 +1,16 @@
 <mat-toolbar class="header">
   <!-- Logo -->
-  <button mat-icon-button class="logo-btn" matTooltip="DirtBikeCR" [routerLink]="['/']" routerLinkActive="router-link-active" mat-menu item></button>
+  <button mat-icon-button class="logo-btn" matTooltip="DirtBikeCR" (click)="irAInicio()" routerLinkActive="router-link-active" mat-menu item></button>
 
   <!-- Texto centrado (visible en desktop) -->
   <!-- Contenedor de navegación -->
   <div class="nav-center desktop-only">
-    <button mat-button class="nav-item" [routerLink]="['inicio']" routerLinkActive="router-link-active" mat-menu item>Cascos</button>
+    <button mat-button class="nav-item" routerLinkActive="router-link-active" mat-menu item>Cascos</button>
     <button mat-button class="nav-item">Goggles</button>
     <button mat-button class="nav-item">Jerseys</button>
     <button mat-button class="nav-item">Pantalones</button>
     <button mat-button class="nav-item">Botas</button>
+    <button mat-button class="nav-item" (click)="irAcercaDe()" routerLinkActive="router-link-active" mat-menu item>Acerca de</button>
   </div>
   <!-- Menú hamburguesa (visible en móvil) -->
   <button [matMenuTriggerFor]="menu1" mat-icon-button class="mobile-only" matTooltip="Menu">

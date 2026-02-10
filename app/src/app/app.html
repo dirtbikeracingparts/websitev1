@@ -1,5 +1,5 @@
 <!-- Contenedor principal -->
-<div class="body-container">
+<div class="body-container" [class.fondo-alternativo]="fondoAlternativo | async">
 
   <!-- Overlay oscuro SOLO sobre la imagen -->
   <div class="filtro-oscuro"></div>

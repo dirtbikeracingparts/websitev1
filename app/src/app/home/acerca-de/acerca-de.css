@@ -1,0 +1,44 @@
+.acerca-container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  font-family: 'Segoe UI', sans-serif;
+  line-height: 1.6;
+}
+
+.acerca-section {
+  margin-bottom: 30px;
+}
+
+.acerca-section h2 {
+  font-size: 1.8rem;
+  color: #d35400; /* tono naranja deportivo */
+  margin-bottom: 15px;
+  border-bottom: 2px solid #d35400;
+  padding-bottom: 5px;
+}
+
+.acerca-section p {
+  font-size: 1rem;
+  color: #333;
+  margin-bottom: 15px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .acerca-container {
+    margin: 20px;
+    padding: 15px;
+  }
+
+  .acerca-section h2 {
+    font-size: 1.5rem;
+  }
+
+  .acerca-section p {
+    font-size: 0.95rem;
+  }
+}

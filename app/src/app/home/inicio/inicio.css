@@ -27,7 +27,7 @@
 }
 
 .comming-img {
-  width: 60%;          /* ancho base en escritorio */
+  width: 100%;          /* ancho base en escritorio */
   height: auto;        /* mantiene proporción */
   object-fit: cover;   /* recorta proporcionalmente */
   object-position: center;
@@ -61,10 +61,9 @@
 
 .iconos-contacto {
   display: flex;
-  justify-content: center;
-  gap: 40px;
-  flex-wrap: wrap;
-  /* permite que se acomoden en móviles */
+  justify-content: left;
+  gap: 10px;
+  flex-wrap: wrap; /* permite que se acomoden en móviles */
 }
 
 .iconos-contacto a {
@@ -79,14 +78,12 @@
 .iconos-contacto a i {
   font-size: 2rem; /* tamaño del ícono */
   line-height: 1;  /* evita que se corte */
+  transition: transform 0.3s ease, color 0.3s ease;
 }
 
-
-.iconos-contacto a:hover mat-icon {
-  transform: scale(1.2);
-  /* efecto zoom */
-  color: #ff9800;
-  /* color destacado al hover */
+.iconos-contacto a:hover i {
+  transform: scale(1.2); /* efecto zoom */
+  color: #ff9800;        /* color destacado al hover */
 }
 
 #informacion {
