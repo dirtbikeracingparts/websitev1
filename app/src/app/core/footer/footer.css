@@ -1,27 +1,110 @@
 .footer-toolbar {
-  background: linear-gradient(70deg, #000000, #570c0c); /* degradado azul */
+  background-color: #1c1c1c;   /* fondo oscuro */
   color: #fff;
-  padding: 10px 0;
+  padding: 40px 20px;
+}
+
+.footer-toolbar .container {
+  max-width: 1200px;
+  margin: 0 auto;
 }
 
 .footer-content {
   display: flex;
-  justify-content: space-between; /* distribuye izquierda, centro, derecha */
-  align-items: center;
-  width: 99%; /* ocupa casi todo el ancho */
-  margin: 0 auto; /* centra el contenido */
-  font-size: 14px;
+  justify-content: space-between;
+  flex-wrap: wrap;             /* permite que se acomode en móviles */
+  gap: 40px;
 }
 
-.footer-left {
-  font-weight: 500;
+.footer-section {
+  flex: 1 1 250px;             /* cada sección ocupa mínimo 250px */
 }
 
-.footer-center {
-  font-style: italic;
-  color: #ffd700; /* amarillo para destacar el mensaje */
+.footer-section h4,
+.footer-section h5 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin-bottom: 15px;
+  color: #ff9800;              /* color destacado */
 }
 
-.footer-right {
-  opacity: 0.8;
+.footer-section p,
+.footer-section ul {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: #ddd;
+  margin: 0;
+  padding: 0;
+}
+
+.footer-section ul {
+  list-style: none;
+}
+
+.footer-section ul li {
+  margin-bottom: 8px;
+}
+
+.footer-section ul li a {
+  color: #fff;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-section ul li a:hover {
+  color: #ff9800;
+}
+
+.social-icons {
+  display: flex;
+  gap: 15px;
+  margin-top: 10px;
+}
+
+.social-icons a {
+  font-size: 1.4rem;
+  color: #fff;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.social-icons a:hover {
+  color: #ff9800;
+  transform: scale(1.2);
+}
+
+.footer-bottom {
+  border-top: 1px solid #444;
+  margin-top: 30px;
+  padding-top: 15px;
+  text-align: center;
+  font-size: 0.85rem;
+  color: #aaa;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .footer-content {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+  .footer-section {
+    flex: 1 1 100%;
+  }
+  .social-icons {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .footer-toolbar {
+    padding: 30px 15px;
+  }
+  .footer-section h4,
+  .footer-section h5 {
+    font-size: 1rem;
+  }
+  .social-icons a {
+    font-size: 1.2rem;
+  }
 }

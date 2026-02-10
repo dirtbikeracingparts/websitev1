@@ -2,21 +2,31 @@
   background: transparent;
   display: flex;
   align-items: center;
+  justify-content: space-between; /* distribuye logo, nav y user */
   padding: 0 16px;
   height: 140px;
   box-shadow: none;
-  border-bottom: 2px solid #ffffff;
+  border-bottom: 2px solid #fefbff;
 }
 
+
+
 .logo-btn {
-  background-image: url('/images/LOGO.png');
+  background-image: url('/images/LOGO.webp');
   background-size: contain;
   background-repeat: no-repeat;
   background-position: center;
   width: 180px;
-  height: 60px;
-  border: none;
+  height: 100px;
+  max-width: 100%;
+  display: block;
+  border: none !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  transition: none;
 }
+
+
 
 .nav-center {
   flex: 1;                  /* ocupa espacio central */
@@ -26,7 +36,7 @@
 }
 
 .nav-item {
-  font-size: 16px;
+  font-size: 20px;
   font-weight: 500;
   margin-left: 24px;
   color: #ffffff; /* color base del texto */
@@ -47,7 +57,9 @@
   display: flex;
   align-items: center;
   gap: 12px;
+  margin-left: auto; /* fuerza a ir al extremo derecho */
 }
+
 
 .user-email {
   font-size: 14px;
@@ -73,5 +85,20 @@
   }
   .mobile-only {
     display: inline-flex;
+  }
+}
+/* Tablets y pantallas medianas */
+@media (max-width: 768px) {
+  .logo-btn {
+    width: 140px;
+    height: 80px;
+  }
+}
+
+/* Móviles */
+@media (max-width: 480px) {
+  .logo-btn {
+    width: 40px;
+    height: 60px;
   }
 }

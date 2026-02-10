@@ -1,15 +1,51 @@
-<mat-toolbar color="primary" class="footer-toolbar">
-  <mat-toolbar-row>
-    <footer class="footer-content">
-      <div class="footer-left">
-        ©2025 Dirtbike RacingParts - Todos los derechos reservados
-      </div>
-      <div class="footer-center">
-        🚧 Sitio en construcción 🚧
-      </div>
-      <div class="footer-right">
-        {{ today | date: 'yyyy' }}
-      </div>
-    </footer>
-  </mat-toolbar-row>
-</mat-toolbar>
+<div color="primary" class="footer-toolbar">
+  <div class="container">
+    <div class="footer-content">
+
+      <!-- Marca / About -->
+      <section class="footer-section about">
+        <h4>Dirt Bike Racing Parts</h4>
+        <p>
+          Accesorios y repuestos para motocross. Calidad, rendimiento y pasión por el off-road. 
+          ¡Equípate para la aventura!
+        </p>
+      </section>
+
+      <!-- Enlaces rápidos -->
+      <section class="footer-section links">
+        <h5>Enlaces</h5>
+        <ul>
+          <li><a href="/productos">Productos</a></li>
+          <li><a href="/servicios">Servicios</a></li>
+          <li><a href="/contacto">Contacto</a></li>
+          <li><a href="/nosotros">Sobre Nosotros</a></li>
+        </ul>
+      </section>
+
+      <!-- Contacto -->
+      <section class="footer-section contacto">
+        <h5>Contacto</h5>
+        <p>Tel: +506 7228 7626</p>
+        <p>Email: info@dirtbikeracingparts.com</p>
+        <p>Ubicación: Alajuela, Costa Rica</p>
+      </section>
+
+      <!-- Redes sociales -->
+      <section class="footer-section redes">
+        <h5>Síguenos</h5>
+        <div class="social-icons">
+          <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+          <a href="#" aria-label="TikTok"><i class="bi bi-tiktok"></i></a>
+          <a href="#" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+          <a href="#" aria-label="Twitter/X"><i class="bi bi-twitter-x"></i></a>
+        </div>
+      </section>
+
+    </div>
+
+    <!-- Línea inferior -->
+    <div class="footer-bottom">
+      <div>&copy; Dirt Bike Racing Parts — Todos los derechos reservados.</div>
+    </div>
+  </div>
+</div>

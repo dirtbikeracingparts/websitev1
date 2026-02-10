@@ -7,6 +7,7 @@ import { AcercaDe } from './acerca-de/acerca-de';
 import {MatCardModule} from '@angular/material/card'; 
 import {MatGridListModule} from '@angular/material/grid-list'; 
 import { MatButtonModule } from '@angular/material/button'; 
+import { MatIconModule } from '@angular/material/icon';
 @NgModule({
   declarations: [
     Inicio,
@@ -17,7 +18,8 @@ import { MatButtonModule } from '@angular/material/button';
     HomeRoutingModule,
     MatCardModule,
     MatGridListModule,
-    MatButtonModule
+    MatButtonModule,
+    MatIconModule
   ]
 })
 export class HomeModule { }

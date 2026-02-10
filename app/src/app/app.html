@@ -1,12 +1,17 @@
-<!--Selector del encabezado Header definido en el modulo Core--> 
-<div class="body-container"> 
-    <ngx-sonner-toaster></ngx-sonner-toaster> 
-    <app-header></app-header> 
-    <!-- router-outlet: marcador de posición que Angular se llena dinámicamente según el 
-estado actual del enrutador --> 
-    <router-outlet/> 
-    
-</div> 
-<app-footer></app-footer>
-<!-- Selector Footer definido en el módulo Core --> 
-  
+<!-- Contenedor principal -->
+<div class="body-container">
+
+  <!-- Overlay oscuro SOLO sobre la imagen -->
+  <div class="filtro-oscuro"></div>
+
+  <!-- Contenido -->
+  <ngx-sonner-toaster></ngx-sonner-toaster>
+  <app-header></app-header>
+
+  <!-- Aquí Angular inyecta cada página -->
+  <main class="main-content">
+    <router-outlet></router-outlet>
+  </main>
+
+  <app-footer></app-footer>
+</div>

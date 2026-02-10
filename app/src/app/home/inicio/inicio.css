@@ -1,54 +1,146 @@
-.presentacion {
-  background: url("/images/proximamenteendesarrollo.png") no-repeat center center;
-  background-size: cover;
-  min-height: 300px;
+
+.contenedor {
+  width: 100%;
+  min-height: 100vh;     /* asegura que al menos ocupe toda la altura de la pantalla */
   display: flex;
-  align-items: center;
-  justify-content: center;
-  text-align: center;
+  flex-direction: column; /* apila los elementos uno debajo del otro */
+  align-items: center;    /* centra horizontalmente */
+  justify-content: flex-start; /* deja que el contenido fluya hacia abajo */
+  overflow-y: auto;       /* activa scroll vertical si el contenido es mayor */
+  padding: 20px;          /* espacio interno */
+  box-sizing: border-box; /* incluye padding en el cálculo del ancho */
+}
+
+.comming {
+  background-size: cover;
   color: #fff;
-  position: relative;
-  border-radius: 8px;
-  margin-bottom: 2rem;
-}
-
-.presentacion::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background-color: rgba(0,0,0,0.5); /* capa oscura transparente */
-  border-radius: 8px;
-}
-
-.presentacion-contenido {
-  position: relative;
-  z-index: 1; /* asegura que el texto quede encima del overlay */
-  max-width: 800px;
-  padding: 1rem;
-}
-
-.presentacion h1 {
-  font-size: 2.2rem;
-  margin-bottom: 1rem;
   font-family: 'Montserrat', Arial, sans-serif;
+  margin: 0;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  /* centra horizontal */
+  align-items: center;
+  width: 100%;
+  height: 100%;
+  /* centra vertical */
 }
 
-.presentacion p {
+.comming-img {
+  width: 60%;          /* ancho base en escritorio */
+  height: auto;        /* mantiene proporción */
+  object-fit: cover;   /* recorta proporcionalmente */
+  object-position: center;
+  max-width: 1300px;   /* límite máximo opcional */
+}
+
+/* Responsive: en pantallas pequeñas la imagen ocupa todo el ancho */
+@media (max-width: 768px) {
+  .comming-img {
+    width: 100%;
+  }
+}
+
+
+.contacto {
+  color: #ffffff;
+  text-align: center;
+}
+
+.titulo-contacto {
+  font-size: 2.2rem;
+  font-weight: 700;
+  margin-bottom: 40px;
+  color: #ffffff;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  border-bottom: 2px solid #ff9800;
+  display: inline-block;
+  padding-bottom: 10px;
+}
+
+.iconos-contacto {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+  /* permite que se acomoden en móviles */
+}
+
+.iconos-contacto a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px; /* espacio entre ícono y texto */
   font-size: 1.2rem;
-  margin-bottom: 1.5rem;
-}
-
-.btn-ver-catalogo {
-  background-color: #ff9800;
   color: #fff;
-  border: none;
-  padding: 0.8rem 1.5rem;
-  font-size: 1rem;
-  border-radius: 4px;
-  cursor: pointer;
-  transition: background-color 0.3s ease;
+  text-decoration: none;
 }
 
-.btn-ver-catalogo:hover {
-  background-color: #e68900;
+.iconos-contacto a i {
+  font-size: 2rem; /* tamaño del ícono */
+  line-height: 1;  /* evita que se corte */
+}
+
+
+.iconos-contacto a:hover mat-icon {
+  transform: scale(1.2);
+  /* efecto zoom */
+  color: #ff9800;
+  /* color destacado al hover */
+}
+
+#informacion {
+  max-width: 1000px;          /* limita el ancho en pantallas grandes */
+  margin: 0 auto;             /* centra horizontalmente */
+  padding: 60px 20px;         /* espacio interno */
+  text-align: center;
+  color: #fefefe;
+}
+
+.titulo-info {
+  font-size: clamp(1.8rem, 2.5vw, 2.2rem); /* escala con pantalla */
+  font-weight: 700;
+  margin-bottom: 30px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: #ff9800;
+  border-bottom: 2px solid #ff9800;
+  display: inline-block;
+  padding-bottom: 10px;
+}
+
+#informacion p {
+  font-size: clamp(1rem, 1.2vw, 1.1rem); /* tipografía adaptable */
+  line-height: 1.6;
+  margin-bottom: 20px;
+  color: #ddd;
+  text-align: justify;
+}
+
+/* Tablets */
+@media (max-width: 768px) {
+  #informacion {
+    padding: 40px 15px;
+  }
+  .titulo-info {
+    font-size: 1.6rem;
+  }
+  #informacion p {
+    font-size: 0.95rem;
+  }
+}
+
+/* Móviles */
+@media (max-width: 480px) {
+  #informacion {
+    padding: 30px 10px;
+  }
+  .titulo-info {
+    font-size: 1.4rem;
+    letter-spacing: 1px;
+  }
+  #informacion p {
+    font-size: 0.9rem;
+    line-height: 1.5;
+  }
 }
