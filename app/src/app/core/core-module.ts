@@ -8,6 +8,7 @@ import {MatButtonModule} from '@angular/material/button';
 import {MatToolbarModule} from '@angular/material/toolbar'; 
 import {MatMenuModule} from '@angular/material/menu'; 
 import {MatBadgeModule} from '@angular/material/badge' 
+import { MatSidenavModule } from '@angular/material/sidenav';
 
 
 @NgModule({
@@ -22,7 +23,8 @@ import {MatBadgeModule} from '@angular/material/badge'
     MatButtonModule,
     MatToolbarModule,
     MatMenuModule,
-    MatBadgeModule
+    MatBadgeModule,
+    MatSidenavModule
   ],
   exports: [
     Header,

@@ -34,9 +34,9 @@ body {
   flex: 1;
   /* ocupa todo el espacio disponible */
   position: relative;
-  z-index: 1;
   /* encima del overlay */
   padding: 20px;
+  z-index: 1;
 }
 
 /* Header y Footer encima del overlay */
@@ -44,12 +44,13 @@ app-header,
 app-footer,
 ngx-sonner-toaster {
   position: relative;
-  z-index: 1;
+  z-index: 2;
 }
 
 /* Footer */
 app-footer {
   margin-top: auto;
+  z-index: 1;
   /* empuja el footer al final */
 }
 

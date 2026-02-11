@@ -26,4 +26,12 @@ export class Header {
     this.fondoService.activarFondoNormal();
     this.router.navigate(['/acercade']);
   }
+
+  isSidenavOpen = false;
+  toggleSidenav() {
+    this.isSidenavOpen = !this.isSidenavOpen;
+  }
+  closeSidenav() {
+    this.isSidenavOpen = false;
+  }
 }

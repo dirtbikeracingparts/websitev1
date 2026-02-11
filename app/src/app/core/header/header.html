@@ -1,40 +1,21 @@
 <mat-toolbar class="header">
+  <!-- Botón menú (solo móvil) -->
+  <button class="menu-btn mobile-only" (click)="toggleSidenav()"><mat-icon>menu</mat-icon></button>
+
   <!-- Logo -->
+  <button mat-icon-button class="logo-btn" matTooltip="DirtBikeCR" (click)="irAInicio()"></button>
 
-  <button [matMenuTriggerFor]="menu1" mat-icon-button class="mobile-only" matTooltip="Menu">
-    <mat-icon>menu</mat-icon>
-  </button>
-  <button mat-icon-button class="logo-btn" matTooltip="DirtBikeCR" (click)="irAInicio()" routerLinkActive="router-link-active" mat-menu item></button>
-
-  <!-- Texto centrado (visible en desktop) -->
-  <!-- Contenedor de navegación -->
-
-  
-  
+  <!-- Navegación en desktop -->
   <div class="nav-center desktop-only">
-    <button mat-button class="nav-item" routerLinkActive="router-link-active" mat-menu item>Cascos</button>
+    <button mat-button class="nav-item">Cascos</button>
     <button mat-button class="nav-item">Goggles</button>
     <button mat-button class="nav-item">Jerseys</button>
     <button mat-button class="nav-item">Pantalones</button>
     <button mat-button class="nav-item">Botas</button>
-    <button mat-button class="nav-item" (click)="irAcercaDe()" routerLinkActive="router-link-active" mat-menu item>Acerca de</button>
+    <button mat-button class="nav-item" (click)="irAcercaDe()">Acerca de</button>
   </div>
-  <!-- Menú hamburguesa (visible en móvil) -->
-  
 
-  <!-- Menú desplegable -->
-  <mat-menu #menu1="matMenu">
-    <button mat-menu-item>Cascos</button>
-    <button mat-menu-item>Goggles</button>
-    <button mat-menu-item>Jerseys</button>
-    <button mat-menu-item>Pantalones</button>
-    <button mat-menu-item>Botas</button>
-  </mat-menu>
-
-  <!-- Spacer -->
-  <span class="spacer"></span>
-
-  <!-- Carrito y usuario -->
+  <!-- Usuario -->
   <div class="user-section">
     <button mat-icon-button matBadge="3" matBadgeColor="accent">
       <mat-icon>shopping_cart</mat-icon>
@@ -54,4 +35,16 @@
       </button>
     </mat-menu>
   </div>
+  <!-- Panel lateral -->
+<!-- Sidenav -->
+<div class="custom-sidenav" [class.open]="isSidenavOpen">
+  <button class="nav-item">Cascos</button> <button class="nav-item">Goggles</button>
+  <button class="nav-item">Jerseys</button> <button class="nav-item">Pantalones</button>
+  <button class="nav-item">Botas</button>
+  <button class="nav-item" (click)="irAcercaDe(); closeSidenav()">Acerca de</button>
+</div>
+<!-- Overlay para cerrar -->
+<div class="sidenav-overlay" *ngIf="isSidenavOpen" (click)="toggleSidenav()"></div>
 </mat-toolbar>
+
+
