@@ -1,7 +1,6 @@
 
 .contenedor {
   width: 100%;
-  min-height: 100vh;     /* asegura que al menos ocupe toda la altura de la pantalla */
   display: flex;
   flex-direction: column; /* apila los elementos uno debajo del otro */
   align-items: center;    /* centra horizontalmente */
