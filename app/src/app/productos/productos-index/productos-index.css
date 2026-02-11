@@ -3,22 +3,21 @@
   flex-direction: column;
   align-items: center;   /* centra horizontalmente */
   justify-content: center;
-  padding: 2rem;
   background: #000000;
 }
 
 .product-list {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
   gap: 2rem;
   width: 100%;
-  max-width: 1200px;   /* limita el ancho total */
+  max-width: 1800px;   /* limita el ancho total */
   justify-items: center; /* centra cada tarjeta dentro de la grilla */
 }
 
 .product-card {
   width: 100%;
-  max-width: 300px;
+  max-width: 450px;
   transition: transform 0.2s ease, box-shadow 0.2s ease;
   background: #000000;
 }
@@ -27,6 +26,8 @@
   transform: translateY(-6px);
   box-shadow: 0 6px 16px rgba(0,0,0,0.2);
 }
+
+
 
 mat-card {
   display: flex;

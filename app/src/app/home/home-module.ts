@@ -9,11 +9,13 @@ import {MatGridListModule} from '@angular/material/grid-list';
 import { MatButtonModule } from '@angular/material/button'; 
 import { MatIconModule } from '@angular/material/icon';
 import { Servicios } from './servicios/servicios';
+import { Contacto } from './contacto/contacto';
 @NgModule({
   declarations: [
     Inicio,
     AcercaDe,
-    Servicios
+    Servicios,
+    Contacto
   ],
   imports: [
     CommonModule,

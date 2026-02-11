@@ -165,7 +165,7 @@
 
 
 
-@media (max-width: 768px) {
+@media (max-width: 1210px) {
   .desktop-only {
     display: none;
   }

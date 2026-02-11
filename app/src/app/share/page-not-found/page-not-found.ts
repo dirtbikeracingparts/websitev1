@@ -1,5 +1,6 @@
 import { Component } from '@angular/core';
 import { Router } from '@angular/router';
+import { FondoService } from '../api/fondo.service';
 
 @Component({
   selector: 'app-page-not-found',
@@ -8,9 +9,10 @@ import { Router } from '@angular/router';
   styleUrl: './page-not-found.css',
 })
 export class PageNotFound {
-  constructor(private router: Router) { } 
+  constructor(private router: Router,private fondoService: FondoService) { } 
   irInicio() { 
     // Redireccionar a la ruta raíz  
     this.router.navigate(['/']); 
+    this.fondoService.activarFondoNormal();
   } 
 }
