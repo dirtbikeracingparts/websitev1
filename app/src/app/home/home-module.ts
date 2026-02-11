@@ -8,10 +8,12 @@ import {MatCardModule} from '@angular/material/card';
 import {MatGridListModule} from '@angular/material/grid-list'; 
 import { MatButtonModule } from '@angular/material/button'; 
 import { MatIconModule } from '@angular/material/icon';
+import { Servicios } from './servicios/servicios';
 @NgModule({
   declarations: [
     Inicio,
-    AcercaDe
+    AcercaDe,
+    Servicios
   ],
   imports: [
     CommonModule,
