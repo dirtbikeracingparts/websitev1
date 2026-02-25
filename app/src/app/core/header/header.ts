@@ -1,6 +1,7 @@
 import { Component } from '@angular/core';
 import { Router } from '@angular/router';
 import { FondoService } from '../../share/api/fondo.service';
+import { CarritoService } from '../../share/app/carrito.service';
 
 @Component({
   selector: 'app-header',
@@ -9,22 +10,42 @@ import { FondoService } from '../../share/api/fondo.service';
   styleUrl: './header.css',
 })
 export class Header {
+  cantidadCarrito = 0;
+
   constructor(
     private router: Router,
     private fondoService: FondoService,
+    private carritoService: CarritoService,
   ) {}
-  irAProductos() {
-    this.fondoService.activarFondoAlternativo();
-    this.router.navigate(['/productos']);
+
+  ngOnInit() {
+    this.carritoService.carrito$.subscribe((carrito) => {
+      this.cantidadCarrito = carrito.reduce((acc, p) => acc + p.cantidad, 0);
+    });
+  }
+
+  irAProductos(categoria: string) {
+    //this.fondoService.activarFondoAlternativo();
+    //this.fondoService.activarFondoProductos();
+    //console.log('Categoría recibida:', categoria); // 👈 Verificación en consola
+    //this.router.navigate(['/productos', categoria]);
   }
   irAInicio() {
     this.fondoService.activarFondoNormal();
+    this.fondoService.activarFondoNormalProductos();
     this.router.navigate(['/inicio']);
   }
 
   irAcercaDe() {
     this.fondoService.activarFondoNormal();
+    this.fondoService.activarFondoNormalProductos();
     this.router.navigate(['/acercade']);
+  }
+
+  irACarrito() {
+    //this.fondoService.activarFondoAlternativo();
+    //this.fondoService.activarFondoProductos();
+    //this.router.navigate(['/carrito']);
   }
 
   isSidenavOpen = false;

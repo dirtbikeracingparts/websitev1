@@ -22,11 +22,14 @@ import { MatProgressBarModule } from '@angular/material/progress-bar';
 import { FormsModule } from '@angular/forms';;
 import { ProductosRoutingModule } from './productos-routing-module';
 import { ProductosIndex } from './productos-index/productos-index';
+import { ProductoDetalle } from './producto-detalle/producto-detalle';
+import { MatExpansionModule } from '@angular/material/expansion';
 
 
 @NgModule({
   declarations: [
-    ProductosIndex
+    ProductosIndex,
+    ProductoDetalle
   ],
   imports: [
     CommonModule,
@@ -51,6 +54,7 @@ import { ProductosIndex } from './productos-index/productos-index';
     ReactiveFormsModule,
     MatProgressBarModule,
     FormsModule,
+    MatExpansionModule
   ]
 })
 export class ProductosModule { }

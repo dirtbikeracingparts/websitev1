@@ -16,18 +16,18 @@ body {
 }
 
 .body-container.fondo-alternativo {
-  background: #00000000;
+  background: #ffffff;
   background-size: cover;
 }
 
 /* Overlay oscuro */
-.filtro-oscuro {
-  position: absolute;
-  inset: 0;
-  background: rgba(0, 0, 0, 0.57);
-  z-index: 0;
-  pointer-events: none;
-}
+  .filtro-oscuro {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.57);
+    z-index: 0;
+    pointer-events: none;
+  }
 
 /* Contenido principal */
 .main-content {
@@ -35,14 +35,22 @@ body {
   /* ocupa todo el espacio disponible */
   position: relative;
   /* encima del overlay */
+  z-index: 1;
+}
+
+.main-content.fondo-blanco {
+  flex: 1;
+  /* ocupa todo el espacio disponible */
+  position: relative;
+  /* encima del overlay */
   padding: 20px;
   z-index: 1;
+  background-color: rgb(255, 255, 255);
 }
 
 /* Header y Footer encima del overlay */
 app-header,
-app-footer,
-ngx-sonner-toaster {
+app-footer{
   position: relative;
   z-index: 2;
 }

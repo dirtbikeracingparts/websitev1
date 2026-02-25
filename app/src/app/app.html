@@ -9,7 +9,7 @@
   <app-header></app-header>
 
   <!-- Aquí Angular inyecta cada página -->
-  <main class="main-content">
+  <main class="main-content" [class.fondo-blanco]="fondoProductos | async">
     <router-outlet></router-outlet>
   </main>
 

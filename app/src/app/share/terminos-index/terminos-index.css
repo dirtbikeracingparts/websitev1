@@ -1,0 +1,99 @@
+/* Contenedor principal */
+.terminos-condiciones {
+    max-height: 70vh;
+    /* limita la altura al 70% de la ventana */
+    overflow-y: auto;
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: #ffffff;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    font-family: "Segoe UI", Arial, sans-serif;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Título principal */
+.terminos-condiciones h1 {
+    font-size: 28px;
+    margin-bottom: 20px;
+    color: #007bff;
+    /* azul corporativo */
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Subtítulos */
+.terminos-condiciones h2 {
+    font-size: 20px;
+    margin-top: 25px;
+    margin-bottom: 10px;
+    color: #444;
+    border-bottom: 2px solid #007bff;
+    padding-bottom: 5px;
+}
+
+/* Párrafos */
+.terminos-condiciones p {
+    margin-bottom: 15px;
+    font-size: 15px;
+}
+
+/* Listas */
+.terminos-condiciones ul {
+    margin: 10px 0 20px 20px;
+    padding: 0;
+}
+
+.terminos-condiciones li {
+    margin-bottom: 8px;
+    font-size: 15px;
+}
+
+/* Enlaces */
+.terminos-condiciones a {
+    color: #007bff;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.terminos-condiciones a:hover {
+    text-decoration: underline;
+}
+
+/* Responsivo */
+@media (max-width: 600px) {
+    .terminos-condiciones {
+        padding: 20px;
+        font-size: 14px;
+    }
+
+    .terminos-condiciones h1 {
+        font-size: 24px;
+    }
+
+    .terminos-condiciones h2 {
+        font-size: 18px;
+    }
+}
+
+.equisModal {
+    text-align: right;
+}
+
+.cerrar-modal {
+    padding: 0px;
+    background: transparent;
+    border: none;
+    font-size: 22px;
+    font-weight: bold;
+    color: #333;
+    cursor: pointer;
+}
+
+.cerrar-modal:hover {
+    color: #d9534f;
+    /* rojo al pasar el mouse */
+}

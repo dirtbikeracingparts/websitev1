@@ -14,6 +14,7 @@
   justify-content: space-between;
   flex-wrap: wrap;             /* permite que se acomode en móviles */
   gap: 40px;
+  padding-bottom: 20px;
 }
 
 .footer-section {
@@ -25,7 +26,7 @@
   font-size: 1.2rem;
   font-weight: 700;
   margin-bottom: 15px;
-  color: #ff9800;              /* color destacado */
+  color: #ffffff;              /* color destacado */
 }
 
 .footer-section p,
@@ -73,8 +74,9 @@
 }
 
 .footer-bottom {
+  padding-top: 30px;
   border-top: 1px solid #444;
-  text-align: left;
+  text-align: center;
   font-size: 0.85rem;
   color: #aaa;
 }
@@ -116,7 +118,7 @@
 .footer-section.contacto h5 {
   font-size: 1.4rem;
   margin-bottom: 10px;
-  color: #ff9800; /* color destacado para el título */
+  color: #f8f8f8; /* color destacado para el título */
 }
 
 .footer-section.contacto p {

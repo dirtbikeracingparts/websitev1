@@ -5,6 +5,8 @@ import { PageNotFound } from './share/page-not-found/page-not-found';
 import { AcercaDe } from './home/acerca-de/acerca-de';
 import { Servicios } from './home/servicios/servicios';
 import { Contacto } from './home/contacto/contacto';
+import { PoliticaIndex } from './share/politica-index/politica-index';
+import { TerminosIndex } from './share/terminos-index/terminos-index';
 
 const routes: Routes = [ 
 { path: 'inicio', component: Inicio }, 

@@ -1,31 +1,1245 @@
 [
   {
     "id": 1,
-    "nombre": "Casco Motocross Pro",
-    "descripcion": "Casco ligero con ventilación avanzada y certificación DOT.",
-    "precio": 25000,
-    "imagen": "/images/casco1.webp"
+    "nombre": "V Core Helmet",
+    "tituloDescripcion": "Ofreciendo rendimiento y comodidad a todos los conductores de motos de cross.",
+    "descripcion": "Con un rendimiento líder en su clase, el casco V1 Core ofrece características, seguridad y comodidad de vanguardia para los pilotos habituales, lo que lo convierte en uno de los cascos de motocross más competitivos del mercado. Combinando seguridad, ajuste y sensación, eleva una vez más el listón como casco económico con una visión de rendimiento.",
+    "especificaciones": [
+      {
+        "id": 1,
+        "especificacion": "Equipada con Mips®"
+      },
+      {
+        "id": 2,
+        "especificacion": "El sistema de liberación de visera está diseñado para liberarse en caso de choque."
+      },
+      {
+        "id": 3,
+        "especificacion": "Construcción ligera de carcasa de policarbonato moldeado por inyección y ABS"
+      },
+      {
+        "id": 4,
+        "especificacion": "4 tamaños de carcasa y 5 de EPS para un ajuste preciso"
+      },
+      {
+        "id": 5,
+        "especificacion": "Forro cómodo y almohadillas para las mejillas extraíbles y lavables"
+      },
+      {
+        "id": 7,
+        "especificacion": "9 entradas de aire y 4 salidas de aire para un flujo de aire óptimo"
+      },
+      {
+        "id": 8,
+        "especificacion": "Cumple con las certificaciones DOT"
+      }
+    ],
+    "certificaciones": [
+      {
+        "id": 1,
+        "certificacion": "Exceeds DOT"
+      }
+    ],
+    "MaterialesCare": {
+      "id": 1,
+      "titulo": "Para obtener instrucciones de cuidado, consulte nuestra",
+      "Nota": "Evite la exposición a aerosoles como repelentes de insectos y protectores solares, ya que pueden provocar que el acabado de su casco se despegue.",
+      "Materiales": "47 % carbono, 18 % EPS, 17 % EPP, 9 % PA, 9 % poliéster",
+      "Care": ""
+    },
+    "precio": 85000,
+    "categoria": "Cascos",
+    "imagenes": [
+      {
+        "id": 1,
+        "url": "/images/Imagen.webp",
+        "color": "Blanco"
+      },
+      {
+        "id": 2,
+        "url": "/images/Imagen1.webp",
+        "color": "Blanco"
+      },
+      {
+        "id": 3,
+        "url": "/images/Imagen2.webp",
+        "color": "Blanco"
+      },
+      {
+        "id": 4,
+        "url": "/images/Imagen3.webp",
+        "color": "Blanco"
+      },
+      {
+        "id": 5,
+        "url": "/images/Imagen5.webp",
+        "color": "Negro"
+      },
+      {
+        "id": 6,
+        "url": "/images/Imagen6.webp",
+        "color": "Negro"
+      },
+      {
+        "id": 7,
+        "url": "/images/Imagen7.webp",
+        "color": "Negro"
+      },
+      {
+        "id": 8,
+        "url": "/images/Imagen9.webp",
+        "color": "Negro"
+      },
+      {
+        "id": 9,
+        "url": "/images/Imagen10.webp",
+        "color": "Azul"
+      },
+      {
+        "id": 10,
+        "url": "/images/Imagen11.webp",
+        "color": "Azul"
+      },
+      {
+        "id": 11,
+        "url": "/images/Imagen12.webp",
+        "color": "Azul"
+      },
+      {
+        "id": 12,
+        "url": "/images/Imagen14.webp",
+        "color": "Azul"
+      },
+      {
+        "id": 13,
+        "url": "/images/Imagen15.webp",
+        "color": "Rojo"
+      },
+      {
+        "id": 14,
+        "url": "/images/Imagen16.webp",
+        "color": "Rojo"
+      },
+      {
+        "id": 15,
+        "url": "/images/Imagen18.webp",
+        "color": "Rojo"
+      },
+      {
+        "id": 16,
+        "url": "/images/Imagen19.webp",
+        "color": "Rojo"
+      },
+      {
+        "id": 17,
+        "url": "/images/Imagen4.webp",
+        "color": "Blanco"
+      }
+    ]
   },
   {
     "id": 2,
-    "nombre": "Casco Enduro X",
-    "descripcion": "Diseño resistente para terrenos extremos, incluye visor desmontable.",
-    "precio": 45000,
-    "imagen": "/images/casco2.webp"
+    "nombre": "V1 Shield Helmet",
+    "tituloDescripcion": "El nuevo estándar",
+    "descripcion": "El casco V1 Shield ofrece una gama de características avanzadas para mejorar la seguridad, el ajuste y la comodidad del conductor, lo que lo convierte en uno de los cascos de moto de nivel básico más competitivos y versátiles del mercado. Al cumplir con las nuevas certificaciones ECE 22.06 y DOT, estamos aquí para elevar sus estándares de ajuste y funcionalidad en todos los ámbitos.",
+    "especificaciones": [
+      {
+        "id": 1,
+        "especificacion": "Se ha demostrado que el sistema de protección adicional Mips® reduce el movimiento de rotación cuando se implementa en un casco al absorber y redirigir energías y fuerzas que de otro modo se transmitirían al cerebro."
+      },
+      {
+        "id": 2,
+        "especificacion": "Visera ajustable con tornillos laterales desmontables"
+      },
+      {
+        "id": 3,
+        "especificacion": "La construcción liviana de la carcasa de policarbonato moldeado por inyección y ABS está diseñada para dispersar la energía en caso de choque."
+      },
+      {
+        "id": 4,
+        "especificacion": "4 tamaños de carcasa y 5 de EPS para un ajuste preciso"
+      },
+      {
+        "id": 5,
+        "especificacion": "Forro cómodo y almohadillas para las mejillas extraíbles y lavables"
+      },
+      {
+        "id": 6,
+        "especificacion": "Cubierta de ventilación bucal extraíble y mentonera acolchada de EVA"
+      },
+      {
+        "id": 7,
+        "especificacion": "7 entradas de aire y 4 salidas de aire para un flujo de aire óptimo"
+      },
+      {
+        "id": 8,
+        "especificacion": "Cumple con las certificaciones ECE 22.06 y DOT"
+      }
+    ],
+    "MaterialesCare": {
+      "id": 1,
+      "titulo": "Para obtener instrucciones de cuidado, consulte nuestra",
+      "Nota": "Evite la exposición a aerosoles como repelentes de insectos y protectores solares, ya que pueden provocar que el acabado de su casco se despegue.",
+      "Materiales": "54% ABS, 16% EPS, 6% pintura, 6% PA",
+      "Care": ""
+    },
+    "precio": 115000,
+    "categoria": "Cascos",
+    "imagenes": [
+      {
+        "id": 18,
+        "url": "/images/V1ShieldHelmet4.webp",
+        "color": "Rojo"
+      },
+      {
+        "id": 19,
+        "url": "/images/V1ShieldHelmet25.webp",
+        "color": "Rojo"
+      },
+      {
+        "id": 20,
+        "url": "/images/V1ShieldHelmet1.webp",
+        "color": "Rojo"
+      },
+      {
+        "id": 21,
+        "url": "/images/V1ShieldHelmet2.webp",
+        "color": "Rojo"
+      },
+      {
+        "id": 22,
+        "url": "/images/V1ShieldHelmet3.webp",
+        "color": "Rojo"
+      },
+      {
+        "id": 23,
+        "url": "/images/V1ShieldHelmet17.webp",
+        "color": "Azul"
+      },
+      {
+        "id": 24,
+        "url": "/images/V1ShieldHelmet15.webp",
+        "color": "Azul"
+      },
+      {
+        "id": 25,
+        "url": "/images/V1ShieldHelmet16.webp",
+        "color": "Azul"
+      },
+      {
+        "id": 26,
+        "url": "/images/V1ShieldHelmet18.webp",
+        "color": "Azul"
+      },
+      {
+        "id": 27,
+        "url": "/images/V1ShieldHelmet19.webp",
+        "color": "Azul"
+      },
+      {
+        "id": 28,
+        "url": "/images/V1ShieldHelmet6.webp",
+        "color": "Verde"
+      },
+      {
+        "id": 29,
+        "url": "/images/V1ShieldHelmet9.webp",
+        "color": "Verde"
+      },
+      {
+        "id": 30,
+        "url": "/images/V1ShieldHelmet8.webp",
+        "color": "Verde"
+      },
+      {
+        "id": 31,
+        "url": "/images/V1ShieldHelmet10.webp",
+        "color": "Verde"
+      },
+      {
+        "id": 32,
+        "url": "/images/V1ShieldHelmet5.webp",
+        "color": "Verde"
+      },
+      {
+        "id": 33,
+        "url": "/images/V1ShieldHelmet11.webp",
+        "color": "Negro"
+      },
+      {
+        "id": 34,
+        "url": "/images/V1ShieldHelmet12.webp",
+        "color": "Negro"
+      },
+      {
+        "id": 35,
+        "url": "/images/V1ShieldHelmet13.webp",
+        "color": "Negro"
+      },
+      {
+        "id": 36,
+        "url": "/images/V1ShieldHelmet14.webp",
+        "color": "Negro"
+      },
+      {
+        "id": 37,
+        "url": "/images/V1ShieldHelmet21.webp",
+        "color": "Anaranjado"
+      },
+      {
+        "id": 38,
+        "url": "/images/V1ShieldHelmet22.webp",
+        "color": "Anaranjado"
+      },
+      {
+        "id": 39,
+        "url": "/images/V1ShieldHelmet23.webp",
+        "color": "Anaranjado"
+      },
+      {
+        "id": 40,
+        "url": "/images/V1ShieldHelmet24.webp",
+        "color": "Anaranjado"
+      },
+      {
+        "id": 41,
+        "url": "/images/V1ShieldHelmet20.webp",
+        "color": "Anaranjado"
+      },
+      {
+        "id": 42,
+        "url": "/images/V1ShieldHelmet30.webp",
+        "color": "Rosado"
+      },
+      {
+        "id": 43,
+        "url": "/images/V1ShieldHelmet26.webp",
+        "color": "Rosado"
+      },
+      {
+        "id": 44,
+        "url": "/images/V1ShieldHelmet27.webp",
+        "color": "Rosado"
+      },
+      {
+        "id": 45,
+        "url": "/images/V1ShieldHelmet28.webp",
+        "color": "Rosado"
+      },
+      {
+        "id": 46,
+        "url": "/images/V1ShieldHelmet29.webp",
+        "color": "Rosado"
+      }
+    ]
   },
   {
     "id": 3,
-    "nombre": "Casco Racing Carbon",
-    "descripcion": "Fabricado en fibra de carbono, máxima protección y estilo.",
-    "precio": 63000,
-    "imagen": "/images/casco3.webp"
+    "nombre": "V1 Solid Helmet",
+    "tituloDescripcion": "El nuevo estándar",
+    "descripcion": "El casco V1 Solid ofrece una gama de características avanzadas para mejorar la seguridad, el ajuste y la comodidad del conductor, lo que lo convierte en uno de los cascos de moto de nivel básico más competitivos y versátiles del mercado. Al cumplir con las nuevas certificaciones ECE 22.06 y DOT, estamos aquí para elevar sus estándares de ajuste y funcionalidad en todos los ámbitos.",
+    "especificaciones": [
+      {
+        "id": 1,
+        "especificacion": "Cumple con las certificaciones ECE 22.06 y DOT"
+      },
+      {
+        "id": 2,
+        "especificacion": "Equipado con Mips®"
+      },
+      {
+        "id": 3,
+        "especificacion": "4 tamaños de carcasa y 6 tamaños de EPS para un ajuste preciso (adultos y jóvenes)"
+      },
+      {
+        "id": 4,
+        "especificacion": "Visera ajustable"
+      },
+      {
+        "id": 5,
+        "especificacion": "Flujo de aire óptimo"
+      },
+      {
+        "id": 6,
+        "especificacion": "Almohadillas para las mejillas personalizables"
+      },
+      {
+        "id": 7,
+        "especificacion": "Forro cómodo y almohadillas para las mejillas extraíbles y lavables"
+      },
+      {
+        "id": 8,
+        "especificacion": "Kit para clima frío disponible (se vende por separado)"
+      },
+      {
+        "id": 9,
+        "especificacion": "Cierre de correa de barbilla con anillo en D de acero"
+      }
+    ],
+    "certificaciones": [
+      {
+        "id": 1,
+        "certificacion": "DOT and ECE22.06 standards"
+      }
+    ],
+    "MaterialesCare": {
+      "id": 1,
+      "titulo": "Para obtener instrucciones de cuidado, consulte nuestra",
+      "Nota": "Evite la exposición a aerosoles como repelentes de insectos y protectores solares, ya que pueden provocar que el acabado de su casco se despegue.",
+      "Materiales": "EPS, ABS, poliéster",
+      "Care": ""
+    },
+    "precio": 100000,
+    "categoria": "Cascos",
+    "imagenes": [
+      {
+        "id": 47,
+        "url": "/images/V1SolidHelmet5.webp",
+        "color": "Negro Brillante"
+      },
+      {
+        "id": 48,
+        "url": "/images/V1SolidHelmet1.webp",
+        "color": "Negro Brillante"
+      },
+      {
+        "id": 49,
+        "url": "/images/V1SolidHelmet2.webp",
+        "color": "Negro Brillante"
+      },
+      {
+        "id": 50,
+        "url": "/images/V1SolidHelmet3.webp",
+        "color": "Negro Brillante"
+      },
+      {
+        "id": 51,
+        "url": "/images/V1SolidHelmet4.webp",
+        "color": "Negro Brillante"
+      },
+      {
+        "id": 52,
+        "url": "/images/V1SolidHelmet6.webp",
+        "color": "Negro Mate"
+      },
+      {
+        "id": 53,
+        "url": "/images/V1SolidHelmet7.webp",
+        "color": "Negro Mate"
+      },
+      {
+        "id": 54,
+        "url": "/images/V1SolidHelmet8.webp",
+        "color": "Negro Mate"
+      },
+      {
+        "id": 55,
+        "url": "/images/V1SolidHelmet9.webp",
+        "color": "Negro Mate"
+      },
+      {
+        "id": 56,
+        "url": "/images/V1SolidHelmet10.webp",
+        "color": "Negro Mate"
+      },
+      {
+        "id": 57,
+        "url": "/images/V1SolidHelmet16.webp",
+        "color": "Blanco"
+      },
+      {
+        "id": 58,
+        "url": "/images/V1SolidHelmet12.webp",
+        "color": "Blanco"
+      },
+      {
+        "id": 59,
+        "url": "/images/V1SolidHelmet13.webp",
+        "color": "Blanco"
+      },
+      {
+        "id": 60,
+        "url": "/images/V1SolidHelmet14.webp",
+        "color": "Blanco"
+      },
+      {
+        "id": 61,
+        "url": "/images/V1SolidHelmet15.webp",
+        "color": "Blanco"
+      },
+      {
+        "id": 62,
+        "url": "/images/V1SolidHelmet20.webp",
+        "color": "Café"
+      },
+      {
+        "id": 63,
+        "url": "/images/V1SolidHelmet21.webp",
+        "color": "Café"
+      },
+      {
+        "id": 64,
+        "url": "/images/V1SolidHelmet17.webp",
+        "color": "Café"
+      },
+      {
+        "id": 65,
+        "url": "/images/V1SolidHelmet18.webp",
+        "color": "Café"
+      },
+      {
+        "id": 66,
+        "url": "/images/V1SolidHelmet19.webp",
+        "color": "Café"
+      }
+    ]
   },
   {
     "id": 4,
-    "nombre": "Casco Racing Carbon",
-    "descripcion": "Fabricado en fibra de carbono, máxima protección y estilo.",
-    "precio": 63000,
-    "imagen": "/images/casco3.webp"
+    "nombre": "V1 Kairos Helmet",
+    "tituloDescripcion": "El nuevo estándar",
+    "descripcion": "El casco V1 Kairos ofrece una gama de características avanzadas para mejorar la seguridad, el ajuste y la comodidad del conductor, lo que lo convierte en uno de los cascos de moto de nivel básico más competitivos y versátiles del mercado. Al cumplir con las nuevas certificaciones ECE 22.06 y DOT, estamos aquí para elevar sus estándares de ajuste y funcionalidad en todos los ámbitos",
+    "especificaciones": [
+      {
+        "id": 1,
+        "especificacion": "Se ha demostrado que el sistema de protección adicional Mips® reduce el movimiento de rotación cuando se implementa en un casco al absorber y redirigir energías y fuerzas que de otro modo se transmitirían al cerebro."
+      },
+      {
+        "id": 2,
+        "especificacion": "Visera ajustable con tornillos laterales desmontables"
+      },
+      {
+        "id": 3,
+        "especificacion": "La construcción liviana de la carcasa de policarbonato moldeado por inyección y ABS está diseñada para dispersar la energía en caso de choque."
+      },
+      {
+        "id": 4,
+        "especificacion": "4 tamaños de carcasa y 5 de EPS para un ajuste preciso"
+      },
+      {
+        "id": 5,
+        "especificacion": "Forro cómodo y almohadillas para las mejillas extraíbles y lavables"
+      },
+      {
+        "id": 6,
+        "especificacion": "Cubierta de ventilación bucal extraíble y mentonera acolchada de EVA"
+      },
+      {
+        "id": 7,
+        "especificacion": "7 entradas de aire y 4 salidas de aire para un flujo de aire óptimo"
+      },
+      {
+        "id": 8,
+        "especificacion": "Cumple con las certificaciones ECE 22.06 y DOT"
+      }
+    ],
+    "MaterialesCare": {
+      "id": 1,
+      "titulo": "Para obtener instrucciones de cuidado, consulte nuestra",
+      "Nota": "Evite la exposición a aerosoles como repelentes de insectos y protectores solares, ya que pueden provocar que el acabado de su casco se despegue.",
+      "Materiales": "54% ABS, 16% EPS, 6% pintura, 6% PA",
+      "Care": ""
+    },
+    "precio": 117000,
+    "categoria": "Cascos",
+    "imagenes": [
+      {
+        "id": 67,
+        "url": "/images/V1KairosHelmet2.webp",
+        "color": "Negro"
+      },
+      {
+        "id": 68,
+        "url": "/images/V1KairosHelmet3.webp",
+        "color": "Negro"
+      },
+      {
+        "id": 69,
+        "url": "/images/V1KairosHelmet4.webp",
+        "color": "Negro"
+      },
+      {
+        "id": 70,
+        "url": "/images/V1KairosHelmet5.webp",
+        "color": "Negro"
+      },
+      {
+        "id": 71,
+        "url": "/images/V1KairosHelmet6.webp",
+        "color": "Negro"
+      },
+      {
+        "id": 72,
+        "url": "/images/V1KairosHelmet7.webp",
+        "color": "Blanco"
+      },
+      {
+        "id": 73,
+        "url": "/images/V1KairosHelmet8.webp",
+        "color": "Blanco"
+      },
+      {
+        "id": 74,
+        "url": "/images/V1KairosHelmet9.webp",
+        "color": "Blanco"
+      },
+      {
+        "id": 75,
+        "url": "/images/V1KairosHelmet10.webp",
+        "color": "Blanco"
+      },
+      {
+        "id": 76,
+        "url": "/images/V1KairosHelmet11.webp",
+        "color": "Blanco"
+      },
+      {
+        "id": 77,
+        "url": "/images/V1KairosHelmet12.webp",
+        "color": "Verde"
+      },
+      {
+        "id": 78,
+        "url": "/images/V1KairosHelmet13.webp",
+        "color": "Verde"
+      },
+      {
+        "id": 79,
+        "url": "/images/V1KairosHelmet14.webp",
+        "color": "Verde"
+      },
+      {
+        "id": 80,
+        "url": "/images/V1KairosHelmet15.webp",
+        "color": "Verde"
+      },
+      {
+        "id": 81,
+        "url": "/images/V1KairosHelmet1.webp",
+        "color": "Verde"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "nombre": "V1 Collect Helmet",
+    "tituloDescripcion": "El nuevo estándar",
+    "descripcion": "El casco V1 Collect ofrece una gama de características avanzadas para mejorar la seguridad, el ajuste y la comodidad del conductor, lo que lo convierte en uno de los cascos de moto de nivel básico más competitivos y versátiles del mercado. Al cumplir con las nuevas certificaciones ECE 22.06 y DOT, estamos aquí para elevar sus estándares de ajuste y funcionalidad en todos los ámbitos",
+    "especificaciones": [
+      {
+        "id": 1,
+        "especificacion": "Se ha demostrado que el sistema de protección adicional Mips® reduce el movimiento de rotación cuando se implementa en un casco al absorber y redirigir energías y fuerzas que de otro modo se transmitirían al cerebro."
+      },
+      {
+        "id": 2,
+        "especificacion": "Visera ajustable con tornillos laterales desmontables"
+      },
+      {
+        "id": 3,
+        "especificacion": "La construcción liviana de la carcasa de policarbonato moldeado por inyección y ABS está diseñada para dispersar la energía en caso de choque."
+      },
+      {
+        "id": 4,
+        "especificacion": "4 tamaños de carcasa y 5 de EPS para un ajuste preciso"
+      },
+      {
+        "id": 5,
+        "especificacion": "Forro cómodo y almohadillas para las mejillas extraíbles y lavables"
+      },
+      {
+        "id": 6,
+        "especificacion": "Cubierta de ventilación bucal extraíble y mentonera acolchada de EVA"
+      },
+      {
+        "id": 7,
+        "especificacion": "7 entradas de aire y 4 salidas de aire para un flujo de aire óptimo"
+      },
+      {
+        "id": 8,
+        "especificacion": "Cumple con las certificaciones ECE 22.06 y DOT"
+      }
+    ],
+    "MaterialesCare": {
+      "id": 1,
+      "titulo": "Para obtener instrucciones de cuidado, consulte nuestra",
+      "Nota": "Evite la exposición a aerosoles como repelentes de insectos y protectores solares, ya que pueden provocar que el acabado de su casco se despegue.",
+      "Materiales": "54% ABS, 16% EPS, 6% pintura, 6% PA",
+      "Care": ""
+    },
+    "precio": 115000,
+    "categoria": "Cascos",
+    "imagenes": [
+      {
+        "id": 82,
+        "url": "/images/V1CollectHelmet21.webp",
+        "color": "Verde"
+      },
+      {
+        "id": 83,
+        "url": "/images/V1CollectHelmet2.webp",
+        "color": "Verde"
+      },
+      {
+        "id": 84,
+        "url": "/images/V1CollectHelmet3.webp",
+        "color": "Verde"
+      },
+      {
+        "id": 85,
+        "url": "/images/V1CollectHelmet4.webp",
+        "color": "Verde"
+      },
+      {
+        "id": 86,
+        "url": "/images/V1CollectHelmet5.webp",
+        "color": "Verde"
+      },
+      {
+        "id": 87,
+        "url": "/images/V1CollectHelmet6.webp",
+        "color": "Morado"
+      },
+      {
+        "id": 88,
+        "url": "/images/V1CollectHelmet7.webp",
+        "color": "Morado"
+      },
+      {
+        "id": 89,
+        "url": "/images/V1CollectHelmet8.webp",
+        "color": "Morado"
+      },
+      {
+        "id": 90,
+        "url": "/images/V1CollectHelmet9.webp",
+        "color": "Morado"
+      },
+      {
+        "id": 91,
+        "url": "/images/V1CollectHelmet10.webp",
+        "color": "Morado"
+      },
+      {
+        "id": 92,
+        "url": "/images/V1CollectHelmet11.webp",
+        "color": "Blanco"
+      },
+      {
+        "id": 93,
+        "url": "/images/V1CollectHelmet12.webp",
+        "color": "Blanco"
+      },
+      {
+        "id": 94,
+        "url": "/images/V1CollectHelmet13.webp",
+        "color": "Blanco"
+      },
+      {
+        "id": 95,
+        "url": "/images/V1CollectHelmet14.webp",
+        "color": "Blanco"
+      },
+      {
+        "id": 96,
+        "url": "/images/V1CollectHelmet15.webp",
+        "color": "Blanco"
+      },
+      {
+        "id": 97,
+        "url": "/images/V1CollectHelmet16.webp",
+        "color": "Azul"
+      },
+      {
+        "id": 98,
+        "url": "/images/V1CollectHelmet17.webp",
+        "color": "Azul"
+      },
+      {
+        "id": 99,
+        "url": "/images/V1CollectHelmet18.webp",
+        "color": "Azul"
+      },
+      {
+        "id": 100,
+        "url": "/images/V1CollectHelmet19.webp",
+        "color": "Azul"
+      },
+      {
+        "id": 101,
+        "url": "/images/V1CollectHelmet20.webp",
+        "color": "Azul"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "nombre": "Main Kairos Mirrored",
+    "tituloDescripcion": "See more with pro-level Vue dirt bike goggles",
+    "descripcion": "The Vue Vision Limited Edition Vivid Lens Goggles ensure the widest field of view of our goggles and reduce distractions from the side. They feature a pre-curved, injection-molded polycarbonate lens for distortion-free optical clarity and increased impact resistance. For lens swapping and removal, Vue Goggles use our TruLock system. The system's turn-to-release tabs allow you to change lenses in seconds. Rounding out these pro-level goggles are a 45 mm strap, a high-flow 360° venting system that keeps you cool and reduces fogging, and a comfortable 3-layer foam to keep sweat out of your eyes. It’s paired with VIVID lens technology, which ensures nothing comes between you and great vision as you tackle unpredictable light and trail conditions.",
+    "especificaciones": [
+      {
+        "id": 1,
+        "especificacion": "Wide view port provides exceptional peripheral vision"
+      },
+      {
+        "id": 2,
+        "especificacion": "Injected polycarbonate lens with Vivid technology is designed to provide optical clarity and protect against roost impact"
+      },
+      {
+        "id": 3,
+        "especificacion": "TruLock system makes lens replacement quick and easy"
+      },
+      {
+        "id": 4,
+        "especificacion": "Soft TPU faceplate forms to rider's face for improved comfort"
+      },
+      {
+        "id": 5,
+        "especificacion": "Forro cómodo y almohadillas para las mejillas extraíbles y lavables"
+      },
+      {
+        "id": 6,
+        "especificacion": "Cubierta de ventilación bucal extraíble y mentonera acolchada de EVA"
+      },
+      {
+        "id": 7,
+        "especificacion": "7 entradas de aire y 4 salidas de aire para un flujo de aire óptimo"
+      },
+      {
+        "id": 8,
+        "especificacion": "Cumple con las certificaciones ECE 22.06 y DOT"
+      }
+    ],
+    "MaterialesCare": {
+      "id": 1,
+      "titulo": "Para obtener instrucciones de cuidado, consulte nuestra",
+      "Nota": "Evite la exposición a aerosoles como repelentes de insectos y protectores solares, ya que pueden provocar que el acabado de su casco se despegue.",
+      "Materiales": "54% ABS, 16% EPS, 6% pintura, 6% PA",
+      "Care": ""
+    },
+    "precio": 30000,
+    "categoria": "Goggles",
+    "imagenes": [
+      {
+        "id": 102,
+        "url": "/images/MainKairos1.webp",
+        "color": "Blanco"
+      },
+      {
+        "id": 103,
+        "url": "/images/MainKairos2.webp",
+        "color": "Verde"
+      },
+      {
+        "id": 104,
+        "url": "/images/MainKairos3.webp",
+        "color": "Rojo"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "nombre": "Airspace Drip Mirrored Lens Googles",
+    "descripcion": "Casco ligero con ventilación avanzada y certificación DOT.",
+    "precio": 45000,
+    "categoria": "Goggles",
+    "imagenes": [
+      {
+        "id": 105,
+        "url": "/images/AirSpace1.webp",
+        "color": "Blanco"
+      },
+      {
+        "id": 106,
+        "url": "/images/AirSpace2.webp",
+        "color": "Negro"
+      },
+      {
+        "id": 107,
+        "url": "/images/AirSpace3.webp",
+        "color": "Anaranjado"
+      },
+      {
+        "id": 108,
+        "url": "/images/AirSpace4.webp",
+        "color": "Rojo"
+      },
+      {
+        "id": 109,
+        "url": "/images/AirSpace5.webp",
+        "color": "Verde"
+      },
+      {
+        "id": 110,
+        "url": "/images/AirSpace6.webp",
+        "color": "Verde Limon"
+      },
+      {
+        "id": 111,
+        "url": "/images/AirSpace7.webp",
+        "color": "Gris"
+      },
+      {
+        "id": 112,
+        "url": "/images/AirSpace8.webp",
+        "color": "Vino"
+      },
+      {
+        "id": 113,
+        "url": "/images/AirSpace9.webp",
+        "color": "Turquesa"
+      },
+      {
+        "id": 114,
+        "url": "/images/AirSpace10.webp",
+        "color": "Celeste"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "nombre": "Main Collect Mirror Lens Goggles",
+    "descripcion": "Casco ligero con ventilación avanzada y certificación DOT.",
+    "precio": 25000,
+    "categoria": "Goggles",
+    "imagenes": [
+      {
+        "id": 115,
+        "url": "/images/CollectMirror2.webp",
+        "color": "Anaranjado"
+      },
+      {
+        "id": 116,
+        "url": "/images/CollectMirror3.webp",
+        "color": "Blanco"
+      },
+      {
+        "id": 117,
+        "url": "/images/CollectMirror4.webp",
+        "color": "Turquesa"
+      },
+      {
+        "id": 118,
+        "url": "/images/CollectMirror5.webp",
+        "color": "Verde"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "nombre": "Main Goggles",
+    "descripcion": "Casco ligero con ventilación avanzada y certificación DOT.",
+    "precio": 25000,
+    "categoria": "Goggles",
+    "imagenes": [
+      {
+        "id": 119,
+        "url": "/images/MainGoogles2.webp",
+        "color": "Azul"
+      },
+      {
+        "id": 120,
+        "url": "/images/MainGoogles3.webp",
+        "color": "Negro"
+      },
+      {
+        "id": 121,
+        "url": "/images/MainGoogles4.webp",
+        "color": "Rosado"
+      },
+      {
+        "id": 122,
+        "url": "/images/MainGoogles5.webp",
+        "color": "Rojo"
+      },
+      {
+        "id": 123,
+        "url": "/images/MainGoogles6.webp",
+        "color": "Anaranjado"
+      },
+      {
+        "id": 124,
+        "url": "/images/MainGoogles7.webp",
+        "color": "Blanco"
+      },
+      {
+        "id": 125,
+        "url": "/images/MainGoogles8.webp",
+        "color": "Verde"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "nombre": "Main Mirrored",
+    "descripcion": "Casco ligero con ventilación avanzada y certificación DOT.",
+    "precio": 30000,
+    "categoria": "Goggles",
+    "imagenes": [
+      {
+        "id": 126,
+        "url": "/images/MainMirrored1.webp",
+        "color": "Rosado"
+      },
+      {
+        "id": 127,
+        "url": "/images/MainMirrored2.webp",
+        "color": "Rojo"
+      },
+      {
+        "id": 128,
+        "url": "/images/MainMirrored3.webp",
+        "color": "Anaranjado"
+      },
+      {
+        "id": 129,
+        "url": "/images/MainMirrored4.webp",
+        "color": "Verde"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "nombre": "Exhaust Yoshimura CRF250F/300F/RX 25-26 RS-2",
+    "tituloDescripcion": "STAINLESS FULL EXHAUST, W/ ALUMINUM MUFFLER",
+    "descripcion": "CRF250F 19-25 / CRF300F 2026 RS-2 STAINLESS FULL EXHAUST, W/ ALUMINUM MUFFLER",
+    "especificaciones": [
+      {
+        "id": 1,
+        "especificacion": "Honda CRF250F 2019"
+      },
+      {
+        "id": 2,
+        "especificacion": "Honda CRF250F 2020"
+      },
+      {
+        "id": 3,
+        "especificacion": "Honda CRF250F 2021"
+      },
+      {
+        "id": 4,
+        "especificacion": "Honda CRF250F 2022"
+      },
+      {
+        "id": 5,
+        "especificacion": "Honda CRF250F 2023"
+      },
+      {
+        "id": 6,
+        "especificacion": "Honda CRF250F 2024"
+      },
+      {
+        "id": 7,
+        "especificacion": "Honda CRF250F 2025"
+      },
+      {
+        "id": 8,
+        "especificacion": "Honda CRF300F 2026"
+      }
+    ],
+    "precio": 30000,
+    "categoria": "Exhaust",
+    "imagenes": [
+      {
+        "id": 130,
+        "url": "/images/YoshimuraCRF250F2.webp",
+        "color": "Gris"
+      },
+      {
+        "id": 131,
+        "url": "/images/YoshimuraCRF250F3.webp",
+        "color": "Gris"
+      },
+      {
+        "id": 132,
+        "url": "/images/YoshimuraCRF250F4.webp",
+        "color": "Gris"
+      },
+      {
+        "id": 132,
+        "url": "/images/YoshimuraCRF250F5.webp",
+        "color": "Gris"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "nombre": "Exhaust Yoshimura CRF300L/RX 25-26 RS-12",
+    "tituloDescripcion": "STAINLESS SLIP-ON EXHAUST, W/ STAINLESS MUFFLER",
+    "descripcion": "CRF300L/RALLY 21-25 RACE RS-12 STAINLESS SLIP-ON EXHAUST, W/ STAINLESS MUFFLER",
+    "especificaciones": [
+      {
+        "id": 1,
+        "especificacion": "Honda CRF300L 2021"
+      },
+      {
+        "id": 2,
+        "especificacion": "Honda CRF300L 2022"
+      },
+      {
+        "id": 3,
+        "especificacion": "Honda CRF300L 2023"
+      },
+      {
+        "id": 4,
+        "especificacion": "Honda CRF300L 2024"
+      },
+      {
+        "id": 5,
+        "especificacion": "Honda CRF300L 2025"
+      },
+      {
+        "id": 6,
+        "especificacion": "Honda CRF300L Rally 2021"
+      },
+      {
+        "id": 7,
+        "especificacion": "Honda CRF300L Rally 2022"
+      },
+      {
+        "id": 8,
+        "especificacion": "Honda CRF300L Rally 2023"
+      },
+      {
+        "id": 9,
+        "especificacion": "Honda CRF300L Rally 2024"
+      },
+      {
+        "id": 10,
+        "especificacion": "Honda CRF300L Rally 2025"
+      }
+    ],
+    "precio": 30000,
+    "categoria": "Exhaust",
+    "imagenes": [
+      {
+        "id": 130,
+        "url": "/images/YoshimuraCRF300L2.webp",
+        "color": "Gris"
+      },
+      {
+        "id": 131,
+        "url": "/images/YoshimuraCRF300L3.webp",
+        "color": "Gris"
+      },
+      {
+        "id": 132,
+        "url": "/images/YoshimuraCRF300L4.webp",
+        "color": "Gris"
+      },
+      {
+        "id": 132,
+        "url": "/images/YoshimuraCRF300L5.webp",
+        "color": "Gris"
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "nombre": "Exhaust Yoshimura CRF450R/RX 25-26 RS-12",
+    "tituloDescripcion": "STAINLESS FULL EXHAUST, W/ STAINLESS MUFFLER",
+    "descripcion": "CRF450R/RX 25-26 RS-12 STAINLESS FULL EXHAUST, W/ STAINLESS MUFFLER",
+    "especificaciones": [
+      {
+        "id": 1,
+        "especificacion": "Honda CRF450R 2025"
+      },
+      {
+        "id": 2,
+        "especificacion": "Honda CRF450R 2026"
+      },
+      {
+        "id": 3,
+        "especificacion": "Honda CRF450RX 2025"
+      },
+      {
+        "id": 4,
+        "especificacion": "Honda CRF450RX 2026"
+      }
+    ],
+    "precio": 30000,
+    "categoria": "Exhaust",
+    "imagenes": [
+      {
+        "id": 130,
+        "url": "/images/CRF450R.webp",
+        "color": "Gris"
+      },
+      {
+        "id": 131,
+        "url": "/images/CRF450R1.webp",
+        "color": "Gris"
+      },
+      {
+        "id": 132,
+        "url": "/images/CRF450R2.webp",
+        "color": "Gris"
+      },
+      {
+        "id": 132,
+        "url": "/images/CRF450R3.webp",
+        "color": "Gris"
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "nombre": "Exhaust Yoshimura TRANSALP 2024 RS3 ",
+    "tituloDescripcion": "STAINLESS SLIP-ON EXHAUST, W/ STAINLESS MUFFLER",
+    "descripcion": "TRANSALP 2024 RS-12 STAINLESS SLIP-ON EXHAUST, W/ STAINLESS MUFFLER",
+    "especificaciones": [
+      {
+        "id": 1,
+        "especificacion": "Honda Transalp 2024-2026"
+      }
+    ],
+    "precio": 30000,
+    "categoria": "Exhaust",
+    "imagenes": [
+      {
+        "id": 133,
+        "url": "/images/TRANSALP32024RS1.webp",
+        "color": "Gris"
+      },
+      {
+        "id": 134,
+        "url": "/images/TRANSALP2024RS2.webp",
+        "color": "Gris"
+      },
+      {
+        "id": 135,
+        "url": "/images/TRANSALP2024RS3.webp",
+        "color": "Gris"
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "nombre": "Exhaust Yoshimura YZ450F4",
+    "descripcion": "Casco ligero con ventilación avanzada y certificación DOT.",
+    "precio": 30000,
+    "categoria": "Exhaust",
+    "imagenes": [
+      {
+        "id": 136,
+        "url": "/images/YZ450F4.webp",
+        "color": "Gris"
+      },
+      {
+        "id": 137,
+        "url": "/images/YZ450F3.webp",
+        "color": "Gris"
+      },
+      {
+        "id": 138,
+        "url": "/images/YZ450F2.webp",
+        "color": "Gris"
+      },
+      {
+        "id": 139,
+        "url": "/images/YZ450F1.webp",
+        "color": "Gris"
+      }
+    ]
   }
-  
 ]

@@ -14,5 +14,6 @@ export class PageNotFound {
     // Redireccionar a la ruta raíz  
     this.router.navigate(['/']); 
     this.fondoService.activarFondoNormal();
+    this.fondoService.activarFondoNormalProductos();
   } 
 }

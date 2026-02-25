@@ -1,0 +1,406 @@
+/* Contenedor principal */
+.producto-card-body {
+  padding-top: 40px;
+  display: flex;
+  /* corregido: antes estaba "conwrap" */
+  gap: 70px;
+  text-align: center;
+  align-items: stretch;
+  width: 55%;
+  /* ocupa solo el 80% */
+  margin: 0 auto;
+  /* centra horizontalmente */
+}
+
+/* Columna izquierda: imágenes */
+.producto-imagenes {
+  flex: 1 1 90%;
+}
+
+.imagenes-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  /* dos imágenes por fila */
+  gap: 15px;
+}
+
+.imagen-item {
+  overflow: hidden;
+  /* mantiene el marco fijo */
+  border-radius: 8px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.2);
+  cursor: zoom-in;
+}
+
+.imagen-item img {
+  width: 100%;
+  height: auto;
+  transition: transform 0.4s ease;
+}
+
+/* Zoom al hacer click */
+.imagen-item img.zoomed {
+  transform: scale(1.5);
+  /* aumenta dentro del marco */
+  cursor: zoom-out;
+}
+
+.producto-header {
+  width: 100%;
+  border-bottom: 2px solid #d3d3d3;
+}
+
+.producto-info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  /* todo alineado a la izquierda */
+  gap: 20px;
+}
+
+.producto-nombre {
+  font-size: 2rem;
+  font-weight: bold;
+  margin: 0;
+  text-align: left;
+}
+
+.producto-precio {
+  font-size: 1.6rem;
+  font-weight: bold;
+  color: #ff9800;
+  margin: 0;
+}
+
+
+
+.producto-tallas,
+.producto-colores {
+  color: #000000;
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  gap: 8px;
+}
+
+.tallas-buttons button,
+.colores-buttons .color-btn {
+  margin-right: 8px;
+  margin-bottom: 8px;
+  border: 1px solid #ccc;
+  background-color: #e0e0e0;
+  cursor: pointer;
+  border-radius: 4px;
+  color: black;
+  padding: 0;
+  /* 👈 elimina padding interno */
+  justify-content: space-between;
+
+  width: 83px;
+  /* 👈 ancho fijo para el botón */
+  height: 83px;
+  /* 👈 alto fijo para el botón */
+}
+
+.imagenBoton {
+  width: 100%;
+  /* ocupa todo el ancho del botón */
+  height: 100%;
+  /* ocupa todo el alto del botón */
+  object-fit: cover;
+  /* ajusta la imagen sin deformarla */
+  border-radius: 4px;
+  /* opcional, para que siga el borde del botón */
+}
+
+.tallas-buttons button:hover,
+.colores-buttons .color-btn:hover {
+  background-color: #e0e0e0;
+}
+
+/* Colores predeterminados */
+.color-btn.blanco {
+  background-color: #000000;
+}
+
+.color-btn.negro {
+  background-color: #000;
+  color: #fff;
+}
+
+.color-btn.rojo {
+  background-color: #e53935;
+  color: #fff;
+}
+
+.color-btn.azul {
+  background-color: #1e88e5;
+  color: #fff;
+}
+
+.color-seleccionado {
+  color: #000000;
+  text-align: left;
+  font-size: 1.2rem;
+}
+
+.color-btn.seleccionado,
+.tallas-buttons button.seleccionado {
+  border: 2px solid #000;
+  /* borde negro */
+  background-color: #e0e0e0;
+}
+
+.colores-buttons .color-btn.seleccionado {
+  border: 2px solid #000 !important;
+}
+
+
+.producto-carrito {
+  width: 100%;
+
+}
+
+.btn-carrito {
+  width: 100%;
+  padding: 12px 20px;
+  background-color: #1d1d1d;
+  color: #fff;
+  border: 1px solid black;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.btn-carrito:hover {
+  background-color: #1d1d1d;
+}
+
+.btn-carrito:disabled {
+  background-color: #ccc;
+  /* gris cuando está deshabilitado */
+  cursor: not-allowed;
+}
+
+
+
+.producto-extra h3 {
+  margin-top: 20px;
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+.producto-extra p,
+.producto-extra ul {
+  margin: 8px 0;
+  font-size: 1rem;
+  color: #555;
+}
+
+
+/* Columna derecha: información */
+.producto-info {
+  flex: 1 1 50%;
+  display: flex;
+  flex-direction: column;
+}
+
+.producto-nombre {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.producto-precio {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #363636;
+  margin-bottom: 20px;
+  text-align: left;
+}
+
+.producto-descripcion {
+  font-size: 1.3rem;
+  color: #555;
+  line-height: 1.6;
+}
+
+/* Encabezado */
+.welcome-line {
+  width: 100%;
+  background-color: #6d6860;
+  text-align: center;
+  padding: 0.002rem 0;
+}
+
+.welcome-line h1 {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 700;
+  color: #fff;
+  letter-spacing: 6px;
+  text-transform: uppercase;
+}
+
+.producto-extra {
+  margin-top: 20px;
+  width: 100%;
+  text-align: left;
+}
+
+.producto-extra h3,
+h6 {
+  color: #000;
+}
+
+
+mat-expansion-panel {
+  margin-bottom: 10px;
+}
+
+mat-panel-title {
+  color: #333;
+}
+
+/* Responsive: tablets */
+@media (max-width: 800px) {
+  .producto-card-body {
+    width: 80%;
+    /* más ancho en pantallas medianas */
+    gap: 40px;
+  }
+
+  .producto-nombre {
+    font-size: 2rem;
+  }
+
+  .producto-precio {
+    font-size: 1.6rem;
+  }
+}
+
+@media (max-width: 1900px) {
+.producto-card-body {
+  width: 80%;
+  /* ocupa solo el 80% */
+  margin: 0 auto;
+  /* centra horizontalmente */
+}
+
+.producto-imagenes {
+  flex: 1 1 50%;
+}
+
+}
+
+.contentVolver{
+  width: 100%;
+  text-align: right;
+}
+
+.btn-volver {
+  gap: 8px;
+  padding: 10px 18px;
+  background: linear-gradient(135deg, #4a4a4a, #1d1d1d);
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 500;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  
+}
+
+.btn-volver:hover {
+  background: linear-gradient(135deg, #5c5c5c, #2a2a2a);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(0,0,0,0.25);
+}
+
+.btn-volver:active {
+  transform: translateY(0);
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+.btn-volver i {
+  font-size: 1.2rem;
+}
+
+
+
+
+
+/* Responsive: móviles */
+@media (max-width: 768px) {
+  .producto-card-body {
+    flex-direction: column;
+    /* apila las columnas */
+    width: 95%;
+    gap: 20px;
+  }
+
+  .producto-info{
+    text-align: left;
+  }
+
+  /* imágenes se convierten en scroll horizontal */
+  .imagenes-grid {
+    display: flex;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    gap: 12px;
+    scroll-snap-type: x mandatory;
+  }
+
+  .imagen-item {
+    flex: 0 0 auto;
+    width: 80%; /* cada imagen ocupa gran parte del ancho */
+    scroll-snap-align: center;
+  }
+
+  .producto-nombre {
+    font-size: 1.8rem;
+    text-align: center;
+  }
+
+  .producto-precio {
+    font-size: 1.4rem;
+    text-align: center;
+  }
+
+  .producto-info {
+    align-items: left;
+    /* centra la info en móviles */
+    text-align: left;
+  }
+
+  .tallas-buttons button,
+  .colores-buttons .color-btn {
+    width: 60px;
+    height: 60px;
+    font-size: 0.9rem;
+  }
+}
+
+/* Responsive: móviles muy pequeños */
+@media (max-width: 480px) {
+  .producto-nombre {
+    font-size: 1.5rem;
+  }
+
+  .producto-precio {
+    font-size: 1.2rem;
+  }
+
+  .btn-carrito {
+    font-size: 0.9rem;
+    padding: 10px 16px;
+  }
+
+  .imagen-item {
+    width: 100%; /* ocupa todo el ancho en móviles muy pequeños */
+  }
+}

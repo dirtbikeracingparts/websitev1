@@ -1,0 +1,136 @@
+<mat-card-content class="producto-card" appearance="outlined">
+  <div class="welcome-line">
+    <h1>{{ datos()?.nombre }}</h1>
+  </div>
+
+  <div class="producto-card-body">
+    <!-- Columna izquierda: imágenes -->
+    <div class="producto-imagenes">
+      <div class="imagenes-grid">
+        @for (imagen of getImagenesPorColorSeleccionado(); track imagen.id ?? $index) {
+          <div class="imagen-item">
+            <div class="imagen-item">
+              <img
+                [src]="imagen.url"
+                alt="{{ datos()?.nombre }} - {{ imagen.color }}"
+                (click)="toggleZoom($event)"
+                (mousemove)="onMouseMove($event)"
+              />
+            </div>
+          </div>
+        }
+      </div>
+    </div>
+
+    <!-- Columna derecha: información -->
+    <div class="producto-info">
+      <!-- Encabezado del producto -->
+      <header class="producto-header">
+        <h2 class="producto-nombre">{{ datos()?.nombre }}</h2>
+        <p class="producto-precio">{{ datos()?.precio | currency: '₡' }}</p>
+      </header>
+      <!-- Selector de colores -->
+      <section class="producto-colores" *ngIf="datos()?.categoria !== 'Exhaust'">
+        <span class="color-seleccionado"> Color - {{ colorSeleccionado() || 'Ninguno' }} </span>
+        <div class="colores-buttons">
+          @for (color of getColoresUnicos(); track color) {
+            <button
+              class="color-btn"
+              [class.seleccionado]="colorSeleccionado() === color"
+              (click)="seleccionarColor(color)"
+            >
+              <img class="imagenBoton" [src]="getPrimeraImagenPorColor(color)?.url" width="70" />
+            </button>
+          }
+        </div>
+      </section>
+      <!-- Selector de tallas -->
+      <section class="producto-tallas" *ngIf="datos()?.categoria !== 'Exhaust'">
+        <span class="color-seleccionado">Tallas</span>
+        <div class="tallas-buttons">
+          <button
+            *ngFor="let talla of ['S', 'M', 'L', 'XL', '2XL']"
+            [class.seleccionado]="tallaSeleccionada === talla"
+            (click)="seleccionarTalla(talla)"
+          >
+            {{ talla }}
+          </button>
+        </div>
+      </section>
+      <!-- Botón agregar al carrito -->
+      <section class="producto-carrito">
+        <button
+          class="btn-carrito"
+          [disabled]="datos()?.categoria !== 'Exhaust' && !tallaSeleccionada"
+          (click)="agregarAlCarrito()"
+        >
+          {{
+            datos()?.categoria === 'Exhaust'
+              ? 'Agregar al carrito'
+              : tallaSeleccionada
+                ? 'Agregar al carrito'
+                : 'Selecciona la talla'
+          }}
+        </button>
+      </section>
+
+      <!-- Secciones desplegables -->
+      <mat-accordion class="producto-extra">
+        <mat-expansion-panel>
+          <mat-expansion-panel-header>
+            <mat-panel-title>Descripción</mat-panel-title>
+          </mat-expansion-panel-header>
+          <h3>{{ datos()?.tituloDescripcion }}</h3>
+          <p>{{ datos()?.descripcion }}</p>
+        </mat-expansion-panel>
+        <mat-expansion-panel>
+          <mat-expansion-panel-header>
+            <mat-panel-title>
+              <ng-container *ngIf="datos()?.categoria === 'Exhaust'; else especificaciones">
+                Adaptación a Vehiculos
+              </ng-container>
+              <ng-template #especificaciones> Especificaciones </ng-template>
+            </mat-panel-title>
+          </mat-expansion-panel-header>
+
+          <ul>
+            <li *ngFor="let item of datos()?.especificaciones">
+              {{ item.especificacion }}
+            </li>
+          </ul>
+          <h6 *ngIf="datos()?.certificaciones">Certificaciones</h6>
+          <ul>
+            <li *ngFor="let item of datos()?.certificaciones">
+              {{ item.certificacion }}
+            </li>
+          </ul>
+        </mat-expansion-panel>
+
+        <mat-expansion-panel *ngIf="datos()?.categoria !== 'Exhaust'">
+          <mat-expansion-panel-header>
+            <mat-panel-title>Materiales y Cuidado</mat-panel-title>
+          </mat-expansion-panel-header>
+
+          <!-- Título -->
+          <h6>{{ datos()?.MaterialesCare?.titulo }}</h6>
+
+          <!-- Nota -->
+          <p><strong>Nota:</strong> {{ datos()?.MaterialesCare?.Nota }}</p>
+
+          <!-- Materiales -->
+          <p><strong>Materiales:</strong> {{ datos()?.MaterialesCare?.Materiales }}</p>
+
+          <!-- Cuidado -->
+          <p *ngIf="datos()?.MaterialesCare?.Care">
+            <strong>Cuidado:</strong> {{ datos()?.MaterialesCare?.Care }}
+          </p>
+        </mat-expansion-panel>
+      </mat-accordion>
+      <div class="contentVolver">
+        <button class="btn-volver" (click)="volver()">
+          <i class="bi bi-arrow-left"></i> Volver
+        </button>
+      </div>
+    </div>
+  </div>
+</mat-card-content>

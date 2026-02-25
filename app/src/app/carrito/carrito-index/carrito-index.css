@@ -1,0 +1,485 @@
+/* Contenedor padre: ocupa toda la pantalla */
+.padre {
+    width: 100%;
+    /* toda la altura de la ventana */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(to right,
+            #fff 50%,
+            /* mitad izquierda blanca */
+            #000000 50%
+            /* mitad derecha color */
+        );
+}
+
+/* Contenedor interno */
+.container {
+    display: flex;
+    width: 100%;
+    height: 100%;
+}
+
+/* Columna izquierda: Información */
+.informacion {
+    flex: 1;
+    /* 50% */
+    padding: 40px;
+    box-sizing: border-box;
+    color: #000;
+    /* letras negras */
+}
+
+.nombre-apellido {
+    display: flex;
+    gap: 10px;
+    /* espacio entre los dos inputs */
+}
+
+.nombre-apellido input {
+    flex: 1;
+    /* cada input ocupa la mitad */
+    background-color: #fff;
+    color: #000;
+    border: 1px solid #000;
+    border-radius: 6px;
+    padding: 12px;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+/* Ciudad, Provincia y Código postal en la misma fila */
+.ubicacion {
+    display: flex;
+    gap: 10px;
+}
+
+.ubicacion input {
+    flex: 1;
+    /* cada input ocupa un tercio */
+    background-color: #fff;
+    color: #000;
+    border: 1px solid #000;
+    border-radius: 6px;
+    padding: 12px;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+.informacion input,
+.informacion select {
+    width: 100%;
+    padding: 25px;
+    margin: 8px 0;
+    background-color: #fff;
+    /* fondo blanco */
+    color: #000000;
+    /* letras negras */
+    border: 1px solid #afafaf;
+    /* borde negro */
+    border-radius: 10px;
+    font-size: 17px;
+    box-sizing: border-box;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.informacion input:focus,
+.informacion select:focus {
+    border-color: #922d2d;
+    /* resalta con tu color de marca */
+    box-shadow: 0 0 6px rgba(175, 68, 68, 0.5);
+    outline: none;
+}
+
+.informacion h2 {
+    margin-bottom: 15px;
+    font-size: 20px;
+    border-bottom: 2px solid #af4444;
+    padding-bottom: 5px;
+    color: #000;
+}
+
+.informacion label {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 14px;
+    color: #000;
+    margin-top: 8px;
+}
+
+/* Columna derecha: Descripción del pedido */
+.descripcion {
+    flex: 1;
+    /* 50% */
+    padding: 40px;
+    box-sizing: border-box;
+    background: transparent;
+    /* deja ver el gradiente rojo */
+    color: #fff;
+    /* letras blancas */
+}
+
+.descripcion h2 {
+    font-size: 26px;
+    font-weight: 200;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #ececec8f;
+    padding-bottom: 8px;
+}
+
+.ListaProductos {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.producto {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 15px;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 10px;
+    transition: transform 0.2s ease;
+}
+
+.producto img {
+    border-radius: 8px;
+}
+
+.producto p {
+    margin: 4px 0;
+    font-size: 16px;
+    /* tamaño adecuado */
+}
+
+.producto label {
+    font-size: 15px;
+    margin-right: 8px;
+}
+
+.producto select {
+    padding: 8px 12px;
+    border-radius: 6px;
+    background: #fff;
+    color: #000;
+    font-size: 15px;
+    cursor: pointer;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.producto select:focus {
+    border-color: #922d2d;
+    box-shadow: 0 0 6px rgba(175, 68, 68, 0.5);
+    outline: none;
+}
+
+/* Botón eliminar */
+.btn-eliminar {
+    margin-left: auto;
+    padding: 8px 14px;
+    border: none;
+    border-radius: 6px;
+    background: #af4444;
+    color: #fff;
+    font-size: 15px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.btn-eliminar:hover {
+    background: #922d2d;
+}
+
+/* Totales */
+.totales {
+    margin-top: 20px;
+    padding-top: 15px;
+    border-top: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.totales p {
+    font-size: 18px;
+    margin: 6px 0;
+}
+
+.totales strong {
+    font-size: 20px;
+    color: #ffffff;
+    /* resalta el total en dorado */
+}
+
+/* Código de descuento */
+.codigo-descuento {
+    margin-top: 25px;
+    display: flex;
+    gap: 10px;
+}
+
+.codigo-descuento input {
+    flex: 1;
+    padding: 12px;
+    border-radius: 6px;
+    border: 1px solid #af4444;
+    font-size: 15px;
+    background: #fff;
+    color: #000;
+}
+
+.codigo-descuento button {
+    padding: 12px 18px;
+    border: none;
+    border-radius: 6px;
+    background: #af4444;
+    color: #fff;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.codigo-descuento button:hover {
+    background: #922d2d;
+}
+
+
+textarea {
+    width: 100%;
+    padding: 25px;
+    margin: 8px 0;
+    background-color: #fff;
+    /* fondo blanco */
+    color: #000000;
+    /* letras negras */
+    border: 1px solid #afafaf;
+    /* borde negro */
+    border-radius: 10px;
+    font-size: 17px;
+    box-sizing: border-box;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+textarea:focus {
+    border-color: #922d2d;
+    /* verde WhatsApp para resaltar */
+    outline: none;
+}
+
+
+.contenedorWhats {
+    width: 100%;
+}
+
+.whatsapp-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    gap: 8px;
+    background-color: #25D366;
+    /* verde WhatsApp */
+    color: #ffffff;
+    font-weight: bold;
+    font-size: 16px;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 20px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.whatsapp-btn:hover {
+    background-color: #1ebe5d;
+    transform: scale(1.05);
+}
+
+.whatsapp-btn:disabled {
+    background-color: #ccc;
+    /* color gris para indicar deshabilitado */
+    color: #666;
+    /* texto más tenue */
+    cursor: not-allowed;
+    /* cursor de prohibido */
+    opacity: 0.7;
+    /* un poco transparente */
+}
+
+
+.whatsapp-icon {
+    width: 20px;
+    height: 20px;
+    background-image: url('https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg');
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+input.ng-invalid.ng-touched,
+textarea.ng-invalid.ng-touched {
+    border: 2px solid red;
+    background-color: #ffe5e5;
+}
+
+.error {
+    color: red;
+    font-size: 13px;
+    margin-top: 4px;
+}
+
+
+/* Contenedor de aceptación */
+.aceptacion {
+    margin: 20px 0;
+    padding-top: 10px;
+    padding-left: 25px;
+    padding-bottom: 20px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    background-color: #f9f9f9;
+}
+
+/* Label con checkbox y texto alineados */
+.aceptacion label {
+    display: flex;
+    align-items: center;
+    font-size: 14px;
+    color: #333;
+    cursor: pointer;
+}
+
+/* Checkbox */
+.aceptacion input[type="checkbox"] {
+    margin-right: 8px;
+    width: 18px;
+    height: 18px;
+    accent-color: #007bff;
+    /* azul moderno */
+}
+
+/* Enlaces dentro del texto */
+.aceptacion a {
+    color: #007bff;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.aceptacion a:hover {
+    text-decoration: underline;
+}
+
+/* Mensaje de error */
+.aceptacion .error {
+    margin-top: 6px;
+    font-size: 13px;
+    color: #d9534f;
+    /* rojo alerta */
+}
+
+
+/* Clase aplicada al modal */
+.modal-privacidad .mat-dialog-container {
+    border-radius: 10px;
+    padding: 20px;
+    background-color: #f9f9f9;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+
+/* Ajuste de scroll si el contenido es largo */
+.modal-privacidad .mat-dialog-content {
+    max-height: 500px;
+    overflow-y: auto;
+}
+
+
+/* Responsive para pantallas pequeñas */
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+        /* apila las columnas */
+    }
+
+    /* Orden: primero productos, luego información */
+    .descripcion {
+        order: 1;
+        /* aparece primero */
+        width: 100%;
+        padding: 20px;
+        color: #000;
+    }
+
+    .informacion {
+        order: 2;
+        /* aparece después */
+        width: 100%;
+        padding: 20px;
+    }
+
+    /* Ajustes de fondo para móviles */
+    .padre {
+        background: #ffffff;
+        /* fondo uniforme en móvil */
+        align-items: flex-start;
+        /* evita centrar verticalmente */
+        color: #000;
+    }
+
+    /* Inputs más compactos en móvil */
+    .informacion input,
+    .informacion select,
+    textarea {
+        padding: 15px;
+        font-size: 15px;
+    }
+
+    .descripcion h2 {
+        font-size: 22px;
+    }
+
+    .informacion h2 {
+        font-size: 18px;
+    }
+
+    .ListaProductos {
+        gap: 15px;
+        /* espacio entre productos */
+    }
+
+    .producto {
+        flex-direction: column;
+        /* apila imagen e info */
+        align-items: flex-start;
+        /* alinea a la izquierda */
+        text-align: left;
+        padding: 15px;
+        background: #fff;
+        border-radius: 10px;
+        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    }
+
+    .producto img {
+        width: 100%;
+        /* imagen ocupa todo el ancho */
+        max-width: 250px;
+        /* límite para que no se deforme */
+        margin-bottom: 12px;
+        border-radius: 8px;
+    }
+
+    .producto div {
+        width: 100%;
+    }
+
+    .producto label,
+    .producto select,
+    .producto p {
+        font-size: 15px;
+    }
+
+    .btn-eliminar {
+        margin-top: 10px;
+        align-self: flex-end;
+        /* botón al final */
+    }
+
+}

@@ -12,6 +12,7 @@ import { ProductosModule } from './productos/productos-module';
 import { HTTP_INTERCEPTORS, provideHttpClient, withInterceptorsFromDi } from '@angular/common/http';
 import { HttpErrorInterceptorService } from './share/interceptor/http-error-interceptor.service';
 import { HttpAuthInterceptorService } from './share/interceptor/http-auth-interceptor.service';
+import { CarritoModule } from './carrito/carrito-module';
 
 @NgModule({
   declarations: [
@@ -25,7 +26,8 @@ import { HttpAuthInterceptorService } from './share/interceptor/http-auth-interc
     HomeModule,
     UserModule,
     ProductosModule,
-    AppRoutingModule,
+    CarritoModule,
+    AppRoutingModule
   ],
   providers: [
     provideBrowserGlobalErrorListeners(),

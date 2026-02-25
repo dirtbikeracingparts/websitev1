@@ -7,19 +7,29 @@
 
   <!-- Navegación en desktop -->
   <div class="nav-center desktop-only">
-    <button mat-button class="nav-item">Cascos</button>
-    <button mat-button class="nav-item">Goggles</button>
+    <button mat-button class="nav-item" (click)="irAProductos('Cascos')">Cascos</button>
+    <button mat-button class="nav-item" (click)="irAProductos('Goggles'); closeSidenav()">
+      Goggles
+    </button>
     <button mat-button class="nav-item">Jerseys</button>
     <button mat-button class="nav-item">Pantalones</button>
     <button mat-button class="nav-item">Botas</button>
+    <button mat-button class="nav-item" (click)="irAProductos('Exhaust'); closeSidenav()">Exhaust</button>
+
     <button mat-button class="nav-item" (click)="irAcercaDe()">Acerca de</button>
   </div>
 
   <!-- Usuario -->
   <div class="user-section">
-    <button mat-icon-button matBadge="3" matBadgeColor="accent">
+    <button
+      mat-icon-button
+      [matBadge]="cantidadCarrito"
+      matBadgeColor="accent"
+      (click)="irACarrito()"
+    >
       <mat-icon>shopping_cart</mat-icon>
     </button>
+
     <span class="user-email">Email</span>
     <button mat-icon-button [matMenuTriggerFor]="menu3">
       <mat-icon>person</mat-icon>
@@ -38,10 +48,12 @@
   <!-- Panel lateral -->
   <!-- Sidenav -->
   <div class="custom-sidenav" [class.open]="isSidenavOpen">
-    <button class="nav-item">Cascos</button>
-    <button class="nav-item">Goggles</button> <button class="nav-item">Jerseys</button>
+    <button class="nav-item" (click)="irAProductos('Cascos'); closeSidenav()">Cascos</button>
+    <button class="nav-item" (click)="irAProductos('Goggles'); closeSidenav()">Goggles</button>
+    <button class="nav-item">Jerseys</button>
     <button class="nav-item">Pantalones</button>
     <button class="nav-item">Botas</button>
+    <button class="nav-item" (click)="irAProductos('Exhaust'); closeSidenav()">Exhaust</button>
     <button class="nav-item" (click)="irAcercaDe(); closeSidenav()">Acerca de</button>
   </div>
   <!-- Overlay para cerrar -->

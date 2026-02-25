@@ -1,0 +1,81 @@
+2026-02-11 17:02:03.464 error: 	moicas--Se produjo un error interno del servidor 
+Invalid `this.prisma.usuario.findMany()` invocation in
+D:\SSD2\Universidad2025\Software Libre\Proyecto Completo p\Mis Proyectos\websitev1\server\source\controllers\usuarioController.ts:22:49
+
+  19   next: NextFunction
+  20 ) => {
+  21   try {
+→ 22     const listado = await this.prisma.usuario.findMany(
+The column `dirtbikeracingsystem.Usuario.carga_actual` does not exist in the current database.
+2026-02-11 17:04:22.337 error: 	moicas--Se produjo un error interno del servidor 
+Invalid `this.prisma.usuario.findMany()` invocation in
+D:\SSD2\Universidad2025\Software Libre\Proyecto Completo p\Mis Proyectos\websitev1\server\source\controllers\usuarioController.ts:22:49
+
+  19   next: NextFunction
+  20 ) => {
+  21   try {
+→ 22     const listado = await this.prisma.usuario.findMany(
+The column `dirtbikeracingsystem.Usuario.carga_actual` does not exist in the current database.
+2026-02-11 17:07:01.288 error: 	moicas--Se produjo un error interno del servidor 
+Invalid `this.prisma.usuario.findMany()` invocation in
+D:\SSD2\Universidad2025\Software Libre\Proyecto Completo p\Mis Proyectos\websitev1\server\source\controllers\usuarioController.ts:22:49
+
+  19   next: NextFunction
+  20 ) => {
+  21   try {
+→ 22     const listado = await this.prisma.usuario.findMany(
+The column `dirtbikeracingsystem.Usuario.carga_actual` does not exist in the current database.
+2026-02-11 17:10:53.091 error: 	moicas--Se produjo un error interno del servidor 
+Invalid `this.prisma.usuario.findMany()` invocation in
+D:\SSD2\Universidad2025\Software Libre\Proyecto Completo p\Mis Proyectos\websitev1\server\source\controllers\usuarioController.ts:22:49
+
+  19   next: NextFunction
+  20 ) => {
+  21   try {
+→ 22     const listado = await this.prisma.usuario.findMany(
+The column `dirtbikeracingsystem.Usuario.carga_actual` does not exist in the current database.
+2026-02-11 17:10:57.709 error: 	moicas--Se produjo un error interno del servidor 
+Invalid `this.prisma.usuario.findMany()` invocation in
+D:\SSD2\Universidad2025\Software Libre\Proyecto Completo p\Mis Proyectos\websitev1\server\source\controllers\usuarioController.ts:22:49
+
+  19   next: NextFunction
+  20 ) => {
+  21   try {
+→ 22     const listado = await this.prisma.usuario.findMany(
+The column `dirtbikeracingsystem.Usuario.carga_actual` does not exist in the current database.
+2026-02-11 17:11:02.595 error: 	moicas--Se produjo un error interno del servidor 
+Invalid `this.prisma.usuario.findMany()` invocation in
+D:\SSD2\Universidad2025\Software Libre\Proyecto Completo p\Mis Proyectos\websitev1\server\source\controllers\usuarioController.ts:22:49
+
+  19   next: NextFunction
+  20 ) => {
+  21   try {
+→ 22     const listado = await this.prisma.usuario.findMany(
+The column `dirtbikeracingsystem.Usuario.carga_actual` does not exist in the current database.
+2026-02-11 17:12:38.849 error: 	moicas--Se produjo un error interno del servidor 
+Invalid `this.prisma.usuario.findMany()` invocation in
+D:\SSD2\Universidad2025\Software Libre\Proyecto Completo p\Mis Proyectos\websitev1\server\source\controllers\usuarioController.ts:22:49
+
+  19   next: NextFunction
+  20 ) => {
+  21   try {
+→ 22     const listado = await this.prisma.usuario.findMany(
+The column `dirtbikeracingsystem.Usuario.carga_actual` does not exist in the current database.
+2026-02-11 17:12:53.079 error: 	moicas--Se produjo un error interno del servidor 
+Invalid `this.prisma.usuario.findMany()` invocation in
+D:\SSD2\Universidad2025\Software Libre\Proyecto Completo p\Mis Proyectos\websitev1\server\source\controllers\usuarioController.ts:22:49
+
+  19   next: NextFunction
+  20 ) => {
+  21   try {
+→ 22     const listado = await this.prisma.usuario.findMany(
+The column `dirtbikeracingsystem.Usuario.carga_actual` does not exist in the current database.
+2026-02-11 17:13:25.272 error: 	moicas--Se produjo un error interno del servidor 
+Invalid `this.prisma.usuario.findMany()` invocation in
+D:\SSD2\Universidad2025\Software Libre\Proyecto Completo p\Mis Proyectos\websitev1\server\source\controllers\usuarioController.ts:22:49
+
+  19   next: NextFunction
+  20 ) => {
+  21   try {
+→ 22     const listado = await this.prisma.usuario.findMany(
+The column `dirtbikeracingsystem.Usuario.carga_actual` does not exist in the current database.
