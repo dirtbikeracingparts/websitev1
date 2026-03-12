@@ -23,16 +23,10 @@ jobs:
           cd app
           npm install
       
-      - name: Confirm build folder
-        run: test -d app/dist/app/browser && echo "Build folder exists"
-
       - name: Build Angular
         run: |
           cd app
           npx ng build --configuration production
-
-      - name: List build output
-        run: ls -R app/dist/app
 
       - name: Deploy via FTP
         uses: SamKirkland/FTP-Deploy-Action@v4.3.0
