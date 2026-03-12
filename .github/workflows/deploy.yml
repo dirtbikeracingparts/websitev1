@@ -1,5 +1,4 @@
 name: Deploy Angular to Hostinger
-
 on:
   push:
     branches:
@@ -25,7 +24,7 @@ jobs:
           key: ${{ runner.os }}-node-${{ hashFiles('app/package-lock.json') }}
           restore-keys: |
             ${{ runner.os }}-node-
-              
+
       - name: Install dependencies
         run: |
           cd app
