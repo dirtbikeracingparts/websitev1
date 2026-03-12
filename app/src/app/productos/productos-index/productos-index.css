@@ -24,7 +24,6 @@
   width: 100%;
   max-width: 450px;
   transition: transform 0.2s ease, box-shadow 0.2s ease;
-
   border: none;
   /* elimina cualquier borde */
   box-shadow: none;

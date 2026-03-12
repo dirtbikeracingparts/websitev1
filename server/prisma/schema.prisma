@@ -41,3 +41,7 @@ model Usuario {
   activo               Boolean   @default(true)
   login login_logs[] // relacion a los login
 }
+
+
+// Modelo Productos
+

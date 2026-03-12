@@ -20,14 +20,14 @@ export class Header {
 
   ngOnInit() {
     this.carritoService.carrito$.subscribe((carrito) => {
-      this.cantidadCarrito = carrito.reduce((acc, p) => acc + p.cantidad, 0);
+      this.cantidadCarrito = carrito.reduce((acc, p) => acc + Number(p.cantidad), 0);
     });
   }
 
   irAProductos(categoria: string) {
     //this.fondoService.activarFondoAlternativo();
     //this.fondoService.activarFondoProductos();
-    //console.log('Categoría recibida:', categoria); // 👈 Verificación en consola
+    console.log('Categoría recibida:', categoria); // 👈 Verificación en consola
     //this.router.navigate(['/productos', categoria]);
   }
   irAInicio() {

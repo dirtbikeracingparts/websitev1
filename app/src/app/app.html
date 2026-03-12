@@ -1,17 +1,18 @@
 <!-- Contenedor principal -->
 <div class="body-container" [class.fondo-alternativo]="fondoAlternativo | async">
-
   <!-- Overlay oscuro SOLO sobre la imagen -->
   <div class="filtro-oscuro"></div>
 
   <!-- Contenido -->
   <ngx-sonner-toaster></ngx-sonner-toaster>
   <app-header></app-header>
-
+  
   <!-- Aquí Angular inyecta cada página -->
   <main class="main-content" [class.fondo-blanco]="fondoProductos | async">
     <router-outlet></router-outlet>
   </main>
+
+  
 
   <app-footer></app-footer>
 </div>

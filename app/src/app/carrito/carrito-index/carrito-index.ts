@@ -55,7 +55,9 @@ export class CarritoIndex {
 
   actualizarCantidad(index: number, nuevaCantidad: number) {
     // Actualizar directamente el array en memoria
-    this.carrito[index].cantidad = nuevaCantidad; // Guardar en localStorage
+    this.carrito[index].cantidad = nuevaCantidad;
+    console.log("Aja" + JSON.stringify(this.carrito));
+    this.carritoService.actualizarCarrito(this.carrito);
     localStorage.setItem('carrito', JSON.stringify(this.carrito)); // Recalcular subtotal si lo necesitas
     this.calcularSubtotal();
   }

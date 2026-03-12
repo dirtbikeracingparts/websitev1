@@ -30,6 +30,7 @@
   border-radius: 8px;
   box-shadow: 0 6px 18px rgba(0, 0, 0, 0.2);
   cursor: zoom-in;
+  height: 100%;
 }
 
 .imagen-item img {
@@ -40,7 +41,7 @@
 
 /* Zoom al hacer click */
 .imagen-item img.zoomed {
-  transform: scale(1.5);
+  transform: scale(2.0);
   /* aumenta dentro del marco */
   cursor: zoom-out;
 }
