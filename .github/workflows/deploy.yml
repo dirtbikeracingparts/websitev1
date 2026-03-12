@@ -1,6 +1,5 @@
 name: Deploy Angular to Hostinger
 
-
 on:
   push:
     branches:
@@ -21,13 +20,16 @@ jobs:
 
       - name: Install dependencies
         run: |
-            cd app
-            npm install
+          cd app
+          npm install
 
       - name: Build Angular
         run: |
-            cd app
-            npx ng build --configuration production
+          cd app
+          npx ng build --configuration production
+
+      - name: List build output
+        run: ls -R app/dist/app
 
       - name: Deploy via FTP
         uses: SamKirkland/FTP-Deploy-Action@v4.3.0
@@ -37,4 +39,4 @@ jobs:
           password: ${{ secrets.FTP_PASSWORD }}
           local-dir: app/dist/app/browser/
           server-dir: public_html/
-          dangerous-clean-slate: true 
+          dangerous-clean-slate: true
