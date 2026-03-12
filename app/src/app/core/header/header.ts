@@ -25,10 +25,10 @@ export class Header {
   }
 
   irAProductos(categoria: string) {
-    //this.fondoService.activarFondoAlternativo();
-    //this.fondoService.activarFondoProductos();
+    this.fondoService.activarFondoAlternativo();
+    this.fondoService.activarFondoProductos();
     console.log('Categoría recibida:', categoria); // 👈 Verificación en consola
-    //this.router.navigate(['/productos', categoria]);
+    this.router.navigate(['/productos', categoria]);
   }
   irAInicio() {
     this.fondoService.activarFondoNormal();
@@ -43,9 +43,9 @@ export class Header {
   }
 
   irACarrito() {
-    //this.fondoService.activarFondoAlternativo();
-    //this.fondoService.activarFondoProductos();
-    //this.router.navigate(['/carrito']);
+    this.fondoService.activarFondoAlternativo();
+    this.fondoService.activarFondoProductos();
+    this.router.navigate(['/carrito']);
   }
 
   isSidenavOpen = false;
