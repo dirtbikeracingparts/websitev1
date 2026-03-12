@@ -1,5 +1,4 @@
 name: Deploy Angular to Hostinger
-
 on:
   push:
     branches:
