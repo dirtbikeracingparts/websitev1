@@ -20,12 +20,12 @@ jobs:
 
       - name: Install dependencies
         run: |
-            cd app
+            cd websitev1/app
             npm install
 
       - name: Build Angular
         run: |
-            cd app
+            cd websitev1/app
             npx ng build --configuration production
 
       - name: Deploy via FTP
