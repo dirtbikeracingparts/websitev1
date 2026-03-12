@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "descripcion": "Blanco"
+  },
+  {
+    "id": 2,
+    "descripcion": "Negro"
+  },
+  {
+    "id": 3,
+    "descripcion": "Rojo"
+  },
+  {
+    "id": 4,
+    "descripcion": "Azul"
+  }
+]

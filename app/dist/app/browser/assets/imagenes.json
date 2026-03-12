@@ -1,0 +1,12 @@
+[
+  {
+    "id": 1,
+    "url": "/images/Imagen.jpg",
+    "id_casco": 1
+  },
+  {
+    "id": 2,
+    "url": "/images/Imagen2.jpg",
+    "id_casco": 1
+  }
+]
