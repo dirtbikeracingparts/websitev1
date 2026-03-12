@@ -36,3 +36,4 @@ jobs:
           password: ${{ secrets.FTP_PASSWORD }}
           local-dir: app/dist/app/browser/
           server-dir: public_html/
+          dangerous-clean-slate: true
