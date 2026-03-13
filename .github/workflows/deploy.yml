@@ -44,3 +44,20 @@ jobs:
           local-dir: app/dist/app/browser/
           server-dir: /
           dangerous-clean-slate: true
+          
+  backend:
+      name: Deploy Node.js Backend
+      runs-on: ubuntu-latest
+      steps:
+        - name: Checkout repo
+          uses: actions/checkout@v3
+
+        - name: Deploy Backend via FTP
+          uses: SamKirkland/FTP-Deploy-Action@v4.3.0
+          with:
+            server: ${{ secrets.FTP_SERVER }}
+            username: ${{ secrets.FTP_USERNAME }}
+            password: ${{ secrets.FTP_PASSWORD }}
+            local-dir: server
+            server-dir: public_html/server   # o la carpeta del subdominio /api
+            dangerous-clean-slate: true
