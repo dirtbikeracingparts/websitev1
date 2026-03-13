@@ -41,10 +41,10 @@ jobs:
           server: ${{ secrets.FTP_SERVER }}
           username: ${{ secrets.FTP_USERNAME }}
           password: ${{ secrets.FTP_PASSWORD }}
-          local-dir: app/dist/app/browser/
+          local-dir: app/
           server-dir: /
           dangerous-clean-slate: true
-          
+
   backend:
       name: Deploy Node.js Backend
       runs-on: ubuntu-latest
@@ -58,6 +58,6 @@ jobs:
             server: ${{ secrets.FTP_SERVER }}
             username: ${{ secrets.FTP_USERNAME }}
             password: ${{ secrets.FTP_PASSWORD }}
-            local-dir: server
+            local-dir: server/
             server-dir: public_html/server   # o la carpeta del subdominio /api
             dangerous-clean-slate: true
