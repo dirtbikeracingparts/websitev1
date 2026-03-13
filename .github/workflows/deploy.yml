@@ -43,7 +43,6 @@ jobs:
           password: ${{ secrets.FTP_PASSWORD }}
           local-dir: app/dist/app/browser/
           server-dir: /
-          dangerous-clean-slate: true
 
   backend:
       name: Deploy Node.js Backend
