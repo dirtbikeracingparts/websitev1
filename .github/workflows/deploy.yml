@@ -45,7 +45,7 @@ jobs:
           server-dir: /
 
   backend:
-      name: Deploy Node.js Backend
+      name: Deploy Node.js Backend Server
       runs-on: ubuntu-latest
       steps:
         - name: Checkout repo
