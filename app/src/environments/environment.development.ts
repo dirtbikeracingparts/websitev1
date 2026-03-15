@@ -1,5 +1,5 @@
 export const environment = { 
-    apiURL:"http://localhost:3000",
+    apiURL:"https://slategray-eagle-455156.hostingersite.com",
     endPointUsuarios: 'usuario', 
     endPointproductos: 'productos', 
 
