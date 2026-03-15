@@ -27,8 +27,15 @@ export class Header {
   irAProductos(categoria: string) {
     //this.fondoService.activarFondoAlternativo();
     //this.fondoService.activarFondoProductos();
-    //this.router.navigate(['/productos', categoria]);
+    this.router.navigate(['/productos', categoria]);
   }
+
+  irAUsuario() {
+    //this.fondoService.activarFondoAlternativo();
+    //this.fondoService.activarFondoProductos();
+    this.router.navigate(['/usuario']);
+  }
+
   irAInicio() {
     this.fondoService.activarFondoNormal();
     this.fondoService.activarFondoNormalProductos();
