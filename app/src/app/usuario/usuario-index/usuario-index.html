@@ -1,11 +1,11 @@
 <div class="grid-container">
   <mat-card appearance="outlined" class="filter">
     <mat-card-header>
-      <h1 class="mat-h1">{{ 'TECHNICIANS.TITLE' | translate }}</h1>
+      <h1 class="mat-h1">{{ 'TECHNICIANS.TITLE' }}</h1>
     </mat-card-header>
     <mat-card-content>
       <mat-form-field class="full-width">
-        <mat-label>{{ 'TECHNICIANS.FILTER_LABEL' | translate }}</mat-label>
+        <mat-label>{{ 'TECHNICIANS.FILTER_LABEL' }}</mat-label>
         <input matInput />
         <button mat-icon-button matSuffix color="primary">
           <mat-icon>search</mat-icon>
@@ -36,12 +36,12 @@
           <div class="info-row">
             <mat-icon color="accent">verified_user</mat-icon>
             <span>
-              {{ 'TECHNICIANS.STATUS' | translate }}:
+              {{ 'TECHNICIANS.STATUS'}}:
               <mat-chip [color]="item.activo ? 'primary' : 'warn'" selected>
                 {{
                   item.activo
-                    ? ('TECHNICIANS.ACTIVE' | translate)
-                    : ('TECHNICIANS.INACTIVE' | translate)
+                    ? ('TECHNICIANS.ACTIVE')
+                    : ('TECHNICIANS.INACTIVE')
                 }}
               </mat-chip>
             </span>
@@ -51,8 +51,8 @@
         <mat-card-footer class="footer">
           <button
             mat-mini-fab
-            matTooltip="{{ 'TECHNICIANS.DETAIL' | translate }}"
-            aria-label="{{ 'TECHNICIANS.DETAIL' | translate }}"
+            matTooltip="{{ 'TECHNICIANS.DETAIL' }}"
+            aria-label="{{ 'TECHNICIANS.DETAIL' }}"
             class="bg-primary"
             (click)="detalle(item.id_usuario)"
           >
@@ -61,8 +61,8 @@
 
           <button
             mat-mini-fab
-            matTooltip="{{ 'TECHNICIANS.CONTACT' | translate }}"
-            aria-label="{{ 'TECHNICIANS.CONTACT' | translate }}"
+            matTooltip="{{ 'TECHNICIANS.CONTACT' }}"
+            aria-label="{{ 'TECHNICIANS.CONTACT'  }}"
             class="bg-secondary"
           >
             <mat-icon class="mat-18">email</mat-icon>
@@ -74,7 +74,7 @@
   </div>
   } @else {
   <div>
-    <p>{{ 'TECHNICIANS.NO_RESULTS' | translate }}</p>
+    <p>{{ 'TECHNICIANS.NO_RESULTS'  }}</p>
   </div>
   }
 </div>
