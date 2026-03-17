@@ -779,44 +779,37 @@
     "especificaciones": [
       {
         "id": 1,
-        "especificacion": "Wide view port provides exceptional peripheral vision"
+        "especificacion": "All-new design offers a wide view port for unparalleled vision"
       },
       {
         "id": 2,
-        "especificacion": "Injected polycarbonate lens with Vivid technology is designed to provide optical clarity and protect against roost impact"
+        "especificacion": "VLS™ (Variable Lens System) design allows transfer of standard and injection molded lenses in the same frame "
       },
       {
         "id": 3,
-        "especificacion": "TruLock system makes lens replacement quick and easy"
+        "especificacion": "Triple-layer face foam with fleece liner "
       },
       {
         "id": 4,
-        "especificacion": "Soft TPU faceplate forms to rider's face for improved comfort"
+        "especificacion": "Lexan™ lens offers UV protection"
       },
       {
         "id": 5,
-        "especificacion": "Forro cómodo y almohadillas para las mejillas extraíbles y lavables"
+        "especificacion": "Strap-mounted third tear-off post"
       },
       {
         "id": 6,
-        "especificacion": "Cubierta de ventilación bucal extraíble y mentonera acolchada de EVA"
+        "especificacion": "Non-slip silicone strap"
       },
       {
         "id": 7,
-        "especificacion": "7 entradas de aire y 4 salidas de aire para un flujo de aire óptimo"
+        "especificacion": "Microfiber goggle bag included"
       },
       {
         "id": 8,
-        "especificacion": "Cumple con las certificaciones ECE 22.06 y DOT"
+        "especificacion": "Mirror Lexan™ lens"
       }
     ],
-    "MaterialesCare": {
-      "id": 1,
-      "titulo": "Para obtener instrucciones de cuidado, consulte nuestra",
-      "Nota": "Evite la exposición a aerosoles como repelentes de insectos y protectores solares, ya que pueden provocar que el acabado de su casco se despegue.",
-      "Materiales": "54% ABS, 16% EPS, 6% pintura, 6% PA",
-      "Care": ""
-    },
     "precio": 30000,
     "categoria": "Goggles",
     "imagenes": [
@@ -841,6 +834,56 @@
     "id": 7,
     "nombre": "Airspace Drip Mirrored Lens Googles",
     "descripcion": "Casco ligero con ventilación avanzada y certificación DOT.",
+    "especificaciones": [
+      {
+        "id": 1,
+        "especificacion": "All-new design offers a wide viewport for unparalleled peripheral vision via enlarged outer frame and improved frame angle"
+      },
+      {
+        "id": 2,
+        "especificacion": "Variable Lens System (VLS™) design allows transfer of standard and injection molded lenses in the same frame"
+      },
+      {
+        "id": 3,
+        "especificacion": "Outrigger design creates a secure fit to keep dust and debris out of the viewport"
+      },
+      {
+        "id": 4,
+        "especificacion": "Triple-layer face foam with fleece liner provides superior sweat absorption"
+      },
+      {
+        "id": 5,
+        "especificacion": "Injected lens offers roost protection"
+      },
+      {
+        "id": 6,
+        "especificacion": "6-pin lens retention system keeps the lens securely attached to the frame"
+      },
+      {
+        "id": 7,
+        "especificacion": "45 mm non-slip silicone strap improves grip on helmet"
+      },
+      {
+        "id": 8,
+        "especificacion": "3-post tear-off system ready"
+      },
+      {
+        "id": 9,
+        "especificacion": "Microfiber goggle bag included"
+      },
+      {
+        "id": 10,
+        "especificacion": "Dark grey injected lens"
+      },
+      {
+        "id": 11,
+        "especificacion": "Additional clear lens included"
+      },
+      {
+        "id": 12,
+        "especificacion": "Protective nose guard is removable"
+      }
+    ],
     "precio": 45000,
     "categoria": "Goggles",
     "imagenes": [
@@ -900,6 +943,40 @@
     "id": 8,
     "nombre": "Main Collect Mirror Lens Goggles",
     "descripcion": "Casco ligero con ventilación avanzada y certificación DOT.",
+    "especificaciones": [
+      {
+        "id": 1,
+        "especificacion": "All-new design offers a wide view port for unparalleled vision"
+      },
+      {
+        "id": 2,
+        "especificacion": "VLS™ (Variable Lens System) design allows transfer of standard and injection molded lenses in the same frame"
+      },
+      {
+        "id": 3,
+        "especificacion": "Triple-layer face foam with fleece liner"
+      },
+      {
+        "id": 4,
+        "especificacion": "Lexan™ lens offers UV protection"
+      },
+      {
+        "id": 5,
+        "especificacion": "Strap-mounted third tear-off post"
+      },
+      {
+        "id": 6,
+        "especificacion": "Non-slip silicone strap"
+      },
+      {
+        "id": 7,
+        "especificacion": "Clear Lexan™ lens"
+      },
+      {
+        "id": 8,
+        "especificacion": "Meets EN1938:2010 standard"
+      }
+    ],
     "precio": 25000,
     "categoria": "Goggles",
     "imagenes": [
@@ -929,6 +1006,40 @@
     "id": 9,
     "nombre": "Main Goggles",
     "descripcion": "Casco ligero con ventilación avanzada y certificación DOT.",
+    "especificaciones": [
+      {
+        "id": 1,
+        "especificacion": "Wide view port provides exceptional peripheral vision"
+      },
+      {
+        "id": 2,
+        "especificacion": "VLS™ (Variable Lens System) design allows transfer of standard and injection molded lenses in the same frame"
+      },
+      {
+        "id": 3,
+        "especificacion": "Triple-layer face foam with fleece liner"
+      },
+      {
+        "id": 4,
+        "especificacion": "Lexan™ lens offers UV protection"
+      },
+      {
+        "id": 5,
+        "especificacion": "Strap-mounted third tear-off post"
+      },
+      {
+        "id": 6,
+        "especificacion": "Non-slip silicone strap"
+      },
+      {
+        "id": 7,
+        "especificacion": "Clear Lexan™ lens"
+      },
+      {
+        "id": 8,
+        "especificacion": "Meets EN1938:2010 standard"
+      }
+    ],
     "precio": 25000,
     "categoria": "Goggles",
     "imagenes": [
@@ -973,6 +1084,40 @@
     "id": 10,
     "nombre": "Main Mirrored",
     "descripcion": "Casco ligero con ventilación avanzada y certificación DOT.",
+    "especificaciones": [
+      {
+        "id": 1,
+        "especificacion": "Wide view port provides exceptional peripheral vision"
+      },
+      {
+        "id": 2,
+        "especificacion": "VLS™ (Variable Lens System) design allows transfer of standard and injection molded lenses in the same frame"
+      },
+      {
+        "id": 3,
+        "especificacion": "Triple-layer face foam with fleece liner"
+      },
+      {
+        "id": 4,
+        "especificacion": "Lexan™ lens offers UV protection"
+      },
+      {
+        "id": 5,
+        "especificacion": "Strap-mounted third tear-off post"
+      },
+      {
+        "id": 6,
+        "especificacion": "Non-slip silicone strap"
+      },
+      {
+        "id": 7,
+        "especificacion": "Clear Lexan™ lens"
+      },
+      {
+        "id": 8,
+        "especificacion": "Meets EN1938:2010 standard"
+      }
+    ],
     "precio": 30000,
     "categoria": "Goggles",
     "imagenes": [
