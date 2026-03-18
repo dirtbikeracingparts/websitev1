@@ -79,7 +79,7 @@ export class ProductosIndex {
   // Obtener la primera imagen de un color
   getPrimeraImagenPorColor(item: ProductosModel, color: string): string | null {
     const imgs = item.imagenes.filter((img) => img.color.nombre === color);
-    return imgs.length > 0 ? 'slategray-eagle-455156.hostingersite.com/' + imgs[0].url : null;
+    return imgs.length > 0 ? 'https://slategray-eagle-455156.hostingersite.com/' + imgs[0].url : null;
   }
 
   // Obtener todas las imágenes de un color
@@ -104,7 +104,7 @@ export class ProductosIndex {
         if (index === 0) div.classList.add('active');
 
         const imageElement = document.createElement('img');
-        imageElement.src = 'http://localhost:3000/images/' + img.url;
+        imageElement.src = 'https://slategray-eagle-455156.hostingersite.com/' + img.url;
         imageElement.classList.add('d-block', 'w-100');
         imageElement.alt = `${item.nombre} - ${color}`;
 
