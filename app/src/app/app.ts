@@ -21,6 +21,7 @@ export class App implements OnInit {
     this.fondoAlternativo = this.fondoService.fondoAlternativo$;
     this.fondoProductos = this.fondoService.FondoProductos$;
   }
+  
   ngOnInit() {
     // Escucha cambios de ruta
     this.router.events
