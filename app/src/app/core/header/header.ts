@@ -25,9 +25,9 @@ export class Header {
   }
 
   irAProductos(categoria: string) {
-    //this.fondoService.activarFondoAlternativo();
-    //this.fondoService.activarFondoProductos();
-    //this.router.navigate(['/productos', categoria]);
+    this.fondoService.activarFondoAlternativo();
+    this.fondoService.activarFondoProductos();
+    this.router.navigate(['/productos', categoria]);
   }
 
   irAUsuario() {
@@ -49,9 +49,9 @@ export class Header {
   }
 
   irACarrito() {
-    //this.fondoService.activarFondoAlternativo();
-    //this.fondoService.activarFondoProductos();
-    //this.router.navigate(['/carrito']);
+    this.fondoService.activarFondoAlternativo();
+    this.fondoService.activarFondoProductos();
+    this.router.navigate(['/carrito']);
   }
 
   isSidenavOpen = false;

@@ -1,11 +1,11 @@
 import { Component, inject, signal } from '@angular/core';
-import { ProductosService } from '../../share/api/productos.service';
 import { ActivatedRoute, Router } from '@angular/router';
 import { ProductosModel } from '../../share/models/productosModel';
 import { ProductoCarritoModel } from '../../share/models/productoCarritoModel';
 import { Location } from '@angular/common';
 import { NotificationService } from '../../share/app/notification.service';
 import { CarritoService } from '../../share/app/carrito.service';
+import { ProductoService } from '../../share/api/producto.service';
 @Component({
   selector: 'app-producto-detalle',
   standalone: false,
@@ -14,7 +14,7 @@ import { CarritoService } from '../../share/app/carrito.service';
 })
 export class ProductoDetalle {
   datos = signal<ProductosModel | null>(null);
-  private productoService = inject(ProductosService);
+  private productoService = inject(ProductoService);
   private route = inject(ActivatedRoute);
   private router = inject(Router);
   colorSeleccionado = signal<string>('');
@@ -28,7 +28,7 @@ export class ProductoDetalle {
     const categoria = this.route.snapshot.paramMap.get('categoria') ?? '';
     const color = this.route.snapshot.queryParamMap.get('color'); 
     if (!isNaN(id)) {
-      this.obtenerProducto(id, categoria);
+      this.obtenerProducto(id);
     }
     if (color) { this.colorSeleccionado.set(color); // 👈 asigna el color recibido 
       }
@@ -44,14 +44,14 @@ export class ProductoDetalle {
     });
   }
 
-  obtenerProducto(id: number, categoria: string): void {
-  this.productoService.getById(id, categoria).subscribe((data) => {
+  obtenerProducto(id: number): void {
+  this.productoService.getById(id).subscribe((data) => {
     if (data) {
       this.datos.set(data);
-
+      //console.log("AJUSTEEEEE", JSON.stringify(this.datos(), null, 2));
       // 🔥 Solo asigna el primer color si no hay uno ya seleccionado
       if (!this.colorSeleccionado() && data.imagenes?.length > 0) {
-        const primerColor = data.imagenes[0].color;
+        const primerColor = data.imagenes[0].color.nombre;
         this.colorSeleccionado.set(primerColor);
       }
     } else {
@@ -84,12 +84,12 @@ export class ProductoDetalle {
     const producto = this.datos();
     if (!producto?.imagenes) return [];
 
-    return [...new Set(producto.imagenes.map((img) => img.color.trim()))];
+    return [...new Set(producto.imagenes.map((img) => img.color.nombre.trim()))];
   }
 
   getPrimeraImagenPorColor(color: string) {
     const producto = this.datos();
-    return producto?.imagenes.find((img) => img.color === color);
+    return producto?.imagenes.find((img) => img.color.nombre === color);
   }
 
   getImagenesPorColorSeleccionado() {
@@ -98,7 +98,7 @@ export class ProductoDetalle {
 
     if (!producto?.imagenes || !color) return [];
 
-    return producto.imagenes.filter((img) => img.color === color);
+    return producto.imagenes.filter((img) => img.color.nombre === color);
   }
 
   seleccionarColor(color: string) {

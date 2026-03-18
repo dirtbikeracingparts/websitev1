@@ -15,13 +15,13 @@
 
   @if (datos().length > 0) {
     <div class="product-list">
-      @for (item of datos(); track item.id ?? $index) {
+      @for (item of datos(); track item.id_producto ?? $index) {
         <div class="product-card">
           <mat-card appearance="outlined">
             <!-- Carrusel imágenes -->
             <div class="d-flex justify-content-center mb-5">
               <div
-                id="carousel-{{ item.id }}"
+                id="carousel-{{ item.id_producto }}"
                 class="carousel slide"
                 data-bs-ride="carousel"
                 data-bs-interval="2500"
@@ -33,7 +33,7 @@
                   <button
                     *ngFor="let imagen of getImagenesPorColor(item); let j = index"
                     type="button"
-                    [attr.data-bs-target]="'#carousel-' + item.id"
+                    [attr.data-bs-target]="'#carousel-' + item.id_producto"
                     [attr.data-bs-slide-to]="j"
                     [class.active]="j === 0"
                     [attr.aria-current]="j === 0 ? 'true' : null"
@@ -50,10 +50,10 @@
                   >
                     <img
                       mat-card-image
-                      [src]="imagen.url"
-                      alt="{{ item.nombre }} - {{ imagen.color }}"
+                      [src]="'http://localhost:3000/images/' + imagen.url"
+                      alt="{{ item.nombre }} - {{ imagen.color.nombre }}"
                       class="d-block w-100"
-                      (click)="detalle(item.id, item.categoria)"
+                      (click)="detalle(item.id_producto, item.categoria)"
                     />
                   </div>
                 </div>
@@ -61,7 +61,7 @@
                 <button
                   class="carousel-control-prev"
                   type="button"
-                  [attr.data-bs-target]="'#carousel-' + item.id"
+                  [attr.data-bs-target]="'#carousel-' + item.id_producto"
                   data-bs-slide="prev"
                 >
                   <span class="carousel-control-prev-icon" aria-hidden="true"></span>
@@ -70,7 +70,7 @@
                 <button
                   class="carousel-control-next"
                   type="button"
-                  [attr.data-bs-target]="'#carousel-' + item.id"
+                  [attr.data-bs-target]="'#carousel-' + item.id_producto"
                   data-bs-slide="next"
                 >
                   <span class="carousel-control-next-icon" aria-hidden="true"></span>
@@ -85,11 +85,11 @@
               <p class="precio">Precio: {{ item.precio | currency: '₡' }}</p>
 
               <!-- Selector de colores -->
-              <section class="producto-colores" *ngIf="item.categoria !== 'Exhaust'">
+              <section class="producto-colores" *ngIf="item.subcategoria.nombre">
                 <div class="colores-buttons">
                   <!-- Mostrar solo los primeros 4 colores -->
                   <ng-container *ngFor="let color of getColoresUnicos(item).slice(0, 3)">
-                    <button class="color-btn" (mouseenter)="mostrarImagenesPorColor(item, color)" (click)="detalle(item.id, item.categoria, color)">
+                    <button class="color-btn" (mouseenter)="mostrarImagenesPorColor(item, color)" (click)="detalle(item.id_producto, color)">
                       <img
                         class="imagenBoton"
                         [src]="getPrimeraImagenPorColor(item, color)"
@@ -103,7 +103,7 @@
                   <button
                     *ngIf="getColoresUnicos(item).length > 3"
                     class="color-btn mas-btn"
-                    (click)="detalle(item.id, item.categoria)"
+                    (click)="detalle(item.id_producto, item.categoria)"
                   >
                     + más
                   </button>

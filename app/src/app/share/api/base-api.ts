@@ -34,12 +34,13 @@ export class BaseAPI<T extends BaseEntity> {
   get(): Observable<T[]> {
     return this.http.get<T[]>(`${this.urlAPI}/${this.endpoint}`);
   }
-  getTicketsPorMes(): Observable<T[]> {
-    return this.http.get<T[]>(`${this.urlAPI}/${this.endpoint}/TicketsXMes`);
-  }
 
   getusuarios(): Observable<T[]> {
     return this.http.get<T[]>(`${this.urlAPI}/${this.endpoint}/usuarios`);
+  }
+
+  getProductosPorSubCategoria(subcategoria: string): Observable<T[]> {
+  return this.http.get<T[]>(`${this.urlAPI}/${this.endpoint}/subcategoria/${subcategoria}`);
   }
 
   getByCorreo(correo: string): Observable<T[]> {
@@ -64,6 +65,7 @@ export class BaseAPI<T extends BaseEntity> {
   getById(id: number): Observable<T> {
     return this.http.get<T>(`${this.urlAPI}/${this.endpoint}/${id}`);
   }
+
   /**
    * Crea un nuevo elemento
    * Ejemplo: POST http://localhost:3000/productos

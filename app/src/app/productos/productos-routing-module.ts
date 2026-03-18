@@ -5,7 +5,7 @@ import { ProductoDetalle } from './producto-detalle/producto-detalle';
 
 const routes: Routes = [ 
   { path: 'productos/:categoria', component: ProductosIndex }, 
-  { path: 'productos/:categoria/:id', component: ProductoDetalle},
+  { path: 'productos/subcategoria/:id', component: ProductoDetalle},
 ]; 
 
 @NgModule({

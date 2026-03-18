@@ -1,9 +1,8 @@
 import { Component, signal } from '@angular/core';
 import { ActivatedRoute, Router } from '@angular/router';
 import { ProductosModel } from '../../share/models/productosModel';
-import { ProductosService } from '../../share/api/productos.service';
 import { ImagenesModel } from '../../share/models/ImagenesModel';
-import { Carousel } from 'bootstrap';
+import { ProductoService } from '../../share/api/producto.service';
 @Component({
   selector: 'app-productos-index',
   standalone: false,
@@ -15,7 +14,7 @@ export class ProductosIndex {
   categoria: string = '';
   colorCarrousel: string = '';
   constructor(
-    private productosService: ProductosService,
+    private productosService: ProductoService,
     private router: Router,
     private route: ActivatedRoute,
   ) {}
@@ -29,20 +28,27 @@ export class ProductosIndex {
     });
   }
 
-  listarProductos(categoria: string) {
-    this.productosService.get(categoria).subscribe((respuesta: ProductosModel[]) => {
-      console.log('Respuesta del JSON local:', respuesta);
+  listarProductos(subcategoria: string) {
+  this.productosService.getProductosPorSubCategoria(subcategoria).subscribe(
+    (respuesta: ProductosModel[]) => {
+      console.log('Respuesta del backend:', respuesta);
       this.datos.set(respuesta);
-    });
-  }
+    },
+    (error) => {
+      console.error('Error al listar productos:', error);
+    }
+  );
+}
 
-  detalle(id: number, categoria: string, color?: string) {
+
+  detalle(id_producto: number, color?: string) {
+    console.log('detalle params:', { id_producto, color });
     if (color) {
-      this.router.navigate(['/productos/', categoria, id], {
+      this.router.navigate(['/productos/subcategoria/', id_producto], {
         queryParams: { color: color }, // 👈 se envía como query param
       });
     } else {
-      this.router.navigate(['/productos/', categoria, id], {
+      this.router.navigate(['/productos/subcategoria/', id_producto], {
         queryParams: { color: this.colorCarrousel },
       });
     }
@@ -57,28 +63,28 @@ export class ProductosIndex {
     if (!item?.imagenes?.length) return [];
 
     // Detectar el primer color del array
-    const primerColor = item.imagenes[0].color;
+    const primerColor = item.imagenes[0].color.nombre;
 
     // Filtrar solo imágenes de ese color
-    return item.imagenes.filter((img) => img.color === primerColor);
+    return item.imagenes.filter((img) => img.color.nombre === primerColor);
   }
 
   // Obtener lista de colores únicos desde el array
   getColoresUnicos(item: ProductosModel): string[] {
     if (!item?.imagenes?.length) return [];
-    const colores = item.imagenes.map((img) => img.color);
+    const colores = item.imagenes.map((img) => img.color.nombre);
     return [...new Set(colores)]; // elimina duplicados
   }
 
   // Obtener la primera imagen de un color
   getPrimeraImagenPorColor(item: ProductosModel, color: string): string | null {
-    const imgs = item.imagenes.filter((img) => img.color === color);
-    return imgs.length > 0 ? imgs[0].url : null;
+    const imgs = item.imagenes.filter((img) => img.color.nombre === color);
+    return imgs.length > 0 ? 'http://localhost:3000/images/' + imgs[0].url : null;
   }
 
   // Obtener todas las imágenes de un color
   getPrimeraImagenPorColorBottom(item: ProductosModel, color: string): ImagenesModel[] {
-    return item.imagenes.filter((img) => img.color === color);
+    return item.imagenes.filter((img) => img.color.nombre === color);
   }
 
   // Cambiar carrusel al color seleccionado
@@ -86,7 +92,7 @@ export class ProductosIndex {
     this.colorCarrousel = color;
     const imagenes = this.getPrimeraImagenPorColorBottom(item, color);
 
-    const carouselInner = document.querySelector(`#carousel-${item.id} .carousel-inner`);
+    const carouselInner = document.querySelector(`#carousel-${item.id_producto} .carousel-inner`);
 
     if (carouselInner) {
       // Limpia el contenido actual
@@ -98,13 +104,13 @@ export class ProductosIndex {
         if (index === 0) div.classList.add('active');
 
         const imageElement = document.createElement('img');
-        imageElement.src = img.url;
+        imageElement.src = 'http://localhost:3000/images/' + img.url;
         imageElement.classList.add('d-block', 'w-100');
         imageElement.alt = `${item.nombre} - ${color}`;
 
         // 🔥 Evento click manual para abrir detalle
         imageElement.addEventListener('click', () => {
-          this.detalle(item.id, item.categoria);
+          this.detalle(item.id_producto, item.categoria);
         });
 
         div.appendChild(imageElement);

@@ -116,7 +116,7 @@
         <div class="ListaProductos">
           <!-- Recorrido de productos del carrito -->
           <div class="producto" *ngFor="let p of obtenerCarrito(); let i = index">
-            <img [src]="p.imagen" alt="{{ p.nombre }}" width="80" />
+            <img [src]="'http://localhost:3000/images/'+p.imagen" alt="{{ p.nombre }}" width="80" />
             <div>
               <p>
                 <strong>{{ p.nombre }}</strong>
