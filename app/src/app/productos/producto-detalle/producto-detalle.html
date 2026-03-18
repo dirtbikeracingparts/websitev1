@@ -11,7 +11,7 @@
           <div class="imagen-item">
             <div class="imagen-item">
               <img
-                [src]="'http://localhost:3000/images/'+imagen.url"
+                [src]="'slategray-eagle-455156.hostingersite.com/'+imagen.url"
                 alt="{{ datos()?.nombre }} - {{ imagen.color }}"
                 (click)="toggleZoom($event)"
                 (mousemove)="onMouseMove($event)"
@@ -39,7 +39,7 @@
               [class.seleccionado]="colorSeleccionado() === color"
               (click)="seleccionarColor(color)"
             >
-              <img class="imagenBoton" [src]="'http://localhost:3000/images/'+getPrimeraImagenPorColor(color)?.url" width="70" />
+              <img class="imagenBoton" [src]="'slategray-eagle-455156.hostingersite.com/'+getPrimeraImagenPorColor(color)?.url" width="70" />
             </button>
           }
         </div>
