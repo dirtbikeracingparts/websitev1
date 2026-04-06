@@ -24,7 +24,7 @@ import { MatSidenavModule } from '@angular/material/sidenav';
     MatToolbarModule,
     MatMenuModule,
     MatBadgeModule,
-    MatSidenavModule
+    MatSidenavModule,
   ],
   exports: [
     Header,

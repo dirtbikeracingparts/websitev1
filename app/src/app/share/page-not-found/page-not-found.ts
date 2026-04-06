@@ -13,7 +13,6 @@ export class PageNotFound {
   irInicio() { 
     // Redireccionar a la ruta raíz  
     this.router.navigate(['/']); 
-    this.fondoService.activarFondoNormal();
     this.fondoService.activarFondoNormalProductos();
   } 
 }

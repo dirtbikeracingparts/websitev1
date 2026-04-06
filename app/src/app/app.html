@@ -1,14 +1,19 @@
 <!-- Contenedor principal -->
-<div class="body-container" [class.fondo-alternativo]="fondoAlternativo | async">
+<div class="body-container">
   <!-- Overlay oscuro SOLO sobre la imagen -->
   <div class="filtro-oscuro"></div>
 
   <!-- Contenido -->
   <ngx-sonner-toaster></ngx-sonner-toaster>
-  <app-header></app-header>
+  <app-header class="header {{headerClass}}" class="header" [class.scrolled]="headerClass.includes('scrolled')" [class.hidden]="headerClass.includes('hidden')"></app-header>
+
+  <div class="hero-container">
+  <img src="/images/FondoOscuro.webp" alt="Imagen principal" class="hero-image">
+  <div class="filtro-oscuro"></div>
+  </div>
   
   <!-- Aquí Angular inyecta cada página -->
-  <main class="main-content" [class.fondo-blanco]="fondoProductos | async">
+  <main class="main-content" [class.fondo-blanco]="fondoProductos | async" >
     <router-outlet></router-outlet>
   </main>
 

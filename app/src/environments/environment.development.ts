@@ -1,5 +1,6 @@
 export const environment = { 
-    apiURL:"https://slategray-eagle-455156.hostingersite.com",
+    //apiURL:"http://localhost:3000",
+    apiURL:"https://dirtbikeracingpartscr.com",
     endPointUsuarios: 'usuario', 
     endPointproductos: 'productos', 
 };

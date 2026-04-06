@@ -7,14 +7,37 @@
 
   <!-- Navegación en desktop -->
   <div class="nav-center desktop-only">
-    <button mat-button class="nav-item" (click)="irAProductos('Cascos')">Cascos</button>
-    <button mat-button class="nav-item" (click)="irAProductos('Goggles'); closeSidenav()">Goggles</button>
-    <button mat-button class="nav-item" (click)="irAUsuario()">Jerseys</button>
-    <button mat-button class="nav-item">Pantalones</button>
-    <button mat-button class="nav-item">Botas</button>
-    <button mat-button class="nav-item" (click)="irAProductos('Exhaust'); closeSidenav()">Exhaust</button>
-    <button mat-button class="nav-item" (click)="irAcercaDe()">Acerca de</button>
+  <!-- Fox con submenú -->
+  <div class="dropdown">
+    <button mat-button class="nav-item" (click)="irAProductos('Fox')">
+      <img src="images/LogoFox3.png" alt="Fox" class="nav-icon" />
+    </button>
+    <div class="dropdown-content">
+      <button mat-button (click)="irAProductos('Cascos')">Cascos</button>
+      <button mat-button (click)="irAProductos('Goggles')">Goggles</button>
+      <button mat-button (click)="irAProductos('Jerseys')">Jerseys</button>
+      <button mat-button (click)="irAProductos('Guantes')">Guantes</button>
+    </div>
   </div>
+
+  <!-- Otros botones -->
+  <button mat-button class="nav-item" (click)="irAProductos('ALPINESTARS')">
+    <img src="images/alpinestar.png" alt="Alpinestar" class="nav-icon" />
+  </button>
+  <button mat-button class="nav-item" (click)="irAProductos('FMF')">
+    <img src="images/fmf2.png" alt="FMF" class="nav-icon" />
+  </button>
+  <button mat-button class="nav-item" (click)="irAProductos('Yoshimura')">
+    <img src="images/Yoshimura.png" alt="Yoshimura" class="nav-icon" />
+  </button>
+  <button mat-button class="nav-item">Botas</button>
+  <button mat-button class="nav-item" (click)="irAProductos('Exhaust')">
+    Exhaust
+  </button>
+  <button mat-button class="nav-item" (click)="irAcercaDe()">Acerca de</button>
+</div>
+
+
 
   <!-- Usuario -->
   <div class="user-section">
@@ -55,5 +78,4 @@
   </div>
   <!-- Overlay para cerrar -->
   <div class="sidenav-overlay" *ngIf="isSidenavOpen" (click)="toggleSidenav()"></div>
-  
 </mat-toolbar>

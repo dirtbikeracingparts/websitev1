@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, HostListener } from '@angular/core';
 import { Router } from '@angular/router';
 import { FondoService } from '../../share/api/fondo.service';
 import { CarritoService } from '../../share/app/carrito.service';
@@ -11,6 +11,7 @@ import { CarritoService } from '../../share/app/carrito.service';
 })
 export class Header {
   cantidadCarrito = 0;
+  
 
   constructor(
     private router: Router,
@@ -25,32 +26,22 @@ export class Header {
   }
 
   irAProductos(categoria: string) {
-    this.fondoService.activarFondoAlternativo();
-    this.fondoService.activarFondoProductos();
     this.router.navigate(['/productos', categoria]);
   }
 
   irAUsuario() {
-    //this.fondoService.activarFondoAlternativo();
-    //this.fondoService.activarFondoProductos();
     //this.router.navigate(['/usuario']);
   }
 
   irAInicio() {
-    this.fondoService.activarFondoNormal();
-    this.fondoService.activarFondoNormalProductos();
     this.router.navigate(['/inicio']);
   }
 
   irAcercaDe() {
-    this.fondoService.activarFondoNormal();
-    this.fondoService.activarFondoNormalProductos();
     this.router.navigate(['/acercade']);
   }
 
   irACarrito() {
-    this.fondoService.activarFondoAlternativo();
-    this.fondoService.activarFondoProductos();
     this.router.navigate(['/carrito']);
   }
 
@@ -61,4 +52,5 @@ export class Header {
   closeSidenav() {
     this.isSidenavOpen = false;
   }
+
 }

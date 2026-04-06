@@ -85,7 +85,7 @@
               <p class="precio">Precio: {{ item.precio | currency: '₡' }}</p>
 
               <!-- Selector de colores -->
-              <section class="producto-colores" *ngIf="item.subcategoria.nombre">
+              <section class="producto-colores" *ngIf="item.subcategoria.nombre !== 'Exhaust'">
                 <div class="colores-buttons">
                   <!-- Mostrar solo los primeros 4 colores -->
                   <ng-container *ngFor="let color of getColoresUnicos(item).slice(0, 3)">

@@ -1,4 +1,10 @@
 /* Contenedor principal */
+
+.producto-card {
+  padding-top: 140px;
+}
+
+
 .producto-card-body {
   padding-top: 40px;
   display: flex;
@@ -17,16 +23,31 @@
   flex: 1 1 90%;
 }
 
+/* Grid normal (varias imágenes) */
 .imagenes-grid {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  /* dos imágenes por fila */
+  grid-template-columns: repeat(2, 1fr); /* dos imágenes por fila */
   gap: 15px;
 }
 
+/* Cuando solo hay una imagen */
+.imagenes-grid.imagenes-full {
+  display: block; /* no usar grid */
+}
+
+.imagenes-grid.imagenes-full .imagen-item {
+  width: 100%;
+}
+
+.imagenes-grid.imagenes-full img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+/* Estilo general de cada imagen */
 .imagen-item {
   overflow: hidden;
-  /* mantiene el marco fijo */
   border-radius: 8px;
   box-shadow: 0 6px 18px rgba(0, 0, 0, 0.2);
   cursor: zoom-in;
@@ -38,6 +59,8 @@
   height: auto;
   transition: transform 0.4s ease;
 }
+
+
 
 /* Zoom al hacer click */
 .imagen-item img.zoomed {
@@ -282,20 +305,20 @@ mat-panel-title {
 }
 
 @media (max-width: 1900px) {
-.producto-card-body {
-  width: 80%;
-  /* ocupa solo el 80% */
-  margin: 0 auto;
-  /* centra horizontalmente */
+  .producto-card-body {
+    width: 80%;
+    /* ocupa solo el 80% */
+    margin: 0 auto;
+    /* centra horizontalmente */
+  }
+
+  .producto-imagenes {
+    flex: 1 1 50%;
+  }
+
 }
 
-.producto-imagenes {
-  flex: 1 1 50%;
-}
-
-}
-
-.contentVolver{
+.contentVolver {
   width: 100%;
   text-align: right;
 }
@@ -311,19 +334,19 @@ mat-panel-title {
   border-radius: 6px;
   cursor: pointer;
   transition: all 0.3s ease;
-  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
-  
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+
 }
 
 .btn-volver:hover {
   background: linear-gradient(135deg, #5c5c5c, #2a2a2a);
   transform: translateY(-2px);
-  box-shadow: 0 6px 14px rgba(0,0,0,0.25);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.25);
 }
 
 .btn-volver:active {
   transform: translateY(0);
-  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
 }
 
 .btn-volver i {
@@ -343,7 +366,7 @@ mat-panel-title {
     gap: 20px;
   }
 
-  .producto-info{
+  .producto-info {
     text-align: left;
   }
 
@@ -358,7 +381,8 @@ mat-panel-title {
 
   .imagen-item {
     flex: 0 0 auto;
-    width: 80%; /* cada imagen ocupa gran parte del ancho */
+    width: 80%;
+    /* cada imagen ocupa gran parte del ancho */
     scroll-snap-align: center;
   }
 
@@ -402,6 +426,7 @@ mat-panel-title {
   }
 
   .imagen-item {
-    width: 100%; /* ocupa todo el ancho en móviles muy pequeños */
+    width: 100%;
+    /* ocupa todo el ancho en móviles muy pequeños */
   }
 }

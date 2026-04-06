@@ -6,7 +6,7 @@
   align-items: center;    /* centra horizontalmente */
   justify-content: flex-start; /* deja que el contenido fluya hacia abajo */
   overflow-y: auto;       /* activa scroll vertical si el contenido es mayor */
-  padding: 20px;          /* espacio interno */
+  padding: 300px;          /* espacio interno */
   box-sizing: border-box; /* incluye padding en el cálculo del ancho */
 }
 

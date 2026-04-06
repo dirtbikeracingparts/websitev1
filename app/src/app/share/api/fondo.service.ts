@@ -3,17 +3,18 @@ import { BehaviorSubject } from 'rxjs';
 
 @Injectable({ providedIn: 'root' })
 export class FondoService {
-  private fondoAlternativo = new BehaviorSubject<boolean>(false);
+  private fondoHeaderProductos = new BehaviorSubject<boolean>(false);
   private FondoProductos = new BehaviorSubject<boolean>(false);
-  fondoAlternativo$ = this.fondoAlternativo.asObservable();
   FondoProductos$ = this.FondoProductos.asObservable();
+  fondoHeaderProductos$ = this.fondoHeaderProductos.asObservable();
 
-  activarFondoAlternativo() {
-    this.fondoAlternativo.next(true);
+
+  activarFondoHeader() {
+    this.fondoHeaderProductos.next(true);
   }
 
-  activarFondoNormal() {
-    this.fondoAlternativo.next(false);
+  activarFondoNormalHeader() {
+    this.fondoHeaderProductos.next(false);
   }
 
   activarFondoProductos() {

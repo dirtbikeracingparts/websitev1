@@ -1,3 +1,7 @@
+
+.container{
+    padding-top: 140px;
+}
 /* Contenedor padre: ocupa toda la pantalla */
 .padre {
     width: 100%;
