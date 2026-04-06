@@ -26,7 +26,7 @@ export class Header {
   }
 
   irAProductos(categoria: string) {
-    this.router.navigate(['/productos', categoria]);
+    //this.router.navigate(['/productos', categoria]);
   }
 
   irAUsuario() {
@@ -42,7 +42,7 @@ export class Header {
   }
 
   irACarrito() {
-    this.router.navigate(['/carrito']);
+    //this.router.navigate(['/carrito']);
   }
 
   isSidenavOpen = false;
