@@ -40,7 +40,11 @@ export class BaseAPI<T extends BaseEntity> {
   }
 
   getProductosPorSubCategoria(subcategoria: string): Observable<T[]> {
-  return this.http.get<T[]>(`${this.urlAPI}/${this.endpoint}/subcategoria/${subcategoria}`);
+  return this.http.get<T[]>(`${this.urlAPI}/${this.endpoint}/categoria/${subcategoria}`);
+  }
+
+  getProductosByCategoriaYSubcategoria(categoria: string, subcategoria?: string): Observable<T[]> {
+  return this.http.get<T[]>(`${this.urlAPI}/${this.endpoint}/categoria/${categoria}/subcategoria/${subcategoria}`);
   }
 
   getByCorreo(correo: string): Observable<T[]> {

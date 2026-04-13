@@ -3,6 +3,7 @@ import { ActivatedRoute, Router } from '@angular/router';
 import { ProductosModel } from '../../share/models/productosModel';
 import { ImagenesModel } from '../../share/models/ImagenesModel';
 import { ProductoService } from '../../share/api/producto.service';
+import { Location } from '@angular/common';
 @Component({
   selector: 'app-productos-index',
   standalone: false,
@@ -12,24 +13,44 @@ import { ProductoService } from '../../share/api/producto.service';
 export class ProductosIndex {
   datos = signal<ProductosModel[]>([]);
   categoria: string = '';
+  subcategoria: string = '';
   colorCarrousel: string = '';
+ isLoading = true;
+
   constructor(
     private productosService: ProductoService,
     private router: Router,
     private route: ActivatedRoute,
+    private location: Location
   ) {}
 
   ngOnInit() {
     this.route.paramMap.subscribe((params) => {
       const categoria = params.get('categoria') ?? '';
       this.categoria = categoria;
+      const subcategoria = params.get('subcategoria') ?? '';
+      this.subcategoria = subcategoria;
       console.log('Categoría recibida Productos:', categoria); // 👈 Verificación en consola
-      this.listarProductos(categoria);
+      this.listarProductos(categoria, subcategoria);
     });
   }
 
-  listarProductos(subcategoria: string) {
-  this.productosService.getProductosPorSubCategoria(subcategoria).subscribe(
+  listarProductos(categoria: string, subcategoria?: string) {
+    console.log('Listar productos con:', { categoria, subcategoria }); // 👈 Verificación en consola
+    if (subcategoria != '') {
+      this.productosService.getProductosByCategoriaYSubcategoria(categoria, subcategoria).subscribe(
+        (respuesta: ProductosModel[]) => {
+          console.log('Respuesta del backend:', respuesta); 
+          this.datos.set(respuesta);
+          this.isLoading = false;
+        },
+        (error) => {
+          console.error('Error al listar productos:', error);
+          this.isLoading = false;
+        }
+      );
+    }else{
+      this.productosService.getProductosPorSubCategoria(categoria).subscribe(
     (respuesta: ProductosModel[]) => {
       console.log('Respuesta del backend:', respuesta);
       this.datos.set(respuesta);
@@ -38,17 +59,18 @@ export class ProductosIndex {
       console.error('Error al listar productos:', error);
     }
   );
+    }
 }
 
 
   detalle(id_producto: number, color?: string) {
     console.log('detalle params:', { id_producto, color });
     if (color) {
-      this.router.navigate(['/productos/subcategoria/', id_producto], {
+      this.router.navigate(['/productos/categoria/', id_producto], {
         queryParams: { color: color }, // 👈 se envía como query param
       });
     } else {
-      this.router.navigate(['/productos/subcategoria/', id_producto], {
+      this.router.navigate(['/productos/categoria/', id_producto], {
         queryParams: { color: this.colorCarrousel },
       });
     }
@@ -117,5 +139,9 @@ export class ProductosIndex {
         carouselInner.appendChild(div);
       });
     }
+  }
+
+    goBack(): void {
+    this.location.back(); // 🔙 vuelve a la página anterior en el historial
   }
 }

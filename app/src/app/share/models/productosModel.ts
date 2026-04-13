@@ -21,4 +21,7 @@ export interface ProductosModel {
     
     imagenes : ImagenesModel[];
     categoria: string;
+    subcategoriaparam : string;
+
+    cotizar: boolean;
   }

@@ -6,38 +6,39 @@
   <button mat-icon-button class="logo-btn" matTooltip="DirtBikeCR" (click)="irAInicio()"></button>
 
   <!-- Navegación en desktop -->
-  <div class="nav-center desktop-only">
+<div class="nav-center desktop-only">
   <!-- Fox con submenú -->
   <div class="dropdown">
     <button mat-button class="nav-item" (click)="irAProductos('Fox')">
       <img src="images/LogoFox3.png" alt="Fox" class="nav-icon" />
     </button>
     <div class="dropdown-content">
-      <button mat-button (click)="irAProductos('Cascos')">Cascos</button>
-      <button mat-button (click)="irAProductos('Goggles')">Goggles</button>
-      <button mat-button (click)="irAProductos('Jerseys')">Jerseys</button>
-      <button mat-button (click)="irAProductos('Guantes')">Guantes</button>
+      <button mat-button (click)="irAProductosSubcategoria('Fox','Cascos')">Cascos</button>
+      <button mat-button (click)="irAProductosSubcategoria('Fox','Goggles')">Goggles</button>
+      
+      <button mat-button (click)="irAProductosSubcategoria('Fox','Guantes')">Guantes</button>
+    </div>
+  </div>
+
+  <!-- Alpinestars con submenú -->
+  <div class="dropdown">
+    <button mat-button class="nav-item" (click)="irAProductos('ALPINESTARS')">
+      <img src="images/alpinestar.png" alt="Alpinestar" class="nav-icon" />
+    </button>
+    <div class="dropdown-content">
+      <button mat-button (click)="irAProductosSubcategoria('ALPINESTARS','Cascos')">Cascos</button>
+      <button mat-button (click)="irAProductosSubcategoria('ALPINESTARS','Botas')">Botas</button>
     </div>
   </div>
 
   <!-- Otros botones -->
-  <button mat-button class="nav-item" (click)="irAProductos('ALPINESTARS')">
-    <img src="images/alpinestar.png" alt="Alpinestar" class="nav-icon" />
-  </button>
   <button mat-button class="nav-item" (click)="irAProductos('FMF')">
     <img src="images/fmf2.png" alt="FMF" class="nav-icon" />
   </button>
   <button mat-button class="nav-item" (click)="irAProductos('Yoshimura')">
     <img src="images/Yoshimura.png" alt="Yoshimura" class="nav-icon" />
   </button>
-  <button mat-button class="nav-item">Botas</button>
-  <button mat-button class="nav-item" (click)="irAProductos('Exhaust')">
-    Exhaust
-  </button>
-  <button mat-button class="nav-item" (click)="irAcercaDe()">Acerca de</button>
 </div>
-
-
 
   <!-- Usuario -->
   <div class="user-section">

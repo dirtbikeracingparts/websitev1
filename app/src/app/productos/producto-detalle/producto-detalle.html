@@ -29,10 +29,11 @@
         <!-- Encabezado del producto -->
         <header class="producto-header">
           <h2 class="producto-nombre">{{ datos()?.nombre }}</h2>
-          <p class="producto-precio">{{ datos()?.precio | currency: '₡' }}</p>
+          <p class="producto-precio" *ngIf="datos()?.cotizar===false">{{ datos()?.precio | currency: '₡' }}</p>
+          <p class="producto-disponibilidad" *ngIf="datos()?.cotizar===true">Consultar disponibilidad</p>
         </header>
         <!-- Selector de colores -->
-        <section class="producto-colores" *ngIf="datos()?.categoria !== 'Exhaust'">
+        <section class="producto-colores" *ngIf="datos()?.subcategoria?.nombre !== 'Exhaust'">
           <span class="color-seleccionado"> Color - {{ colorSeleccionado() || 'Ninguno' }} </span>
           <div class="colores-buttons">
             @for (color of getColoresUnicos(); track color) {
@@ -64,14 +65,14 @@
           </div>
         </section>
         <!-- Botón agregar al carrito -->
-        <section class="producto-carrito">
+        <section class="producto-carrito" *ngIf="datos()?.cotizar===false">
           <button
             class="btn-carrito"
-            [disabled]="datos()?.categoria !== 'Exhaust' && !tallaSeleccionada"
+            [disabled]="datos()?.subcategoria?.nombre !== 'Exhaust' && !tallaSeleccionada"
             (click)="agregarAlCarrito()"
           >
             {{
-              datos()?.categoria === 'Exhaust'
+              datos()?.subcategoria?.nombre === 'Exhaust'
                 ? 'Agregar al carrito'
                 : tallaSeleccionada
                   ? 'Agregar al carrito'
@@ -79,6 +80,22 @@
             }}
           </button>
         </section>
+        <section class="producto-carrito" *ngIf="datos()?.cotizar===true">
+          <button
+            class="btn-carrito"
+            [disabled]="datos()?.subcategoria?.nombre !== 'Exhaust' && !tallaSeleccionada"
+            (click)="cotizar(datos()!)"
+          >
+            {{
+              datos()?.subcategoria?.nombre === 'Exhaust'
+                ? 'Cotizar'
+                : tallaSeleccionada
+                  ? 'Cotizar'
+                  : 'Selecciona la talla'
+            }}
+          </button>
+        </section>
+
 
         <!-- Secciones desplegables -->
         <mat-accordion class="producto-extra">
@@ -114,7 +131,7 @@
             </ul>
           </mat-expansion-panel>
           <div *ngIf="datos()?.materialesCare">
-            <mat-expansion-panel *ngIf="datos()?.categoria !== 'Exhaust'">
+            <mat-expansion-panel *ngIf="datos()?.subcategoria?.nombre !== 'Exhaust'">
               <mat-expansion-panel-header>
                 <mat-panel-title *ngIf="datos()?.materialesCare"
                   >Materiales y Cuidado</mat-panel-title

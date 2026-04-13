@@ -26,10 +26,11 @@
                 data-bs-ride="carousel"
                 data-bs-interval="2500"
                 data-bs-pause="hover"
-                data-bs-wrap="true",
+                data-bs-wrap="true"
+                ,
               >
                 <!-- Indicadores -->
-                <div class="carousel-indicators" >
+                <div class="carousel-indicators">
                   <button
                     *ngFor="let imagen of getImagenesPorColor(item); let j = index"
                     type="button"
@@ -46,7 +47,6 @@
                     class="carousel-item"
                     *ngFor="let imagen of getImagenesPorColor(item); let j = index"
                     [class.active]="j === 0"
-                    
                   >
                     <img
                       mat-card-image
@@ -89,7 +89,11 @@
                 <div class="colores-buttons">
                   <!-- Mostrar solo los primeros 4 colores -->
                   <ng-container *ngFor="let color of getColoresUnicos(item).slice(0, 3)">
-                    <button class="color-btn" (mouseenter)="mostrarImagenesPorColor(item, color)" (click)="detalle(item.id_producto, color)">
+                    <button
+                      class="color-btn"
+                      (mouseenter)="mostrarImagenesPorColor(item, color)"
+                      (click)="detalle(item.id_producto, color)"
+                    >
                       <img
                         class="imagenBoton"
                         [src]="getPrimeraImagenPorColor(item, color)"
@@ -115,8 +119,22 @@
       }
     </div>
   } @else {
-    <div>
-      <p>No hay productos disponibles</p>
+    <div class="no-productos-container">
+    <!-- Loader mientras carga -->
+    <div *ngIf="isLoading" class="loader-container">
+      <div class="spinner"></div>
+      <p>Cargando productos...</p>
     </div>
+
+    <!-- Mensaje cuando ya cargó y no hay productos -->
+    <div *ngIf="!isLoading" class="no-productos-card">
+      <h2>😔 No hay productos disponibles</h2>
+      <p>
+        Actualmente no tenemos productos en la categoría {{ subcategoria }} de
+        <strong>{{ categoria }}</strong>.
+      </p>
+      <button class="btn-volver" (click)="goBack()">⬅ Volver a la página anterior</button>
+    </div>
+  </div>
   }
 </div>

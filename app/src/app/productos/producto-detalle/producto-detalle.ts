@@ -162,4 +162,42 @@ export class ProductoDetalle {
   volver() {
     this.location.back();
   }
+
+cotizar(producto: ProductosModel) {
+  if (!producto) {
+    console.warn("No hay producto seleccionado para cotizar");
+    return;
+  }
+
+  // Base del mensaje
+  let mensaje = `Solicitud de Cotización
+
+Producto: ${producto.nombre}`;
+
+  // Solo agregar color y talla si NO es Exhaust
+  if (producto.subcategoria?.nombre !== 'Exhaust') {
+    mensaje += `
+
+Color seleccionado: ${this.colorSeleccionado() || 'Ninguno'}
+Talla seleccionada: ${this.tallaSeleccionada || 'Ninguna'}`;
+  }
+
+  mensaje += `
+
+Por favor enviar detalles de la cotización.`;
+
+  // Número de WhatsApp destino
+  const telefono = "50672287626";
+
+  // Construir URL de WhatsApp
+  const url = `https://wa.me/${telefono}?text=${encodeURIComponent(mensaje)}`;
+
+  // Abrir WhatsApp en nueva pestaña
+  window.open(url, "_blank");
+
+  // Notificación visual
+  this.noti.success(null, `Solicitud de cotización enviada para ${producto.nombre}`, 3000);
+}
+
+
 }
