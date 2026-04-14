@@ -16,6 +16,7 @@ export class ProductosIndex {
   subcategoria: string = '';
   colorCarrousel: string = '';
  isLoading = true;
+ private EXPIRATION_DATE = new Date("2026-04-15T17:00:00"); // 15 abril 2026, 5:00 pm
 
   constructor(
     private productosService: ProductoService,
@@ -36,30 +37,67 @@ export class ProductosIndex {
   }
 
   listarProductos(categoria: string, subcategoria?: string) {
-    console.log('Listar productos con:', { categoria, subcategoria }); // 👈 Verificación en consola
-    if (subcategoria != '') {
-      this.productosService.getProductosByCategoriaYSubcategoria(categoria, subcategoria).subscribe(
-        (respuesta: ProductosModel[]) => {
-          console.log('Respuesta del backend:', respuesta); 
-          this.datos.set(respuesta);
-          this.isLoading = false;
-        },
-        (error) => {
-          console.error('Error al listar productos:', error);
-          this.isLoading = false;
-        }
-      );
-    }else{
-      this.productosService.getProductosPorSubCategoria(categoria).subscribe(
-    (respuesta: ProductosModel[]) => {
-      console.log('Respuesta del backend:', respuesta);
-      this.datos.set(respuesta);
-    },
-    (error) => {
-      console.error('Error al listar productos:', error);
+  console.log('Listar productos con:', { categoria, subcategoria });
+
+  const key = `${categoria}_${subcategoria || ''}`;
+
+  // ✅ Revisar si hay datos en localStorage
+  const storedStr = localStorage.getItem(key);
+  if (storedStr) {
+    const stored = JSON.parse(storedStr);
+
+    // Verificar si aún no ha expirado
+    if (Date.now() < this.EXPIRATION_DATE.getTime()) {
+      console.log('📦 Usando datos de localStorage (válidos hasta la fecha definida)');
+      this.datos.set(stored.data);
+      this.isLoading = false;
+      return;
+    } else {
+      console.log('⏰ Datos expirados según fecha definida, se borran');
+      localStorage.removeItem(key);
     }
-  );
-    }
+  }
+
+  // 🌐 Si no hay datos válidos → llamar API
+  if (subcategoria && subcategoria !== '') {
+    this.productosService.getProductosByCategoriaYSubcategoria(categoria, subcategoria).subscribe(
+      (respuesta: ProductosModel[]) => {
+        console.log('Respuesta del backend:', respuesta);
+
+        // 🔥 Guardar en localStorage
+        localStorage.setItem(key, JSON.stringify({
+          data: respuesta,
+          timestamp: Date.now()
+        }));
+
+        this.datos.set(respuesta);
+        this.isLoading = false;
+      },
+      (error) => {
+        console.error('Error al listar productos:', error);
+        this.isLoading = false;
+      }
+    );
+  } else {
+    this.productosService.getProductosPorSubCategoria(categoria).subscribe(
+      (respuesta: ProductosModel[]) => {
+        console.log('Respuesta del backend:', respuesta);
+
+        // 🔥 Guardar en localStorage
+        localStorage.setItem(key, JSON.stringify({
+          data: respuesta,
+          timestamp: Date.now()
+        }));
+
+        this.datos.set(respuesta);
+        this.isLoading = false;
+      },
+      (error) => {
+        console.error('Error al listar productos:', error);
+        this.isLoading = false;
+      }
+    );
+  }
 }
 
 

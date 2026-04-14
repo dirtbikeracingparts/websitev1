@@ -26,7 +26,7 @@ export class Header {
   }
 
   irAProductos(categoria: string) {
-    if(categoria === 'Fox' || categoria === 'Alpinestar'){
+    if(categoria === 'Fox' || categoria === 'ALPINESTARS'){
     }else{
       this.router.navigate(['/productos', categoria]);
     }
@@ -34,7 +34,7 @@ export class Header {
   }
 
   irAProductosSubcategoria(categoria: string, subcategoria?: string) {
-    this.router.navigate(['/productos', categoria, 'subcategoria', subcategoria]);
+   // this.router.navigate(['/productos', categoria, 'subcategoria', subcategoria]);
   }
 
   irAUsuario() {
@@ -50,7 +50,7 @@ export class Header {
   }
 
   irACarrito() {
-    this.router.navigate(['/carrito']);
+    //this.router.navigate(['/carrito']);
   }
 
   isSidenavOpen = false;
